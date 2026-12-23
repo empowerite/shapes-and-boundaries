@@ -2634,7 +2634,7 @@
 ]
 },
 "combinatorial-stiefelwhitney-classes": {
-"seconds": 214,
+"seconds": 206,
 "text": "2c3cd3e9673ea246",
 "starts": [
 0.0,
@@ -2643,15 +2643,15 @@
 46.79,
 58.61,
 103.34,
-198.3,
-206.43
+198.3
 ]
 },
 "fields": {
-"seconds": 2,
+"seconds": 12,
 "text": "4e29726024f47c3a",
 "starts": [
-0.0
+0.0,
+9.92
 ]
 },
 "maxwells-equations": {
