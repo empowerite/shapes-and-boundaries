@@ -1,0 +1,5 @@
+Live figure: Smith normal form, one step at a time.
+
+Pick a matrix of whole numbers, or make one at random, and bring it to diagonal form one row or column operation at a time. Each step says what it does and why.
+At the end, the diagonal gives the rank and the torsion.
+Press Try it to start.

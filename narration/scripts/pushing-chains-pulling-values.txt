@@ -1,0 +1,23 @@
+Pushing chains, pulling values.
+
+A map of worlds, as Chapter 6 defined it, pushes chains forward and pulls values back.
+
+- Chains go forward. A chain {c} in the first world goes to Phi {c} in the second.
+- Values come back. A value alpha on the second world gives the value Phi star alpha on the first, with Phi star alpha sigma equals alpha of Phi sigma. In matrix terms, Phi star equals Phi transpose.
+
+The two are tied by the pairing, the pairing of Phi transpose alpha with {c} equals the pairing of alpha with Phi {c}, in the same way as {D} and {D} transpose.
+And pulling back commutes with the coboundary, Phi transpose {D} prime transpose equals {D} transpose Phi transpose, which is the transpose of {D} prime Phi equals Phi {D}.
+
+A small world that shows it.
+The inclusion of an edge into a filled triangle sends each of its cells to itself.
+A value on the triangle's cells pulls back to its restriction on the edge.
+The cone of Chapter 6 includes a world into its cone, and the cylinder of a map includes both ends.
+
+What maps do to holes and to products.
+A map sends holes forward and cohomology classes back, and homotopic maps do both in the same way, by Chapter 6.
+Pulling back also respects the cup product: Phi transpose of alpha cup beta equals Phi transpose alpha cup Phi transpose beta, value by value, for maps that send simplices to simplices keeping the order of their vertices; for other maps it holds on holes, not value by value.
+That is how the product of the last sections passes from world to world.
+
+In the continuum the same operation is the pullback of forms, met in Chapter 9 for a curve: a smooth map {f} carries a form on its target to a form on its source, with {f} star of {d} omega equals {d} of {f} star omega and {f} star of alpha wedge beta equals {f} star alpha wedge {f} star beta.
+
+In standard terms: push-forward Phi  on homology, and pull-back Phi star on cohomology, a ring map for the cup product.

@@ -1,0 +1,21 @@
+Discrete Noether.
+
+Noether's theorems, Chapter 1 noted, need a continuous group of symmetries, not a continuous space.
+
+What is known.
+Discrete versions hold for any discrete action with a continuous symmetry.
+In discrete mechanics, a variational integrator whose discrete action is invariant under a group conserves the corresponding momentum exactly, step by step.
+In lattice gauge theory, the gauge symmetry gives exact discrete identities.
+These results hold on irregular meshes as well as regular ones.
+
+What it means.
+A discrete theory conserves what its discrete action is symmetric under, when that symmetry is a continuous group.
+On a regular lattice the symmetries of space are a discrete group, translations by whole steps and turns by right angles, and a discrete group gives no Noether charge.
+It gives a conserved label instead: lattice momentum, defined only up to a whole step of the reciprocal lattice, not the momentum of special relativity.
+To get the conservation laws of relativity from a discrete theory, its action must have the continuous symmetry of relativity, which a lattice does not.
+
+The conservation laws of this book are of a different kind.
+They come from the identity and need no symmetry of space or time, so they hold on every world.
+Where a gauge symmetry is present, Chapter 1 showed that it and the identity are one fact, so the two accounts agree there.
+
+In standard terms: discrete Noether theorems for variational integrators and lattice field theories.

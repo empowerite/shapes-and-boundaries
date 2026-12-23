@@ -1,0 +1,25 @@
+Depth.
+
+In an ordered world every cell has a depth.
+The empty cell has depth minus 1.
+Any other cell has depth one more than the deepest cell in its boundary, or 0 if its boundary is 0.
+
+A small world that shows it.
+In the filled triangle, the vertices have depth 0, since their boundary is the empty cell, at depth minus 1.
+The edges have depth 1, since their boundaries are vertices.
+The face has depth 2.
+
+How to compute it.
+Go through the cells in an ordered listing.
+Each cell's depth is one more than the largest depth among the cells in its column, with 0 for a cell whose column is empty.
+Since every cell in a column comes earlier in the listing, its depth is already known.
+
+Depth is read from each cell's own boundary, so it is the one degree that needs nothing from outside.
+The next section shows why a degree is sometimes given instead, and the section after it says what a grading is.
+
+At scale.
+Depths are also a timetable.
+Cells of the same depth do not bound one another, so whatever is computed from a cell's boundary can be computed for all the cells of one depth at once, as soon as the depth below is done.
+A surface with a million cells takes four rounds, one each for the empty cell, the vertices, the edges and the faces, and so does the filled triangle.
+
+In standard terms: depth plays the part of degree, the index {k} of a chain group {C} sub {k}.

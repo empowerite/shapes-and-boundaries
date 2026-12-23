@@ -1,0 +1,38 @@
+Kirchhoff's voltage law, correctly.
+
+Kirchhoff's voltage law says the voltage differences around every loop add to zero.
+It is often read as {D} transpose squared equals 0.
+That reading is wrong, and the reason matters.
+
+{D} transpose squared equals 0 says that differences coming from potentials circulate to zero around the boundary of every face.
+A circuit has no faces.
+So that identity says nothing about a circuit.
+
+The voltage law is stronger: differences add to zero around every loop, whether or not the loop bounds a face.
+It follows from the pairing.
+A loop {z} is a cycle, {D} {z} equals 0.
+If the differences come from a potential, omega equals {D} transpose phi, then
+
+the pairing of omega with {z} equals the pairing of {D} transpose phi with {z} equals the pairing of phi with {D} {z} equals 0.
+
+A small world that shows it.
+In the hollow triangle, the differences 3, 2, 5 come from the potential 0, 3, 5, and around the loop they give 3 plus 2 minus 5 equals 0.
+The differences 1, 0, 0 come from no potential, and around the loop they give 1.
+
+The converse holds too, for every cell complex: differences that add to zero around every cycle come from a potential.
+That is a statement about holes of depth 1: a closed value is exact when it pairs to zero with every cycle.
+Over the whole numbers it needs one condition, that the holes of depth 0 have no torsion; in a cell complex they never do, since the reduced holes of depth 0 just count the extra pieces.
+In a world that is not a cell complex it can fail.
+The square of two cells of Chapter 4, with {x} and {y} at depth 1, has no cycles of depth 1 at all, so every value on {x} and {y} pairs to zero with every cycle; but {D} one transpose has invariant factors 1 and 2, so the value 1, 0 is not a coboundary of any whole-number potential.
+With fractions allowed, the converse always holds.
+How to compute it.
+A large circuit has far too many loops to check them all, and there is no need.
+Choose a spanning tree.
+Each edge left out of it closes exactly one loop with the tree, and every other cycle is a sum of those loops, so the law holds everywhere if it holds around them.
+In a connected circuit there are edges minus vertices plus 1 of them.
+The triangle has 3 minus 3 plus 1 equals 1.
+A circuit with a thousand junctions and two thousand wires has 1,001.
+
+The gap between "zero around every face" and "zero around every loop" is exactly the loops that bound no face.
+
+In standard terms: the image of partial one transpose equals the kernel of partial one to the perp; the voltage law is orthogonality to cycles, not d squared equals zero.

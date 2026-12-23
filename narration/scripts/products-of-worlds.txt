@@ -1,0 +1,30 @@
+Products of worlds.
+
+Two worlds multiply.
+
+What it means.
+The cells of the product {X} by {Y} are pairs {a} by {b}, one cell from each, with depth the sum of the two depths.
+The boundary follows the product rule, with a sign:
+
+the boundary of {a} by {b} equals the boundary of {a} by {b} plus minus 1 to the {k} {a} by the boundary of {b}.
+
+where {k} is the depth of {a}.
+In words: the boundary of a product is the boundary of the first factor paired with the second, plus or minus the first factor paired with the boundary of the second.
+It squares to zero, because the two cross terms carry opposite signs.
+This is the ordinary count, without the empty cell; the empty cell does not multiply in this simple way.
+
+A small world that shows it.
+The circle with one vertex {v} and one edge {e}, the boundary of {e} equals 0, times itself.
+The product has one vertex {v} by {v}, two edges {v} by {e} and {e} by {v}, and one face {e} by {e}, with
+
+the boundary of {e} by {e} equals the boundary of {e} by {e} minus {e} by the boundary of {e} equals 0.
+
+That is the square torus of Chapter 10, with the same cells and the same zero boundaries.
+
+How to compute it.
+The holes of a product follow from the holes of the factors.
+With fractions allowed, write each world's ordinary Betti numbers as a polynomial, {P} of {t} equals beta zero plus beta one {t} plus beta two {t} squared plus and so on; then the product's polynomial is the product of the polynomials.
+For the circle, {P} of {t} equals 1 plus {t}, and for the torus, 1 plus {t} squared equals 1 plus 2 t plus {t} squared: one piece, two loops, and one surface.
+Over the whole numbers there is a correction term for torsion.
+
+In standard terms: the Eilenberg Zilber theorem (1953) and the Künneth formula (Hermann Künneth, 1923), {H}  of {X} by {Y} with coefficients in the rationals is the same as {H}  of {X} with coefficients in the rationals tensor {H}  of {Y} with coefficients in the rationals, with a Tor correction over the integers.

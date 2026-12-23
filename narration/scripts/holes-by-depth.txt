@@ -1,0 +1,33 @@
+Holes by depth.
+
+In a graded world every chain splits into its parts of each depth, and so does everything Chapter 4 built from chains.
+
+- The chains of depth {k} form a space {C} sub {k}, whose size is the number of cells of depth {k}.
+- The cycles of depth {k} are the null space of the block {D} sub {k}.
+- The boundaries of depth {k} are the column space of the next block, {D} sub {k} plus one.
+- The holes of depth {k} are the cycles of depth {k} counted up to boundaries:
+
+{H} sub {k} equals the kernel of {D} sub {k} over the image of {D} sub {k} plus one.
+
+The holes of Chapter 4 are all of these together.
+What the grading adds is an address: the depth at which each hole lives.
+
+A small world that shows it.
+
+A table on the page.
+world, the empty cell alone; {H} sub minus one, one hole.
+world, a single vertex; {H} sub minus one, none.
+world, two separate edges; {H} sub minus one, none; {H} zero, one hole; {H} one, none.
+world, hollow triangle; {H} sub minus one, none; {H} zero, none; {H} one, one hole.
+world, filled triangle; {H} sub minus one, none; {H} zero, none; {H} one, none; {H} two, none.
+world, hollow tetrahedron; {H} sub minus one, none; {H} zero, none; {H} one, none; {H} two, one hole.
+
+Chapter 4 found one hole in the hollow triangle and one in the hollow tetrahedron.
+Now the first sits at depth 1, a loop, and the second at depth 2, a closed surface that bounds nothing in the world.
+
+How to compute it.
+Row-reduce each block.
+The cycles of depth {k} number the cells of depth {k} minus the rank of {D} sub {k}, and the boundaries number the rank of {D} sub {k} plus one.
+Blocks are small, so this is far cheaper than reducing all of {D} at once.
+
+In standard terms: this is reduced homology, tilde {H} sub {k}, because the empty cell is included; it differs from ordinary homology only in depth 0 and minus 1.

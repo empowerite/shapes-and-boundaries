@@ -1,0 +1,49 @@
+Solving a large circuit.
+
+Heat, ranking, circuits and the harmonic split all come down to one equation, {Y} phi equals {s}, with {Y} the weighted graph Laplacian of Chapter 12.
+For a grid of a million junctions, how it is solved matters more than the machine it is solved on.
+
+Averaging.
+Set each potential to the average of its neighbors, corrected for the current fed in there, and repeat.
+Each pass reaches one junction further.
+On a grid with {n} junctions to a side, news has to wander across the grid, and settling takes about {n} squared passes.
+
+Conjugate gradient.
+Magnus Hestenes and Eduard Stiefel found in 1952 that it is enough to remember one more thing, the direction of the last step.
+Choose each new direction so that it does not spoil the ones before it, and every step gives the best answer that so many passes could give.
+That takes about {n} passes.
+
+Multigrid.
+Averaging is quick to remove rough errors, and slow to remove smooth ones.
+But a smooth error can be seen just as well on a coarser grid, where it looks rough.
+So average a little, pass what is left to a grid of half the size, solve it there in the same way, bring the correction back, and average a little more.
+R. P. Fedorenko described the method in the early 1960s, and Achi Brandt showed how good it is in 1977.
+The number of rounds does not grow with the grid.
+
+Measured.
+Work needed to bring the error in the current law down a million times, on a grid joined to itself on opposite sides, with the current entering and leaving at the two junctions furthest apart:
+
+A table on the page.
+junctions, 64 by 64; averaging, passes, 5,548; conjugate gradient, passes, 74; multigrid, rounds, 7.
+junctions, 128 by 128; averaging, passes, 20,757; conjugate gradient, passes, 146; multigrid, rounds, 7.
+junctions, 256 by 256; averaging, passes, 77,275; conjugate gradient, passes, 290; multigrid, rounds, 7.
+junctions, 1,024 by 1,024; averaging, passes, not run; conjugate gradient, passes, 1,131; multigrid, rounds, 7.
+
+A round of multigrid costs about as much as eight passes.
+When the side doubles, averaging needs about four times as many passes, conjugate gradient twice as many, and multigrid the same.
+
+A check with a known answer.
+Every wire of this grid is like every other.
+Ronald Foster proved in 1949 that in any connected circuit of {N} junctions with unit resistors, the effective resistances between the two ends of each wire add up to {N} minus 1.
+The grid has 2 N wires, so each of them must have effective resistance {N} minus 1 over 2 N, a hair under one half.
+On a grid of 4,096 by 4,096 junctions, with 33,554,432 resistors, the conjugate gradient method gave 0.499998 after 4,320 passes and 18 seconds on the graphics processor.
+The exact value is 0.49999997; the difference is the rounding of single precision.
+Foster's sum is Kirchhoff's theorem again: a wire's effective resistance is the fraction of the spanning trees that use it, and every spanning tree has {N} minus 1 wires.
+
+What is special about a graph.
+In 2004 Daniel Spielman and Shang-Hua Teng showed that equations in any graph Laplacian can be solved in time nearly proportional to the number of edges.
+One depth up, that is lost.
+Ming Ding, Rasmus Kyng, Maximilian Probst Gutenberg, and Peng Zhang proved in 2022 that equations in the Laplacians of worlds with faces are as hard as sparse linear equations of any kind.
+An edge has exactly two ends, one of each sign, and the fast methods live on that.
+
+In standard terms: preconditioned iterative solvers for symmetric diagonally dominant systems, and their absence for higher Hodge Laplacians.

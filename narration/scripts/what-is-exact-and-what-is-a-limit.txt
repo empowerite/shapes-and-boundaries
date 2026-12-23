@@ -1,0 +1,17 @@
+What is exact and what is a limit.
+
+The previous three sections give the bridge from worlds to smooth shapes.
+Some parts hold exactly, and some only as the cells shrink.
+
+A table on the page.
+construction, derivative {d} and coboundary {D} transpose; how the discrete matches the continuum, exactly, for every world, by Stokes.
+construction, holes with real coefficients; how the discrete matches the continuum, exactly, by de Rham's theorem.
+construction, holes with torsion; how the discrete matches the continuum, only on the discrete side; forms cannot see them.
+construction, Hodge star; how the discrete matches the continuum, approximately; it needs sizes, and improves as cells shrink provided they keep a bounded shape, with no slivers (Dodziuk 1976); pointwise convergence of the cotangent Laplacian can still fail (Xu 2004; Wardetzky, Mathur, Kälberer, and Grinspun 2007).
+construction, Laplacian and its spectrum; how the discrete matches the continuum, approximately, by the same route.
+construction, product of forms, the wedge; how the discrete matches the continuum, approximately, and with a change of properties.
+
+So a statement like "the continuum is the discrete case with very small cells" is exact for {d} and approximate for everything that uses lengths, angles, or products.
+This book keeps the two kinds of statement apart.
+
+In standard terms: the convergence theory of discrete exterior calculus and finite element exterior calculus.

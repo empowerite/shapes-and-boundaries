@@ -1,0 +1,31 @@
+The Bianchi identity is associativity.
+
+For any square matrix {M},
+
+{M} times {M} squared equals {M} squared times {M}.
+
+since both are {M} cubed.
+Applied to a covariant derivative, it says nabla {F} equals nabla, nabla squared equals 0 in the right sense: the curvature is compatible with the derivative that made it.
+That is the Bianchi identity.
+
+What it means.
+The Bianchi identity holds for every connection, with no condition at all, because it is associativity.
+That is a strength: it holds identically.
+A field equation sets a source equal to a derivative of a field, and an identity then forces the source to be conserved: the identity supplies the conservation, and the field equation supplies the identification.
+Which identity does the work depends on the theory, and only in gravity is it the Bianchi identity:
+
+A table on the page.
+theory, Maxwell; field equation, {d} star {F} equals {j}; why the source is conserved, d squared equals zero applied to star {F}: {d} {j} equals {d} {d} star {F} equals 0.
+theory, Yang Mills; field equation, nabla star {F} equals {j}; why the source is conserved, the square of nabla is curvature: nabla {j} equals nabla squared star {F} equals {F} wedge star {F} equals 0, which vanishes because {F} to the {a} wedge star {F} to the {b} is symmetric in {a}, {b} and the bracket is antisymmetric.
+theory, gravity; field equation, {G} sub mu nu equals 8 pi {G} {T} sub mu nu over {c} to the 4; why the source is conserved, the contracted Bianchi identity, nabla mu {G} sub mu nu equals 0.
+
+In Maxwell's case the conserving identity is this book's rule itself, in Chapter 16.
+In gravity it is the Bianchi identity, which is the reading of Chapter 1.
+In Yang Mills theory, nabla {j} equals 0 is a covariant statement; the current that is conserved in the ordinary sense also counts the charge carried by the gauge field itself, by Noether's second theorem.
+
+It also explains what it is not.
+For a general matrix {D} with {D} squared is not 0, the same identity {D} times {D} squared equals {D} squared times {D} holds, but {D} squared there is not curvature: it does not act point by point.
+The Bianchi identity alone does not make something a curvature; the point-by-point action does.
+Such a matrix is one that breaks the rule, and Chapter 4 says what its square then tells.
+
+In standard terms: the second Bianchi identity, {d} sub nabla {F} equals 0.

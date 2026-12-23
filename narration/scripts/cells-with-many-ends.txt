@@ -1,0 +1,42 @@
+Cells with many ends.
+
+The rule counts ends with signs, and nothing more.
+Chapter 3 met a cell with four ends; here are two more worlds of that kind, worked to the end.
+
+A star.
+Four vertices, and one cell {x} with
+
+the boundary of {x} equals {v} one plus {v} two plus {v} three minus 3 {v} zero.
+
+Its boundary's boundary is 1 plus 1 plus 1 minus 3 the empty cell equals 0, so the rule allows it.
+It has six cells and the rank of {D} equals 2, so it has 6 minus 4 equals 2 holes.
+Compare the star of three ordinary edges from {v} zero to {v} one, {v} two, and {v} three: the sum of the three edges has the same boundary as {x}, but that world has eight cells, rank 4, and no holes.
+One cell with four ends joins the vertices less than three edges do.
+
+A square of two cells.
+Four vertices, and two cells
+
+the boundary of {x} equals {v} one plus {v} two minus 2 {v} zero, the boundary of {y} equals {v} one plus {v} two minus 2 {v} three.
+
+Each column adds to zero, so the rule holds.
+It has seven cells and the rank of {D} equals 3, so it has 7 minus 6 equals 1 hole that fractions see.
+It also has a hole that only whole numbers see.
+The chain {z} equals {v} one plus {v} two minus {v} zero minus {v} three is balanced, so it is a cycle, and 2 z equals the boundary of {x} plus {y} is a boundary.
+But {z} itself is not: the coefficient of {v} zero in the boundary of alpha {x} plus beta {y} is minus 2 alpha, which is never minus 1.
+So the holes are one free hole and one of order 2.
+The same four vertices joined instead by four ordinary edges, {v} zero to {v} one and to {v} two, and {v} three to {v} one and to {v} two, make a ring with one loop and no torsion.
+
+Such columns are the reactions of Chapter 2: the boundary of {x} equals {v} one plus {v} two minus 2 {v} zero is the reaction 2 A to {B} plus {C}, and a matrix of such columns is a stoichiometric matrix.
+Signed incidence matrices of this kind are also studied as oriented hypergraphs, in the work of Nathan Reff and Lucas Rusnak (2012).
+
+Neither world, in these cells, comes from gluing balls, as Chapter 10's surfaces do.
+Both are worlds all the same, and every result of this chapter holds for them.
+
+The two differ in a way the cells hide.
+The star becomes an ordinary world after a change of cells that whole numbers can undo: replace {v} one by {w} equals {v} one plus {v} two plus {v} three minus 2 {v} zero, whose boundary is the empty cell, so that {w} is a vertex.
+Then the boundary of {x} equals {w} minus {v} zero, an ordinary edge, and the star is four points with one edge between two of them, which has exactly its two holes.
+The square of two cells cannot be made ordinary by any such change.
+Its torsion hole sits among the cells that the empty cell bounds, the vertices; but in every space the holes of depth 0 just count the pieces, and have no torsion.
+So no change of cells turns it into a space: it is this book's one genuinely non-geometric small world.
+
+In standard terms: based differential modules that are not the cellular chain complex of any CW complex.

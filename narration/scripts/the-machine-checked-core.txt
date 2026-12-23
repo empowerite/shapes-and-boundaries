@@ -1,0 +1,32 @@
+The machine-checked core.
+
+A proof assistant is a program that checks proofs.
+Every definition and every step has to be written in a language that leaves no room for "clearly" or "and so on", and the program accepts the file only if each step follows from what came before.
+
+The algebra at the heart of this book has been checked in this way, in the proof assistant Lean 4.
+These are not tests on examples.
+Each statement in the first twelve rows below is proved for every world at once, with any number of cells; the last two are about one world each.
+
+A table on the page.
+statement, The boundary of every boundary is zero exactly when D squared equals zero.; where the book has it, The rule as a matrix; name in the Lean file, boundary of boundary.
+statement, Attaching a cycle to an unused cell keeps the rule.; where the book has it, Attaching keeps the rule and the order; name in the Lean file, attach keeps rule.
+statement, A chain that is not a cycle cannot be attached.; where the book has it, Attaching a cell; name in the Lean file, attach needs cycle.
+statement, Stokes' theorem: the pairing of {D} transpose phi with {c} equals the pairing of phi with {D} {c}.; where the book has it, Stokes on a world; name in the Lean file, stokes.
+statement, The coboundary of a coboundary is zero.; where the book has it, Closed and exact values; name in the Lean file, flip rule.
+statement, Differences that come from a potential add to zero around every cycle.; where the book has it, Kirchhoff's voltage law, correctly; name in the Lean file, voltage law.
+statement, A map sends cycles to cycles, and boundaries to boundaries.; where the book has it, Maps and homotopy; name in the Lean file, map cycle, map boundary.
+statement, Homotopic maps send a cycle to homologous cycles.; where the book has it, Homotopy invariance; name in the Lean file, homotopic maps agree.
+statement, The cone of Phi is a world exactly when Phi is a map.; where the book has it, The cone of a map; name in the Lean file, cone of rule, map of cone of.
+statement, On a cone the boundary of kappa plus kappa the boundary map equals 1, so a cone has no holes.; where the book has it, The cone is Poincare's lemma; name in the Lean file, cone identity, cone has no holes.
+statement, The cylinder of a map is a world.; where the book has it, The cylinder; name in the Lean file, cylinder rule.
+statement, {M} times {M} squared equals {M} squared times {M} for every square matrix.; where the book has it, The Bianchi identity is associativity; name in the Lean file, bianchi.
+statement, The loop of the hollow triangle is a cycle, and it is the boundary of nothing.; where the book has it, Homology; name in the Lean file, loop is a hole.
+statement, A circle that a face wraps twice is not a boundary, but twice the circle is.; where the book has it, A hole only whole numbers see; name in the Lean file, circle is torsion.
+
+What is not in the file.
+Smith normal form and the theorem of pairs and singles, the Euler count, the classification of surfaces, invariance under subdivision, and everything with lengths, angles, or smooth functions.
+Those rest on the proofs in the text, or on the sources it cites.
+The file uses nothing but Lean's core library, so that all of it can be read in one sitting.
+Lean's large library of mathematics, Mathlib, goes much further, and treats homology in far greater generality.
+
+In standard terms: a formal proof in dependent type theory; N. G. de Bruijn began the first system of this kind, Automath, in 1967.

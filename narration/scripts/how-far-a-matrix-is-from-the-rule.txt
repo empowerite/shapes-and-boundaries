@@ -1,0 +1,43 @@
+How far a matrix is from the rule.
+
+A square matrix that breaks the rule is not a world, and nothing in this chapter applies to it.
+It still says where the rule breaks: a nonzero entry {i}, {j} of {D} squared says that the boundary of cell {j} does not close, and that cell {i} is left over.
+A cell whose boundary is a single vertex leaves the empty cell uncanceled, a source with nothing to balance it.
+
+How badly a matrix breaks the rule can be measured by one number.
+
+For every square matrix {D}, with Delta and {K} built as in the harmonic split,
+
+the trace of Delta squared minus the trace of {K} squared equals 4 times the squared norm of {D} squared.
+
+where the squared norm of {D} squared is the sum of the squares of the entries of {D} squared.
+
+Why.
+Expanding, Delta squared minus {K} squared equals 2 times {D} {D} transpose {D} transpose {D} plus 2 times {D} transpose {D} {D} {D} transpose, and moving factors around the trace turns each term into the trace of {D} squared transpose {D} squared.
+It is an elementary identity of the Frobenius norm, the trace of {D} {D} transpose {D} transpose {D} equals the squared norm of {D} squared, which any linear-algebra text has; this book draws nothing from it beyond what it says.
+
+What it means.
+The rule holds exactly when {D} {D} transpose and {D} transpose {D} annihilate each other, which is the harmonic split seen from the other side.
+
+A small world that shows it.
+A single cell that is its own boundary, {D} equals 1, has {D} squared equals 1, the trace of Delta squared equals 4, and the trace of {K} squared equals 0.
+The square of two cells, with the boundary of {x} changed to {v} one plus {v} two minus {v} zero, has one end left over: the squared norm of {D} squared equals 1, the trace of Delta squared equals 140, and the trace of {K} squared equals 136.
+
+Like the harmonic split, the measure treats every cell as having size 1.
+Changing {D} slightly changes the squared norm of {D} squared at the rate 2 {D} transpose {D} squared plus {D} squared {D} transpose, so the transpose appears as soon as one asks how to remove what is left over.
+
+How to compute it.
+The entries of {D} squared are not needed.
+Give each cell plus 1 or minus 1 at random, write the signs as a column {x}, compute {D} of {D} {x}, and add up the squares of its entries.
+Averaged over every choice of signs, the sum is exactly the squared norm of {D} squared.
+One choice costs two passes over the cells, and the average of a few choices is close.
+Michael Hutchinson introduced random signs for sums of this kind in 1989.
+For the broken square of two cells above, every choice of signs gives 1.
+
+What algebra knows about the square-zero matrices.
+Over a field, the square matrices of size {n} with D squared equals zero form an algebraic variety.
+A change of basis, {D} to {P} {D} {P} inverse, keeps it, and its orbits are fixed by the rank alone, from 0 up to {n} over 2; each orbit's closure contains the orbits of smaller rank.
+That is the square-zero case of the closure order on nilpotent matrices, proved by Murray Gerstenhaber (1959 to 61) and Wim Hesselink (1976).
+The graded version, a sequence of matrices whose consecutive products vanish, is the variety of complexes, studied by David Buchsbaum and David Eisenbud and by George Kempf in 1975, and by Corrado De Concini and Elisabetta Strickland in 1981.
+
+In standard terms: the squared norm of {D} squared equals the trace of {D} {D} transpose {D} transpose {D}, the squared Frobenius norm. When {D} squared is multiplication by a fixed element, algebra calls the object a curved complex, as in the matrix factorizations of David Eisenbud (1980); a general {D} squared is not of that form.

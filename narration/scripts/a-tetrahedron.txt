@@ -1,0 +1,36 @@
+A tetrahedron.
+
+Add a fourth vertex {v} three above the triangle, and join it to the other three.
+There are now four triangles and six edges.
+Fill the inside, and the solid is a tetrahedron, written {s} zero-one-two-three.
+
+Its boundary is its four triangles, each turned to face outward:
+
+the boundary of {s} zero-one-two-three equals {f} one-two-three minus {f} zero-two-three plus {f} zero-one-three minus {f} zero-one-two.
+
+Every edge of the tetrahedron lies on exactly two of the triangles.
+Turned outward, the two triangles run along their shared edge in opposite directions.
+So when the boundaries of the four triangles are added, every edge appears once with a plus sign and once with a minus sign, and
+
+the boundary of the boundary of {s} zero-one-two-three equals 0.
+
+Figure 1. A tetrahedron drawn flat: {v} three sits above the middle of the triangle {v} zero {v} one {v} two.
+
+Three cases now share one pattern.
+The edge's ends cancel.
+The face's edges meet end to end.
+The solid's faces meet edge to edge.
+A tetrahedron is the three-dimensional simplex: the simplest solid, with the fewest corners a solid can have.
+The vertex, the edge, and the triangle are the simplices of dimensions 0, 1, and 2.
+
+Solids cancel the same way.
+Put two cubes side by side, sharing one square face, and turn the faces of each cube outward.
+Together they have 11 faces.
+The shared face is outward for one cube and inward for the other, so it appears once with each sign and cancels.
+The other 10 faces survive, and they are the closed surface of the box made of both cubes.
+Stack many small cubes into any solid, and every face inside is shared by two cubes and cancels; only the outer surface is left.
+
+That is where the divergence theorem comes from.
+Add up the flow of a field out of each small cube.
+Flow through an inside face leaves one cube and enters its neighbor, so it cancels, and what is left is the flow out through the outer surface.
+In the limit of small cubes, the flow out of each cube becomes the divergence times its volume, and the sum becomes the integral of the divergence over the solid.

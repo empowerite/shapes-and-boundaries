@@ -1,0 +1,47 @@
+Forms in coordinates.
+
+Differential forms are the continuum's values on cells, and they need a few symbols.
+This section introduces them on the plane, with coordinates {x} and {y}, as the continuum gloss on this chapter's values; Chapter 13 puts the two side by side.
+
+The symbols.
+{d} {x} is the form that eats a small displacement and returns its change in {x}; {d} {y} returns its change in {y}.
+A 1-form is a combination alpha equals {P} {d} {x} plus {Q} {d} {y}, with {P} and {Q} functions of position.
+Integrating it along a curve adds up {P} {d} {x} plus {Q} {d} {y} over the small steps of the curve.
+
+{d} {x} wedge {d} {y} eats a small parallelogram and returns its signed area: positive when its sides turn counterclockwise from the first to the second.
+Swapping the sides swaps the sign, so {d} {y} wedge {d} {x} equals minus {d} {x} wedge {d} {y} and {d} {x} wedge {d} {x} equals 0.
+That rule, the wedge, is what makes forms oriented, as cells are.
+A 2-form on the plane is {F} {d} {x} wedge {d} {y}.
+
+The derivative.
+For a function {f}, {d} {f} equals partial {f} by partial {x} {d} {x} plus partial {f} by partial {y} {d} {y}: the change of {f} along each small step.
+For a 1-form, {d} of {P} {d} {x} plus {Q} {d} {y} equals partial {Q} by partial {x} minus partial {P} by partial {y} {d} {x} wedge {d} {y}: the circulation around each small square.
+The derivative of the derivative is zero, because mixed partial derivatives are equal: {d} of {d} {f}, equals {f} sub {y} {x} minus {f} sub {x} {y} {d} {x} wedge {d} {y} equals 0.
+
+Two more operations.
+The pullback carries a form along a map: if a curve is given by {x} of {t} and {y} of {t}, the form {P} {d} {x} plus {Q} {d} {y} pulls back to {P} dot {x} plus {Q} dot {y} {d} {t} on the curve's parameter, and integrating it is integrating along the curve.
+The interior product {i} sub {X} feeds a vector field {X} into the first slot of a form: {i} sub {X} of {d} {x} wedge {d} {y} equals {X} to the {x} {d} {y} minus {X} to the {y} {d} {x}.
+Chapter 17 uses it, with Cartan's formula {L} {X} equals {i} sub {X} {d} plus {d} {i} sub {X} for the rate of change of a form carried along the flow of {X}.
+
+A small world that shows it.
+Take the unit square with corners {v} zero equals 0, 0, {v} one equals 1, 0, {v} two equals 1, 1, {v} three equals 0, 1.
+Its edges are {e} zero-one along the bottom, {e} one-two up the right side, {e} two-three back along the top, and {e} zero-three up the left side, and its face {f} has boundary {e} zero-one plus {e} one-two plus {e} two-three minus {e} zero-three.
+
+Let alpha equals {x} {d} {y}.
+Integrated over the edges: on {e} zero-one and {e} two-three, {y} does not change, so 0; on {e} one-two, {x} equals 1 and {y} rises by 1, so 1; on {e} zero-three, {x} equals 0, so 0.
+Integrating over each cell turns a form into a value on cells, written {R} alpha, the de Rham map of Chapter 13: here {R} alpha equals 0, 1, 0, 0.
+Its derivative is {d} alpha equals {d} {x} wedge {d} {y}, which integrates to 1, the area, over the face.
+
+Now check the coboundary: {D} two transpose {R} alpha on the face sums {R} alpha around its boundary, 0 plus 1 plus 0 minus 0 equals 1.
+The two agree: integrating the derivative over the face gives what summing the integrals around its edges gives.
+
+The same works one depth down.
+Let {f} equals {x} {y}, with values 0, 0, 1, 0 at the four corners.
+{d} {f} equals {y} {d} {x} plus {x} {d} {y} integrates to 0 on {e} zero-one, 1 on {e} one-two, minus 1 on {e} two-three, and 0 on {e} zero-three.
+The coboundary of the corner values gives the same four numbers: 0 minus 0, 1 minus 0, 0 minus 1, 0 minus 0.
+
+Chapter 13 turns this into a theorem.
+
+Differential forms of every degree and their derivative {d} are Elie Cartan's, from 1899 ("Sur certaines expressions differentielles et le problème de Pfaff"); the wedge product goes back to Hermann Grassmann's Ausdehnungslehre (1844).
+
+In standard terms: the exterior algebra of differential forms on the reals squared, the exterior derivative, pullback, and interior product, as in Harley Flanders' Differential Forms (1963) and Theodore Frankel's The Geometry of Physics.

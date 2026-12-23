@@ -1,0 +1,19 @@
+Drawing a solid flat.
+
+The surface of a solid is a closed surface, and a closed surface cannot be drawn flat without a trick.
+The trick, introduced by Victor Schlegel in 1886, is to look through one face.
+
+Put your eye just outside one face of a convex solid, close enough that every other face is seen through it.
+Project everything onto the plane of that face.
+The chosen face becomes the outer boundary of the picture, and every other face is drawn inside it, without overlap.
+
+A small world that shows it.
+The tetrahedron of Chapter 1 is already drawn this way: the outer triangle {v} zero {v} one {v} two is the face looked through, and {v} three sits inside it.
+The cube becomes a square inside a square, with four quadrilaterals between them.
+
+The picture keeps exactly what a world records: which cells meet which, and how.
+It distorts lengths and angles, which a world does not record anyway.
+So a Schlegel diagram is a faithful drawing of a world.
+What it adds, the positions on the page, is for the reader's eye only.
+
+In standard terms: a Schlegel diagram is a planar embedding of the boundary complex of a polytope minus one face.

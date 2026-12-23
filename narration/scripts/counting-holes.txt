@@ -1,0 +1,29 @@
+Counting holes.
+
+With fractions allowed, the number of independent holes is
+
+holes equals {N} minus 2 times the rank of {D}.
+
+where {N} is the number of cells.
+
+Why.
+The cycles fill {N} minus the rank of {D} independent directions and the boundaries fill the rank of {D}, so the holes fill the difference.
+
+A small world that shows it.
+
+A table on the page.
+world, the empty cell alone; cells {N}, 1; the rank of {D}, 0; holes, 1.
+world, a single vertex; cells {N}, 2; the rank of {D}, 1; holes, 0.
+world, hollow triangle; cells {N}, 7; the rank of {D}, 3; holes, 1.
+world, filled triangle; cells {N}, 8; the rank of {D}, 4; holes, 0.
+world, hollow tetrahedron; cells {N}, 15; the rank of {D}, 7; holes, 1.
+
+What it means.
+{N} and the number of holes always have the same parity, since they differ by twice a rank.
+A world with an odd number of cells always has a hole.
+That is as much of Euler's alternating count as the rule gives with nothing added; the section on parity below says what the rest needs.
+
+How to compute it.
+Row-reduce {D} with fractions allowed, count the pivots, and subtract twice that from {N}.
+
+In standard terms: over a field, the dimension of {H} equals the dimension of {C} minus 2 times the rank of the boundary map; this is the ungraded shadow of the Euler Poincare formula.

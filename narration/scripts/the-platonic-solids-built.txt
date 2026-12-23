@@ -1,0 +1,32 @@
+The Platonic solids built.
+
+The five Platonic solids are the convex solids whose faces are all the same regular polygon, with the same number meeting at every corner.
+Each is a world: build its vertices, attach its edges, attach its faces, and, for the filled solid, attach one cell inside.
+
+A table on the page.
+solid, tetrahedron; vertices, 4; edges, 6; faces, 4.
+solid, cube; vertices, 8; edges, 12; faces, 6.
+solid, octahedron; vertices, 6; edges, 12; faces, 8.
+solid, dodecahedron; vertices, 20; edges, 30; faces, 12.
+solid, icosahedron; vertices, 12; edges, 30; faces, 20.
+
+Figure 7. Each solid turning slowly in space, with its hidden edges dashed, and below it the same solid drawn flat as a Schlegel diagram.
+
+Figure 8. The five Platonic solids and their boundary matrices.
+
+For every row, vertices minus edges plus faces is 2.
+That is Euler's formula, {V} minus {E} plus {F} equals 2, which Euler stated in 1750.
+Chapter 8 shows that it is a statement about holes: the surface of a hollow solid is itself a hole of dimension 2, a closed surface that bounds nothing in the world.
+
+A small world that shows it.
+The cube's faces are squares, so each face is attached along a loop of four edges.
+Each edge lies on exactly two faces, which run along it in opposite directions when both are turned outward.
+So the six faces, added with outward signs, have boundary zero, and they can be filled by one solid cell: the filled cube.
+
+The pairs in the table are telling.
+The cube and the octahedron swap vertices and faces: 8 and 6, with 12 edges each.
+So do the dodecahedron and the icosahedron.
+The tetrahedron is paired with itself.
+Chapter 11 shows why: each is the other turned inside out, and its matrix is the other's transpose.
+
+For more, see regular polytopes and Poincare duality.

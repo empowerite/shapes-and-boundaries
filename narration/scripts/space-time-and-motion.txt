@@ -1,0 +1,19 @@
+Space, time, and motion.
+
+A table on the page. 8 laws follow.
+Energy. By symmetry: the laws do not change with time: translation in time. By the identity: no. In gravity, Einstein's equation and the contracted Bianchi identity give the local law nabla mu {T} to the mu nu equals 0 (Gravity, in summary), which is not yet a conserved total. How far it holds: exact wherever nothing outside changes with time. A curved spacetime in general has no conserved total.
+Momentum. By symmetry: translation in space. By the identity: no. The same local law in gravity. How far it holds: exact in empty space. On a lattice, only up to a step of the reciprocal lattice (Discrete Noether).
+Angular momentum. By symmetry: rotation. By the identity: no. How far it holds: exact for the sum of orbital and spin angular momentum. Neither part need be conserved by itself.
+Uniform motion of the center of energy. By symmetry: change to a moving frame: Lorentz boosts, or Galileo's in Newtonian physics. By the identity: no. How far it holds: exact for an isolated system.
+Mass, in Newtonian quantum mechanics. By symmetry: boosts together with translations: they close only up to a phase, and mass is its coefficient (Bargmann, 1954). By the identity: no. How far it holds: exact there. In relativity the masses of the parts do not add to a conserved total; energy and momentum do.
+Scale and special conformal charges. By symmetry: changes of scale, and the special conformal maps. By the identity: no. How far it holds: only in a theory with no scale of its own. A mass breaks them, and quantum effects usually do too.
+Total energy and momentum of an isolated system with gravity (ADM). By symmetry: translations far from everything, where space is flat (Arnowitt, Deser, and Misner, 1961). By the identity: with a field equation. Einstein's equation writes the total as an integral over a surface at infinity: a boundary term. How far it holds: exact when spacetime is flat far away.
+Komar's current, one for each vector field xi. By symmetry: the freedom to change coordinates, by Noether's second theorem. By the identity: alone. The current is {j} equals {d} star {d} xi, so {d} {j} equals 0 whatever the metric (Komar, 1959). How far it holds: always. It is a physical energy only when xi is a symmetry of the spacetime.
+
+This is the table where the identity gives least.
+No world of cells has a translation or a rotation built in, and nothing in this book derives the conservation of energy, momentum, or angular momentum in flat spacetime.
+Gravity comes closest, and what it gives is a balance at each point.
+To get a total from it, a symmetry has to come back in.
+
+A theory with supersymmetry has conserved supercharges too, which belong in this table with a no.
+No sign of supersymmetry has been seen.

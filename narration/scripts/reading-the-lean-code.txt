@@ -1,0 +1,44 @@
+Reading the Lean code.
+
+Lean is close enough to ordinary mathematics that a reader of this book can follow it, with a little help.
+Start with the definitions, because everything else is about them.
+
+What a world is.
+
+Fin {n} is the type of the numbers from 0 to {n} minus 1, which here are the names of the cells.
+So a chain is a rule that gives each cell a whole number, and a table is a rule that gives a whole number for each row and column.
+The third definition applies a table to a chain: for each row {i}, add up {D} sub {i} {j} {c} sub {j} over the columns.
+For a world's table, that is the boundary, written {D} dot {c}.
+The last says that the table multiplied by itself is zero in every place: D squared equals zero.
+The sign that looks like an upside-down A means "for all".
+
+A statement.
+Here is the claim that attaching keeps the rule, from Chapter 6.
+What is assumed comes before the last colon, each assumption with a name, and what is claimed comes after it.
+
+The four assumptions are the three conditions of the text, and that {D} is a world to begin with.
+Nothing says how many cells there are, so the claim is made for every number of them.
+
+The proof.
+
+Between one line and the next, Lean keeps a list of what is known and what is left to show, and each line changes it.
+The line that begins with show writes out the square of the new matrix, with four terms: {D} squared, then {D} {z}, then the row of {q}, then {z} sub {q}.
+The four lines after it turn those terms into zero, one after another, each with one of the four assumptions.
+It is the same proof as in the text, term by term.
+
+The demonstration shows what Lean had on its list at every line.
+The last choice in its menu is the same proof with one condition taken away.
+
+A few words of the language.
+
+A table on the page.
+word, theorem; what it does, names a statement; its proof follows the sign colon equals.
+word, by; what it does, begins a proof given step by step.
+word, intro {c}; what it does, says: take any {c}.
+word, {r} {w} {h}; what it does, rewrites the goal with an equation {h} that is known.
+word, have {h}; what it does, proves a small fact on the way, and adds it to what is known.
+word, simp; what it does, simplifies, using many small equations at once.
+word, omega; what it does, settles questions about sums and orders of whole numbers.
+word, decide; what it does, settles a question by computing the answer.
+
+In standard terms: tactic proofs in Lean 4; each tactic builds part of a proof term.

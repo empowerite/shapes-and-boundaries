@@ -1,0 +1,11 @@
+Bundles, in one paragraph.
+
+Chapters 14 to 16 use the word bundle, and on a world it means very little.
+A principal bundle with group {G} is the continuum's way of saying that every point has a space of frames, all related by {G}, with no frame preferred.
+On a world, a choice of frame at each vertex is a trivialization, and the element {U} sub {e} on an edge is the transition from the frame at one end to the frame at the other; a change of frames is the gauge change of the last section.
+An associated bundle is what the values live in: a vector space on which {G} acts, such as the three complex numbers of a quark field, carried from vertex to vertex by {U} sub {e}.
+A section is a value at every vertex, and a connection is exactly the {U} sub {e}.
+A bundle over a single cell is always trivial, so on a world the frames and the {U} sub {e} carry everything the book needs, which is why it can do without the word until physics uses it.
+How the topological type of a continuum bundle, such as the one around a magnetic monopole, shows up on a lattice is the subject of the lattice monopoles of Chapter 16.
+
+In standard terms: principal {G}-bundles, associated vector bundles, sections, and connections; lattice gauge fields as transition data on edges.

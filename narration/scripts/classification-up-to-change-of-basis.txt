@@ -1,0 +1,20 @@
+Classification up to change of basis.
+
+Chapter 4 proved that, under any change of cells that whole numbers can undo, every world is a sum of pairs and singles.
+That change is a wider kind of renaming, and under it almost every world becomes the same as many others: a world is then fixed by its number of cells, the rank of {D}, and the invariant factors of {D}.
+
+What it means for graded worlds.
+The change of cells in Chapter 4 may mix cells of different depths.
+If it is required to keep each depth, as the change of basis of a chain complex does, more survives: the Betti number and the torsion of every depth separately.
+That is the graded form of the same theorem, and it is what this chapter's block-by-block Smith normal form computes.
+
+A small world that shows it.
+The filled triangle and a path of three edges both have eight cells, a boundary matrix of rank 4, and no torsion.
+So an ungraded change of cells turns one into the other, although one has a face and the other has none.
+The change mixes faces with vertices and destroys the geometry.
+A change that keeps depths cannot do it: the triangle has 1, 3, 3, 1 cells in depths minus 1 to 2, the path 1, 4, 3, 0.
+
+That is why the book keeps the narrow renaming of Chapter 7.
+The wide one forgets shape.
+
+In standard terms: over a principal ideal domain, a finitely generated free chain complex is a direct sum of elementary complexes the integers and the integers mapped by {d} to the integers in adjacent degrees; without degrees, a free differential module is a sum of the integers and the integers mapped by {d} to the integers.

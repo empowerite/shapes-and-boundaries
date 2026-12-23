@@ -1,0 +1,22 @@
+A group on each edge.
+
+So far a value on a vertex is a number, and comparing the values at two ends of an edge means subtracting them.
+That assumes the two numbers live in the same place.
+
+Often they do not.
+An arrow at one point of a sphere and an arrow at another point lie in different tangent planes.
+A quantum phase at one point and a phase at another are measured against different references.
+To compare them, something must carry one to the other.
+
+A connection on a world puts an element {U} sub {e} of a group on each edge {e}.
+It says how to carry a value from one end of the edge to the other.
+The group might be rotations of the plane, for arrows on a surface, or phases {e} to the {i} theta, for electromagnetism, or larger groups of matrices, for the strong and weak forces.
+
+A small world that shows it.
+On the hollow triangle, put a rotation of the plane on each edge: {U} zero-one, {U} one-two, {U} zero-two.
+A value at each vertex is now an arrow in the plane.
+To compare the arrow at {v} one with the one at {v} zero, rotate it by {U} zero-one first.
+
+Kenneth Wilson used exactly this structure in 1974 to put the strong force on a lattice: a group element on every link.
+
+In standard terms: a discrete connection, or lattice gauge field, with link variables {U} sub {e} in {G}.

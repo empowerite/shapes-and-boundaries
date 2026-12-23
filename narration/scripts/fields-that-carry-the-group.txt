@@ -1,0 +1,15 @@
+Fields that carry the group.
+
+A value on a vertex can carry the group in different ways, and the curvature acts differently on each.
+
+On a field the group acts on directly, such as the quark field of the strong force, a vector of three complex numbers acted on by 3 by 3 matrices:
+
+nabla squared psi equals {F} psi.
+
+On a field that transforms like {F} itself, the adjoint field, such as the gluon field strength:
+
+nabla squared phi equals {F}, phi equals {F} phi minus phi {F}.
+
+On the lattice, the first carries values with {U} sub {e}; the second carries them with {U} sub {e} times {U} sub {e} inverse, conjugation.
+
+In standard terms: the fundamental and adjoint representations.

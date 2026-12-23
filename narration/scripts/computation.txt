@@ -1,0 +1,17 @@
+Computation.
+
+In 1966 Kane Yee placed the electric field of a simulation on the edges of a grid of cells and the magnetic field on the faces.
+With that placement the grid's divergence of its curl is exactly zero, so the simulation keeps the magnetic field free of sources exactly in exact arithmetic, and to rounding error in floating point.
+
+Figure 25. Left: one cell of Yee's grid, with the electric field on edges and the magnetic field on faces.
+
+Whitney had built the same structure for geometry in 1957.
+Enzo Tonti classified the equations of physics by the cells their quantities live on in the 1970s, and his cell method put that classification to computational use.
+Jean-Claude Nedelec gave edge elements in 1980, Alain Bossavit recognized them as Whitney's in 1988, and Robert Kotiuga stressed the homological side of computational electromagnetism through the 1980s.
+Anil Hirani developed a discrete exterior calculus in 2003.
+Douglas Arnold, Richard Falk, and Ragnar Winther showed in 2006 that finite element methods for a wide range of equations are stable when they preserve this structure.
+In solid mechanics, Arnold and Winther found the first stable mixed elements with polynomial shape functions for plane elasticity in 2002, after four decades of attempts, by keeping its own chain with a zero composite.
+
+Yee's grid is stable only when the time step is small enough for the grid's spacing, {c} Delta {t} is at most Delta {x} over the square root of 3 on a cubic grid: the condition of Richard Courant, Kurt Friedrichs, and Hans Lewy (1928). It is a causal cone set by a stability bound, not by {D}.
+
+In standard terms: structure-preserving discretization, and finite element exterior calculus.

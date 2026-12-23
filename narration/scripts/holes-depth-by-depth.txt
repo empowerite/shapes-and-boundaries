@@ -1,0 +1,4 @@
+Chapter eight. Holes, depth by depth.
+
+Chapter 4 counted holes with the rule alone, and could not say what kind of hole it had found.
+With a grading, every hole gets a depth, and counting becomes linear algebra on the blocks of {D}, which finds the same numbers topology finds for smooth shapes.

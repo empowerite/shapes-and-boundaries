@@ -1,0 +1,41 @@
+Lorentzian signature.
+
+Every size so far has been positive.
+Spacetime needs one more kind of metric, and much of Part VI depends on it.
+
+What it means.
+In special relativity the squared interval between two events is
+
+{s} squared equals {c} squared {t} squared minus {x} squared minus {y} squared minus {z} squared.
+
+and the matrix of that form is eta equals diag of 1, minus 1, minus 1, minus 1.
+It is not positive.
+A displacement is timelike when {s} squared is greater than 0, spacelike when {s} squared is less than 0, and null, or lightlike, when {s} squared equals 0.
+The null displacements from an event form its light cone: the paths of light through it.
+A metric with one sign of one kind and the rest of the other is Lorentzian; a metric with all signs positive is Euclidean, or Riemannian.
+Some books write eta equals diag of minus 1, 1, 1, 1; the physics is the same.
+
+What changes with it.
+The Hodge star still exists, with one more sign: on {k}-forms in {n} dimensions, star star equals minus 1 to the {k} of {n} minus {k} plus {s}, where {s} is the number of minus signs in the metric.
+A Euclidean star can already square to minus 1, as on 1-forms in two dimensions; Lorentzian signature adds one sign, so on 2-forms in four dimensions star star is plus 1 for a Euclidean metric and minus 1 for a Lorentzian one.
+The weights {w} sub sigma of the section on sizes can be negative.
+Then the inner product of the section on sizes is not positive, the Laplacian becomes the wave operator, and Hodge's theorem, which counts zero modes, no longer applies as stated.
+A light cone is set by the metric's angles alone: two metrics that differ by a positive factor at each point have the same light cones.
+That is the conformal class of a metric, and Part VI asks how much of it an order can supply.
+
+Where each program stands.
+Most of the discrete physics in this book is Euclidean.
+Wilson's lattice gauge theory, the staggered fermions of Chapter 15, and Regge calculus as usually computed all work in Euclidean signature, with imaginary time, {t} equals minus {i} tau, a step called Wick rotation after Gian-Carlo Wick (1954).
+They do not continue the lattice back to real time.
+Lattice computations of the strong force read masses and matrix elements off Euclidean correlations, and the bridge to a quantum theory in real time is a theorem: Konrad Osterwalder and Robert Schrader showed in 1973 and 1975 that Euclidean correlations with reflection positivity reconstruct one, and Osterwalder and Erhard Seiler proved reflection positivity for lattice gauge theory in 1978.
+Hamiltonian lattice gauge theory, of John Kogut and Leonard Susskind (1975), works in real time with only space discrete.
+The Ponzano Regge model of Part VI is three-dimensional and Euclidean, and is not continued at all.
+Rafael Sorkin gave a Lorentzian Regge calculus in 1975, and the causal dynamical triangulations of Part VI are built with Lorentzian edges, though their sums are computed after a Wick rotation.
+
+A small world that shows it.
+In two dimensions, eta equals diag of 1, minus 1.
+The edge from 0, 0 to 1, 1 in units with {c} equals 1 has {s} squared equals 1 minus 1 equals 0: it is null, and its length is zero although the edge is not.
+A Euclidean size on that edge would be the square root of 2; a Lorentzian one cannot be used to divide by.
+That is the first place where a discrete Lorentzian theory must make a choice the Euclidean one never meets.
+
+In standard terms: pseudo-Riemannian metrics of Lorentzian signature, the light cone, conformal classes, and Wick rotation; Lorentzian Regge calculus (Sorkin 1975).

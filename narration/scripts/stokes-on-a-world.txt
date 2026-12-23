@@ -1,0 +1,27 @@
+Stokes on a world.
+
+The definition of the coboundary, written once for every chain, is a theorem:
+
+the pairing of {D} transpose phi with {c} equals the pairing of phi with {D} {c}.
+
+In words: summing the coboundary of a value over a chain is the same as summing the value over the chain's boundary.
+
+What it means.
+This is Stokes' theorem, exactly.
+In the continuum it reads the integral over {c} of {d} phi equals the integral over the boundary of {c} of phi.
+For a value on vertices and a path, it is the fundamental theorem of calculus: the sum of the differences along a path is the potential difference between its ends.
+For a value on edges and a surface, it is Green's and Stokes' theorems: the total circulation over a surface is the circulation around its edge.
+For a value on faces and a solid, it is the divergence theorem.
+
+A small world that shows it.
+Take the path {e} zero-one plus {e} one-two and the potential phi equals 0, 3, 5.
+Left side: the pairing of {D} transpose phi with {e} zero-one plus {e} one-two equals 3 plus 2 equals 5.
+Right side: the pairing of phi with {v} two minus {v} zero equals 5 minus 0 equals 5.
+
+How to compute it.
+It holds for every matrix, because {a} transpose of {D} transpose {b}, equals {D} {a} transpose {b} is the definition of the transpose.
+The content is in the reading: the transpose of the boundary matrix is the derivative, and Stokes' theorem is the statement that they are transposes.
+
+Stokes' theorem on a world has been checked by machine: stokes in Chapter 20.
+
+In the continuum this is the generalized Stokes theorem; Victor Katz traces its history from Gauss, Ostrogradsky, and Green to Kelvin and Stokes; it went on through Vito Volterra (1889) and Henri Poincare (1899) to Elie Cartan's form for differential forms of every degree (1922, and in full in 1945).

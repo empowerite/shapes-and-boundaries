@@ -1,0 +1,23 @@
+Ordered is more than square zero.
+
+The rule D squared equals zero does not by itself make a world ordered.
+
+A small world that shows it.
+The self-referent pair of Chapter 4, the boundary of {x} equals the boundary of {y} equals {x} minus {y}, has the matrix
+
+The matrix is shown on the page.
+
+Its square is zero, so the rule holds.
+But {x} lies in its own boundary.
+No listing makes this matrix strictly upper triangular, and no shape has a piece whose edge contains the piece itself.
+Worlds like this one have self-reference; they satisfy the rule and have no geometric reading.
+Everything in Chapter 4 holds for them; what follows in this chapter does not.
+
+There is a related trap for matrices that break the rule.
+For any square matrix, ordered implies nilpotent: some power of it is zero, because a strictly upper triangular matrix of size {N} has {D} to the {N} equals 0.
+So the loose ends of an ordered matrix run out: {D} squared lists them, {D} cubed lists the loose ends of those, and the chain stops.
+A zero diagonal is not enough.
+The matrix with rows 0, 1 and 1, 0 has zeros on its diagonal, yet its square is the identity, and no power of it is zero.
+Each of its two cells lies in the other's boundary, a closed path of arrows of length two.
+
+In standard terms: a strictly triangular matrix is nilpotent; a matrix with zero diagonal need not be.

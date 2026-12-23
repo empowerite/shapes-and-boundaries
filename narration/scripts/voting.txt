@@ -1,0 +1,15 @@
+Voting.
+
+The simplest inconsistency is a cycle of three.
+Among three candidates, a majority prefers {v} zero to {v} one, another majority prefers {v} one to {v} two, and a third prefers {v} two to {v} zero.
+The Marquis de Condorcet noticed in 1785 that majority preferences can cycle in this way.
+
+On a world.
+Put the margin of each majority on the edge between its two candidates.
+Around the loop {v} zero to {v} one to {v} two to {v} zero, the margins add to a nonzero number.
+That value is closed, since the graph has no faces, and not exact, since it pairs nonzero with the loop.
+A Condorcet cycle is a value on a loop that no ranking can produce.
+
+Filling the triangle with a face changes nothing about the votes, but it would allow a curl: the circulating part, measured on the face.
+
+In standard terms: the cyclic component in the Hodge decomposition of pairwise preferences.

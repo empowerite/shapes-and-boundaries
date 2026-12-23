@@ -1,0 +1,4 @@
+Chapter four. What the rule alone gives.
+
+Holes, their count, torsion, values, maps, and homotopy all come from D squared equals zero; the harmonic split adds only the silent choice of sizes.
+No depth, no order, and no picture are needed, and this chapter uses none.

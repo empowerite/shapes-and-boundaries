@@ -1,0 +1,29 @@
+Reading a column.
+
+Write each boundary as a column of numbers, one row per cell.
+Put the columns side by side, one per cell.
+The result is the boundary matrix {D}.
+
+Column {j} of {D} is the boundary of cell {j}.
+The entry in row {i} is how many times cell {i} occurs in that boundary, with its sign.
+
+A small world that shows it.
+For the filled triangle, listing the cells as the empty cell, {v} zero, {v} one, {v} two, {e} zero-one, {e} one-two, {e} zero-two, {f} zero-one-two:
+
+The matrix is shown on the page.
+
+Read down the column of {e} one-two: minus 1 at {v} one and plus 1 at {v} two.
+The edge leaves {v} one and arrives at {v} two.
+Read down the column of {f} zero-one-two: the loop {e} zero-one plus {e} one-two minus {e} zero-two.
+Read down the column of a vertex: a single plus 1 in the row of the empty cell.
+
+How to compute it.
+To build {D} from a list of simplices, apply the sign rule to each one and write the result into its column.
+For a face {v} sub {a} {v} sub {b} {v} sub {c} with {a} is less than {b} is less than {c}, the column gets plus 1 at {e} sub {b} {c}, minus 1 at {e} sub {a} {c}, and plus 1 at {e} sub {a} {b}.
+
+At scale.
+Nobody stores the zeros.
+A machine keeps, for each cell, only the short list of the cells in its boundary, with their signs.
+For a world with millions of cells that is the difference between possible and impossible, and Chapter 18 shows how it is done.
+
+In standard terms: {D} is the matrix of the boundary operator partial in the cell basis.

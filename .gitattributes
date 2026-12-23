@@ -1,0 +1,6 @@
+narration/audio/*.mp3 filter=lfs diff=lfs merge=lfs -text
+live/model_q8.gz* filter=lfs diff=lfs merge=lfs -text
+live/ort-wasm.gz* filter=lfs diff=lfs merge=lfs -text
+live/voices/*.bin filter=lfs diff=lfs merge=lfs -text
+web/frontispiece_data.js linguist-generated
+live/ort* linguist-vendored

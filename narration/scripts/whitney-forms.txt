@@ -1,0 +1,69 @@
+Whitney forms.
+
+The de Rham map goes from forms to values.
+Hassler Whitney gave a way back, in his 1957 book Geometric Integration Theory.
+
+On a triangulated shape, each vertex {v} sub {i} has a hat function lambda sub {i}: 1 at {v} sub {i}, 0 at every other vertex, and linear on each simplex.
+The Whitney form of an edge {e} sub {i} {j} is
+
+{W} sub {i} {j} equals lambda sub {i} {d} lambda sub {j} minus lambda sub {j} {d} lambda sub {i}.
+
+For a cell of dimension {k} with corners {v} zero, and so on, {v} sub {k} the general formula is
+
+{W} {v} zero dotsv {k} equals {k}! the sum over {i} equals 0 of to the {k} of minus 1 to the {i} lambda sub {i} {d} lambda zero wedge and so on wedge {d} lambda sub {i} left out wedge and so on wedge {d} lambda sub {k}.
+
+and for an edge, {k} equals 1, it is the formula above.
+The Whitney map {W} sends a value on cells to the sum of each cell's value times its Whitney form.
+
+What it means.
+Whitney forms are the simplest fields that integrate to a chosen value on each cell.
+They are not smooth: they are affine on each simplex, and across a shared edge or face only their tangential parts match.
+That is exactly enough for their integrals over cells, and for Stokes' theorem, to make sense.
+Two facts make them a bridge:
+
+{R} {W} equals 1, {d} {W} equals {W} {D} transpose.
+
+Integrating the Whitney form of a value gives back the value exactly.
+And the derivative of a Whitney form is the Whitney form of the coboundary.
+
+Where they are used.
+Jean-Claude Nedelec introduced the same fields for electromagnetic computation in 1980, as edge elements, and Alain Bossavit recognized them as Whitney's forms in 1988.
+Fields placed on edges and faces keep the structure of Maxwell's equations exactly, which is why such methods do not produce false solutions.
+Arnold, Falk, and Winther built finite element exterior calculus on the same idea in 2006.
+
+A small world that shows it.
+Take the triangle with corners {v} zero equals 0, 0, {v} one equals 1, 0, and {v} two equals 0, 1.
+Its hat functions are lambda zero equals 1 minus {x} minus {y}, lambda one equals {x}, and lambda two equals {y}.
+The Whitney form of the edge {e} zero-one is
+
+{W} zero-one equals lambda zero times {d} lambda one minus lambda one times {d} lambda zero equals 1 minus {x} minus {y} {d} {x} plus {x} {d} {x} plus {d} {y}, equals 1 minus {y} {d} {x} plus {x} {d} {y}.
+
+Integrate it over the three edges.
+Along {e} zero-one, {y} equals 0 and {x} runs from 0 to 1, so it gives 1.
+Along {e} zero-two, {x} equals 0 and {d} {x} equals 0, so it gives 0.
+Along {e} one-two, from 1, 0 to 0, 1, put {x} equals 1 minus {t} and {y} equals {t}; then {d} {x} equals minus {d} {t}, {d} {y} equals {d} {t}, and the form is minus of 1 minus {t} {d} {t} plus 1 minus {t} {d} {t} equals 0, so it gives 0.
+So {W} zero-one integrates to 1 on its own edge and 0 on the others, which is {R} {W} equals 1 for this edge.
+Its derivative is {d} {W} zero-one equals 2 times {d} {x} wedge {d} {y}, which integrates to 1 over the triangle of area one half: the coboundary of the value 1 on {e} zero-one, as {d} {W} equals {W} {D} transpose requires.
+
+The whole square, on this triangle.
+The other two edges have {W} one-two equals minus {y} {d} {x} plus {x} {d} {y} and {W} zero-two equals {y} {d} {x} plus 1 minus {x} {d} {y}, and each integrates to 1 on its own edge and 0 on the others, so {R} {W} equals 1 on all three.
+The face's Whitney form is {W} zero-one-two equals 2 times of lambda zero plus lambda one plus lambda two {d} {x} wedge {d} {y} equals 2 times {d} {x} wedge {d} {y}.
+Then, as forms and not only as integrals,
+
+{d} {W} zero-one equals {d} {W} one-two equals {W} zero-one-two, {d} {W} zero-two equals minus {W} zero-one-two.
+
+which is {d} {W} equals {W} {D} transpose, since the face's boundary is {e} zero-one plus {e} one-two minus {e} zero-two.
+On vertices, {d} lambda zero equals minus {W} zero-one minus {W} zero-two: the hat function's derivative is the Whitney form of the coboundary of the value 1 on {v} zero.
+
+The other order is not exact.
+{R} then {W} is not the identity on forms.
+Take alpha equals {x} {d} {y} on the triangle: its integrals are 0 on {e} zero-one, one half on {e} one-two, and 0 on {e} zero-two, so {W} {R} alpha equals one half {W} one-two equals minus {y} over 2 {d} {x} plus {x} over 2 {d} {y}, which is not {x} {d} {y}.
+But {W} {R} is homotopic to the identity on forms, in the sense of Chapter 4, and that is the proof of de Rham's theorem through Whitney forms: Andre Weil (1952), Whitney (1957), and Jozef Dodziuk (1976).
+
+A table on the page.
+{W} then {R}; exact?, yes: {R} {W} equals 1.
+{R} then {W}; exact?, no: {W} {R} is only homotopic to 1.
+
+Pierre-Arnaud Raviart and Jean-Marie Thomas gave the face elements in 1977, and Ralf Hiptmair the Whitney forms of higher order in 1999.
+
+In standard terms: the Whitney map {W}: {C} to the {k} to Omega to the {k}, a right inverse of {R} and a cochain map; {W} {R} is homologous to eq 1 on forms.

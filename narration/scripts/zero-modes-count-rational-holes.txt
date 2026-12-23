@@ -1,0 +1,41 @@
+Zero modes count rational holes.
+
+The modes of Delta are those of the harmonic split, now with sizes: a vector {v} with Delta {v} equals lambda {v} is a mode, and a zero mode when lambda equals 0.
+
+What it means.
+A zero mode is a chain that is a cycle and a cocycle at once: {D} {v} equals 0 and {D} transpose {v} equals 0.
+It has no boundary, and it is not the boundary of anything in a way the inner product can see.
+The number of independent zero modes in each depth equals the number of holes in that depth, counted with fractions.
+
+A small world that shows it.
+The hollow triangle has one zero mode: the loop {e} zero-one plus {e} one-two minus {e} zero-two, divided by its length.
+That is its one hole.
+The filled triangle has none, and no holes.
+
+How to compute it.
+For a small world, find the eigenvalues of Delta and count the zeros.
+For a large one, let it cool.
+Put random values on the cells of depth {k}, and let them spread as heat does, by Delta.
+Everything fades except the zero modes.
+Start from several random values at once, more of them than there are holes, and the number of independent values left at the end is beta sub {k}.
+Chapter 18 does this for a world of sixteen million cells, and has a demonstration to try.
+
+What the zero modes miss.
+Torsion.
+The projective plane's square form has a hole of order 2 in depth 1.
+Its Laplacian, computed on all six cells, has eigenvalues 2, 2, 4, 4, 8, 8, and no zero.
+With fractions every torsion hole disappears, and so does every zero mode that might have carried it.
+No zero mode, with any sizes, carries torsion.
+
+What the rest of the spectrum sees.
+The nonzero eigenvalues do feel torsion, through their products.
+Compare the face of the projective plane, which wraps its circle twice, with the face of a disc, which wraps it once.
+{D} two transpose {D} two is a single number for each: 2 squared plus 2 squared equals 8 for the projective plane and 1 squared plus 1 squared equals 2 for the disc.
+Their ratio is 4, the square of the order of the torsion.
+In general, determinants of the Laplacians, taken over the right pieces, weight each spanning piece of a world by the square of its torsion; Gil Kalai proved this for simplicial complexes in 1983.
+The same products, assembled across all depths, are the Reidemeister torsion of Kurt Reidemeister and Wolfgang Franz (1935), whose continuum form is the analytic torsion of Daniel Ray and Isadore Singer (1971).
+Jeff Cheeger (1979) and Werner Müller (1978) proved that the two agree on closed manifolds.
+To tell lens spaces apart, Reidemeister's torsion is taken with values twisted by the fundamental group, as in the connections of Chapter 14.
+Art Duval, Caroline Klivans, and Jeremy Martin (2009) gave the simplicial matrix-tree theorem that counts the spanning pieces with these weights.
+
+In standard terms: by Hodge's theorem, the kernel of Delta sub {k} is the same as {H} sub {k} of the world with coefficients in the reals; torsion appears in determinants of Laplacians (Kalai 1983; Reidemeister Franz torsion; Ray Singer analytic torsion), not in kernels.

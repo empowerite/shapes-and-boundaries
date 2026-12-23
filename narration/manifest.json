@@ -1,0 +1,3595 @@
+{
+"about-this-book": {
+"seconds": 179,
+"text": "5e588a54a7795fa4",
+"starts": [
+0.0,
+1.82,
+56.26,
+111.4
+]
+},
+"no-loose-ends-1": {
+"seconds": 9,
+"text": "4c8dc36dabd369f4",
+"starts": [
+0.0,
+2.48
+]
+},
+"wheelers-idea": {
+"seconds": 210,
+"text": "a9f549ad2273e46c",
+"starts": [
+0.0,
+1.86,
+25.56,
+78.53,
+101.04,
+109.55,
+150.62,
+160.58,
+180.64
+]
+},
+"a-closed-loop-has-no-ends": {
+"seconds": 66,
+"text": "a1478542261c2196",
+"starts": [
+0.0,
+2.43,
+14.28,
+21.45,
+33.67,
+59.02
+]
+},
+"one-edge": {
+"seconds": 269,
+"text": "5f9266e269912708",
+"starts": [
+0.0,
+1.6,
+11.76,
+24.61,
+29.22,
+38.56,
+45.65,
+91.58,
+136.73,
+149.07,
+152.89,
+179.81,
+197.57,
+208.81,
+215.15,
+231.75,
+242.93
+]
+},
+"a-triangle": {
+"seconds": 146,
+"text": "ec924b701f2b4359",
+"starts": [
+0.0,
+1.77,
+13.62,
+25.46,
+29.79,
+33.04,
+42.51,
+48.91,
+63.19,
+69.42,
+78.55,
+91.08,
+121.23
+]
+},
+"a-tetrahedron": {
+"seconds": 144,
+"text": "661afd01578ef894",
+"starts": [
+0.0,
+1.88,
+16.2,
+21.09,
+30.6,
+49.78,
+54.44,
+62.93,
+86.27,
+118.1
+]
+},
+"signs-are-orientation": {
+"seconds": 197,
+"text": "b692d2bef211ffad",
+"starts": [
+0.0,
+2.31,
+5.68,
+26.48,
+54.26,
+93.21,
+115.27,
+131.53,
+146.66,
+170.83,
+193.41
+]
+},
+"the-identity-in-one-line": {
+"seconds": 153,
+"text": "9ca8177f3a9ed3f9",
+"starts": [
+0.0,
+2.29,
+23.39,
+26.74,
+53.54,
+79.54,
+83.66,
+88.79,
+112.15,
+139.12
+]
+},
+"shape-and-symmetry": {
+"seconds": 160,
+"text": "e9ced0a200efa4bf",
+"starts": [
+0.0,
+1.97,
+6.09,
+19.7,
+60.68,
+99.46,
+154.77
+]
+},
+"what-the-identity-proves-and-what-it-does-not": {
+"seconds": 91,
+"text": "66b56943b97397f4",
+"starts": [
+0.0,
+3.44,
+11.57,
+28.02,
+41.67,
+58.89,
+80.19
+]
+},
+"a-first-look-at-where-it-shows-up": {
+"seconds": 12,
+"text": "9fb1c5b91e34e06f",
+"starts": [
+0.0,
+3.61
+]
+},
+"currents-in-a-circuit": {
+"seconds": 133,
+"text": "0f672ba25de95ef9",
+"starts": [
+0.0,
+2.09,
+20.25,
+29.53,
+70.53,
+76.96,
+79.63,
+104.8,
+114.04,
+123.52
+]
+},
+"no-magnetic-charges": {
+"seconds": 125,
+"text": "0e7d14e67978fd41",
+"starts": [
+0.0,
+2.26,
+17.18,
+44.89,
+71.56,
+116.3
+]
+},
+"reactions": {
+"seconds": 125,
+"text": "8d82ffcfa9b4d796",
+"starts": [
+0.0,
+1.62,
+7.47,
+32.56,
+40.22,
+42.89,
+67.24,
+109.09
+]
+},
+"double-entry-books": {
+"seconds": 120,
+"text": "58ebdba4878a2400",
+"starts": [
+0.0,
+1.94,
+21.98,
+63.17,
+81.99,
+99.27
+]
+},
+"why-it-keeps-turning-up": {
+"seconds": 75,
+"text": "d7648a73c8a11853",
+"starts": [
+0.0,
+2.09,
+13.7,
+36.19,
+39.05,
+47.95,
+64.98
+]
+},
+"what-comes-next": {
+"seconds": 180,
+"text": "52380ae994a20325",
+"starts": [
+0.0,
+1.86,
+10.67,
+15.73,
+57.58,
+88.22,
+117.39,
+139.49,
+164.3
+]
+},
+"cells-and-the-boundary-matrix": {
+"seconds": 17,
+"text": "412c70c46092fdf5",
+"starts": [
+0.0,
+3.46
+]
+},
+"cells": {
+"seconds": 205,
+"text": "da188e67dd80c649",
+"starts": [
+0.0,
+1.41,
+9.07,
+36.32,
+39.82,
+77.55,
+86.26,
+94.41,
+121.08,
+123.54,
+138.82,
+179.32,
+198.1
+]
+},
+"the-empty-cell": {
+"seconds": 88,
+"text": "e8f87d23a3d61929",
+"starts": [
+0.0,
+1.84,
+8.05,
+37.36,
+61.07,
+71.03
+]
+},
+"vertices-and-antipoints-first-meeting": {
+"seconds": 107,
+"text": "6760561c6c50843b",
+"starts": [
+0.0,
+3.42,
+19.53,
+41.76,
+68.09,
+76.54,
+97.51
+]
+},
+"numbering": {
+"seconds": 63,
+"text": "dda903c5de222e9c",
+"starts": [
+0.0,
+1.5,
+18.74,
+48.18,
+58.76
+]
+},
+"reading-a-column": {
+"seconds": 106,
+"text": "92208a3730c4571b",
+"starts": [
+0.0,
+1.88,
+12.4,
+22.22,
+34.53,
+37.2,
+59.17,
+81.3,
+99.52
+]
+},
+"reading-a-row": {
+"seconds": 105,
+"text": "c2764587602df7d8",
+"starts": [
+0.0,
+1.69,
+5.89,
+19.36,
+46.77,
+61.01,
+82.36,
+98.19
+]
+},
+"the-rule-as-a-matrix": {
+"seconds": 166,
+"text": "7c78269d71d05386",
+"starts": [
+0.0,
+2.2,
+17.33,
+19.68,
+38.79,
+82.29,
+97.48,
+150.62,
+159.31
+]
+},
+"what-the-rule-allows-and-refuses": {
+"seconds": 96,
+"text": "d5d8da6290ef6543",
+"starts": [
+0.0,
+2.8,
+33.24,
+60.02,
+74.89,
+89.06
+]
+},
+"a-cell-with-four-ends": {
+"seconds": 95,
+"text": "472ee7a36c0b1a27",
+"starts": [
+0.0,
+2.16,
+4.63,
+11.53,
+17.25,
+34.98,
+47.7,
+69.22
+]
+},
+"where-an-expert-can-stop": {
+"seconds": 114,
+"text": "89ea796bd4737118",
+"starts": [
+0.0,
+2.37,
+8.39,
+29.23,
+79.71,
+85.87
+]
+},
+"cell-complexes": {
+"seconds": 122,
+"text": "486200b6ace4c2a1",
+"starts": [
+0.0,
+1.97,
+10.44,
+40.03,
+57.99,
+82.85,
+87.85,
+90.51,
+104.28,
+117.31
+]
+},
+"what-the-rule-alone-gives": {
+"seconds": 19,
+"text": "3e2a0dbc5aa03857",
+"starts": [
+0.0,
+3.16
+]
+},
+"what-this-chapter-assumes": {
+"seconds": 119,
+"text": "6dd78474616eae2a",
+"starts": [
+0.0,
+2.24,
+26.31,
+43.63,
+47.01,
+75.92,
+90.09
+]
+},
+"chains": {
+"seconds": 102,
+"text": "f865f469a42fe8a9",
+"starts": [
+0.0,
+1.43,
+16.45,
+35.55,
+44.28,
+59.58,
+65.21,
+77.22,
+91.9
+]
+},
+"cycles": {
+"seconds": 79,
+"text": "e4ce4d0ef5447052",
+"starts": [
+0.0,
+1.5,
+9.03,
+38.26,
+52.68,
+59.85,
+72.95
+]
+},
+"boundaries": {
+"seconds": 76,
+"text": "c9d9333d6fc79726",
+"starts": [
+0.0,
+1.54,
+10.44,
+24.99,
+52.04,
+58.27,
+66.41
+]
+},
+"homologous-chains": {
+"seconds": 133,
+"text": "85ea3c3cb5df922d",
+"starts": [
+0.0,
+2.05,
+6.47,
+16.41,
+36.06,
+42.79,
+70.52,
+82.02,
+124.54
+]
+},
+"homology": {
+"seconds": 215,
+"text": "816ff8e2c871e5b1",
+"starts": [
+0.0,
+1.65,
+10.37,
+27.61,
+30.71,
+37.09,
+44.5,
+46.89,
+83.04,
+102.2,
+121.24,
+198.24
+]
+},
+"counting-holes": {
+"seconds": 93,
+"text": "29d28fd6b8463af1",
+"starts": [
+0.0,
+1.73,
+5.83,
+9.57,
+12.19,
+22.16,
+24.55,
+52.24,
+72.47,
+79.7
+]
+},
+"every-world-is-pairs-and-singles": {
+"seconds": 274,
+"text": "17beff0c1aa2f019",
+"starts": [
+0.0,
+2.78,
+12.12,
+28.19,
+37.9,
+66.7,
+90.73,
+114.79,
+168.16,
+195.88,
+204.46,
+228.06,
+249.11
+]
+},
+"cells-with-many-ends": {
+"seconds": 216,
+"text": "f1a7a185450c866e",
+"starts": [
+0.0,
+2.05,
+12.1,
+15.52,
+21.58,
+52.86,
+56.87,
+66.92,
+118.27,
+143.12,
+154.73,
+207.93
+]
+},
+"values-and-the-transpose": {
+"seconds": 113,
+"text": "4d0c97f9bfab5394",
+"starts": [
+0.0,
+2.33,
+19.48,
+25.07,
+30.99,
+45.45,
+59.24,
+67.82,
+80.41,
+94.47
+]
+},
+"the-harmonic-split": {
+"seconds": 214,
+"text": "42714317c47dc113",
+"starts": [
+0.0,
+2.14,
+14.87,
+22.9,
+65.88,
+101.91,
+126.21,
+143.75,
+185.07
+]
+},
+"how-far-a-matrix-is-from-the-rule": {
+"seconds": 259,
+"text": "e93efaadb515b5ff",
+"starts": [
+0.0,
+2.78,
+27.7,
+32.33,
+38.09,
+45.54,
+51.49,
+82.75,
+93.65,
+123.61,
+143.24,
+180.97,
+234.37
+]
+},
+"maps-and-homotopy": {
+"seconds": 159,
+"text": "ec77a2d16105ed39",
+"starts": [
+0.0,
+2.09,
+12.36,
+15.05,
+26.72,
+31.8,
+35.54,
+45.35,
+61.03,
+86.15,
+92.29,
+111.35,
+140.45,
+146.81
+]
+},
+"the-cone-of-a-map": {
+"seconds": 170,
+"text": "574ca9f62755a079",
+"starts": [
+0.0,
+1.92,
+13.15,
+15.82,
+30.88,
+43.81,
+48.7,
+54.01,
+66.62,
+85.34,
+129.07,
+139.67,
+147.23,
+153.12
+]
+},
+"what-needs-a-parity": {
+"seconds": 267,
+"text": "faf18241c45404e4",
+"starts": [
+0.0,
+1.99,
+5.3,
+34.63,
+91.38,
+121.97,
+149.94,
+172.32,
+211.17,
+236.24,
+252.77
+]
+},
+"order-depth-and-grading": {
+"seconds": 19,
+"text": "267bc12b76236d04",
+"starts": [
+0.0,
+3.33
+]
+},
+"two-assumptions-and-what-they-cost": {
+"seconds": 115,
+"text": "cd2775172e7a98dd",
+"starts": [
+0.0,
+2.73,
+19.31,
+55.19,
+61.34,
+91.89,
+104.56
+]
+},
+"order": {
+"seconds": 105,
+"text": "dc721d2f718b9794",
+"starts": [
+0.0,
+1.45,
+19.12,
+40.88,
+57.89,
+84.73,
+95.61
+]
+},
+"depth": {
+"seconds": 95,
+"text": "51d8a5aabfa191dc",
+"starts": [
+0.0,
+1.33,
+14.58,
+30.66,
+48.78,
+63.69,
+89.1
+]
+},
+"depth-and-dimension": {
+"seconds": 161,
+"text": "b6445ba1581ae108",
+"starts": [
+0.0,
+1.86,
+18.97,
+63.58,
+89.97,
+118.07,
+145.91
+]
+},
+"blocks": {
+"seconds": 67,
+"text": "80f2a62e828f2499",
+"starts": [
+0.0,
+1.41,
+16.03,
+18.7,
+28.55,
+32.57,
+35.24,
+45.07,
+56.43
+]
+},
+"graded-worlds": {
+"seconds": 165,
+"text": "2d96a02b19cdfa18",
+"starts": [
+0.0,
+1.84,
+21.85,
+52.06,
+82.46,
+89.55,
+97.17,
+114.28,
+141.16,
+152.43
+]
+},
+"ordered-is-more-than-square-zero": {
+"seconds": 97,
+"text": "b28719b9daf2bd65",
+"starts": [
+0.0,
+2.63,
+8.01,
+19.36,
+22.03,
+46.67,
+88.86
+]
+},
+"worlds-that-are-not-graded": {
+"seconds": 89,
+"text": "431a16af0d921027",
+"starts": [
+0.0,
+2.37,
+10.82,
+16.09,
+23.43,
+47.05,
+77.39
+]
+},
+"seeing-the-blocks": {
+"seconds": 79,
+"text": "ec21434feed4db88",
+"starts": [
+0.0,
+1.79,
+6.79,
+25.5,
+27.53,
+53.47,
+73.34
+]
+},
+"what-survives-without-a-grading": {
+"seconds": 136,
+"text": "5f3265d96232746b",
+"starts": [
+0.0,
+2.56,
+22.19,
+107.23
+]
+},
+"building-worlds": {
+"seconds": 20,
+"text": "2372441bcba0e3a4",
+"starts": [
+0.0,
+2.73
+]
+},
+"attaching-a-cell": {
+"seconds": 108,
+"text": "87ab9b79d3552cda",
+"starts": [
+0.0,
+1.94,
+13.15,
+19.85,
+23.09,
+31.63,
+45.58,
+50.54,
+89.68,
+97.87
+]
+},
+"attaching-keeps-the-rule-and-the-order": {
+"seconds": 84,
+"text": "bc2b8379d84f98b8",
+"starts": [
+0.0,
+2.86,
+5.53,
+9.76,
+22.97,
+49.21,
+60.86,
+78.29
+]
+},
+"attaching-builds-every-ordered-world": {
+"seconds": 156,
+"text": "02d4d6e54a6b026d",
+"starts": [
+0.0,
+3.1,
+14.45,
+41.65,
+60.66,
+88.29,
+137.61,
+145.91
+]
+},
+"the-cone": {
+"seconds": 132,
+"text": "7eee757fc635c80e",
+"starts": [
+0.0,
+1.5,
+5.21,
+20.47,
+28.09,
+65.14,
+116.27,
+122.84
+]
+},
+"the-cone-is-poincarés-lemma": {
+"seconds": 140,
+"text": "14086c5bb1fd401e",
+"starts": [
+0.0,
+2.48,
+5.4,
+10.16,
+19.47,
+72.05,
+77.71,
+107.02,
+128.04
+]
+},
+"maps-between-worlds": {
+"seconds": 75,
+"text": "9b61d7b93577450a",
+"starts": [
+0.0,
+2.09,
+20.31,
+32.46,
+69.42
+]
+},
+"chain-homotopy": {
+"seconds": 126,
+"text": "b95dad78e0941ad3",
+"starts": [
+0.0,
+1.92,
+24.03,
+35.12,
+43.1,
+93.49,
+118.28,
+121.25
+]
+},
+"homotopy-invariance": {
+"seconds": 83,
+"text": "50675c6946a035d3",
+"starts": [
+0.0,
+2.2,
+20.72,
+44.38,
+70.03,
+77.73
+]
+},
+"the-cylinder": {
+"seconds": 138,
+"text": "b6f4f8e91b88947b",
+"starts": [
+0.0,
+1.6,
+5.27,
+20.08,
+28.45,
+40.72,
+72.53,
+83.24,
+92.84,
+132.18
+]
+},
+"a-world-joined-to-itself": {
+"seconds": 127,
+"text": "c4ce0ca020a33c91",
+"starts": [
+0.0,
+2.41,
+10.61,
+23.07,
+69.02,
+94.3,
+116.02,
+121.02
+]
+},
+"when-nothing-is-built-over-a-fixed-part": {
+"seconds": 71,
+"text": "aa9facd69433e4ae",
+"starts": [
+0.0,
+2.84,
+10.91,
+27.44,
+56.12,
+63.46
+]
+},
+"drawing-a-solid-flat": {
+"seconds": 81,
+"text": "8f38b6507b1cb06f",
+"starts": [
+0.0,
+2.09,
+15.81,
+34.78,
+53.79,
+72.67
+]
+},
+"the-platonic-solids-built": {
+"seconds": 135,
+"text": "ec2bccfad0062d7b",
+"starts": [
+0.0,
+2.37,
+21.53,
+46.19,
+56.78,
+61.75,
+84.62,
+109.14,
+131.33
+]
+},
+"renaming-and-counting-worlds": {
+"seconds": 13,
+"text": "80ea26c2ad21dc2a",
+"starts": [
+0.0,
+3.48
+]
+},
+"renaming": {
+"seconds": 86,
+"text": "11f6ddeb2c7872ea",
+"starts": [
+0.0,
+1.58,
+6.36,
+19.51,
+46.54,
+70.69,
+78.48
+]
+},
+"one-cell-two-readings": {
+"seconds": 89,
+"text": "339e1542393276d6",
+"starts": [
+0.0,
+2.2,
+6.26,
+47.47,
+63.13,
+74.63,
+84.77
+]
+},
+"what-the-symmetry-gives": {
+"seconds": 65,
+"text": "01d613e55646bf6b",
+"starts": [
+0.0,
+2.07,
+14.6,
+50.58
+]
+},
+"a-census-of-small-worlds": {
+"seconds": 141,
+"text": "512de29e243cbdff",
+"starts": [
+0.0,
+2.5,
+5.42,
+25.93,
+49.01,
+68.88,
+76.09,
+116.88,
+132.13
+]
+},
+"the-geometric-worlds-are-few": {
+"seconds": 83,
+"text": "1212f6de2e6720e5",
+"starts": [
+0.0,
+2.65,
+13.79,
+30.45,
+46.22,
+72.23
+]
+},
+"where-the-larger-counts-are": {
+"seconds": 78,
+"text": "9d4111d2c1b28185",
+"starts": [
+0.0,
+2.16,
+30.75,
+61.94
+]
+},
+"holes-depth-by-depth": {
+"seconds": 20,
+"text": "b4222f6473442d11",
+"starts": [
+0.0,
+3.1
+]
+},
+"holes-by-depth": {
+"seconds": 133,
+"text": "a0e6eca2b5ffeb09",
+"starts": [
+0.0,
+1.82,
+10.2,
+32.71,
+39.35,
+47.74,
+50.13,
+87.24,
+101.71,
+120.12
+]
+},
+"betti-numbers": {
+"seconds": 147,
+"text": "a49e117c1265e419",
+"starts": [
+0.0,
+1.73,
+9.18,
+31.75,
+46.82,
+50.96,
+59.75,
+83.97,
+96.53,
+106.99,
+133.06
+]
+},
+"the-euler-count": {
+"seconds": 191,
+"text": "d5eb63d5ef958b08",
+"starts": [
+0.0,
+1.79,
+13.91,
+22.19,
+37.34,
+61.15,
+70.78,
+100.75,
+117.59,
+132.33,
+179.01
+]
+},
+"why-the-empty-cell-matters-for-counting": {
+"seconds": 82,
+"text": "a5ead8a5ecf0f3e9",
+"starts": [
+0.0,
+2.99,
+10.67,
+38.77,
+59.87,
+70.2
+]
+},
+"a-hole-only-whole-numbers-see": {
+"seconds": 104,
+"text": "67614622316f7554",
+"starts": [
+0.0,
+2.52,
+13.72,
+33.89,
+39.22,
+43.36,
+57.89,
+76.43,
+85.67,
+98.65
+]
+},
+"torsion-coefficients": {
+"seconds": 143,
+"text": "50bffb2614ad15ac",
+"starts": [
+0.0,
+2.05,
+22.75,
+43.51,
+51.62,
+54.01,
+72.55,
+87.76,
+127.63
+]
+},
+"smith-normal-form": {
+"seconds": 118,
+"text": "ce45971344658881",
+"starts": [
+0.0,
+2.2,
+28.49,
+43.14,
+46.82,
+78.24,
+93.58,
+97.11,
+110.36
+]
+},
+"classification-up-to-change-of-basis": {
+"seconds": 110,
+"text": "1923f7366cc32623",
+"starts": [
+0.0,
+3.03,
+25.69,
+51.14,
+81.27,
+87.33
+]
+},
+"torsion-from-small-entries": {
+"seconds": 117,
+"text": "5fd8ccc7638ab83e",
+"starts": [
+0.0,
+2.39,
+5.32,
+14.28,
+22.9,
+65.33,
+86.47,
+104.48
+]
+},
+"which-numbers-you-count-with": {
+"seconds": 107,
+"text": "766abb17e4ef1eaa",
+"starts": [
+0.0,
+2.29,
+8.56,
+31.97,
+42.34,
+62.75,
+71.33,
+99.35
+]
+},
+"holes-are-intrinsic": {
+"seconds": 69,
+"text": "726c129e1ce9f54a",
+"starts": [
+0.0,
+2.07,
+11.59,
+32.07,
+52.75,
+61.9
+]
+},
+"exact-sequences": {
+"seconds": 184,
+"text": "cae217a90f22b356",
+"starts": [
+0.0,
+1.99,
+27.87,
+50.03,
+66.34,
+79.31,
+94.71,
+138.53,
+154.19,
+162.56,
+168.4
+]
+},
+"products-of-worlds": {
+"seconds": 141,
+"text": "af4edc3a8fee1771",
+"starts": [
+0.0,
+2.11,
+4.38,
+17.29,
+25.95,
+50.72,
+67.32,
+74.94,
+81.24,
+118.61
+]
+},
+"values-on-cells": {
+"seconds": 17,
+"text": "4fac1c047c930987",
+"starts": [
+0.0,
+2.9
+]
+},
+"values-on-cells-1": {
+"seconds": 84,
+"text": "e08bdc51f6fe1e0a",
+"starts": [
+0.0,
+2.01,
+15.66,
+28.49,
+44.62,
+58.64,
+72.34
+]
+},
+"two-kinds-of-vector": {
+"seconds": 135,
+"text": "e87bd76dfd5e0323",
+"starts": [
+0.0,
+2.11,
+8.22,
+34.42,
+46.09,
+65.1,
+117.43
+]
+},
+"the-pairing": {
+"seconds": 88,
+"text": "312aeaa84be6da4b",
+"starts": [
+0.0,
+1.56,
+4.29,
+10.99,
+15.48,
+40.63,
+62.67,
+75.88
+]
+},
+"the-coboundary": {
+"seconds": 151,
+"text": "3802f17edb0360a1",
+"starts": [
+0.0,
+1.77,
+13.25,
+18.99,
+23.63,
+35.11,
+48.42,
+65.36,
+110.37,
+130.09,
+136.51
+]
+},
+"stokes-on-a-world": {
+"seconds": 133,
+"text": "02a6a45ade56e5d0",
+"starts": [
+0.0,
+1.94,
+7.37,
+12.96,
+21.0,
+58.03,
+82.12,
+103.1,
+108.79
+]
+},
+"closed-and-exact-values": {
+"seconds": 122,
+"text": "46fb6239d55280c5",
+"starts": [
+0.0,
+2.37,
+8.37,
+13.13,
+23.35,
+50.1,
+69.52,
+94.78,
+114.97
+]
+},
+"cohomology": {
+"seconds": 131,
+"text": "e0170f3defe0915c",
+"starts": [
+0.0,
+1.75,
+11.27,
+24.37,
+45.92,
+84.36,
+108.17
+]
+},
+"kirchhoffs-voltage-law-correctly": {
+"seconds": 183,
+"text": "af0911d817548feb",
+"starts": [
+0.0,
+2.69,
+15.94,
+30.66,
+48.82,
+58.1,
+77.58,
+162.03,
+170.48
+]
+},
+"potentials": {
+"seconds": 144,
+"text": "2eb6a2f876107add",
+"starts": [
+0.0,
+1.58,
+4.83,
+31.71,
+54.77,
+80.33,
+115.49,
+134.86
+]
+},
+"what-the-transpose-did-not-need": {
+"seconds": 71,
+"text": "993a4dcf510d076e",
+"starts": [
+0.0,
+2.73,
+6.83,
+28.7,
+39.67,
+63.61
+]
+},
+"kirchhoff-complete": {
+"seconds": 83,
+"text": "c3dab5745a35847a",
+"starts": [
+0.0,
+1.88,
+5.87,
+35.31,
+45.51,
+60.41,
+74.06
+]
+},
+"forms-in-coordinates": {
+"seconds": 302,
+"text": "54e25db5e4da7ed1",
+"starts": [
+0.0,
+2.24,
+20.02,
+43.89,
+70.88,
+108.21,
+150.98,
+178.57,
+215.41,
+234.4,
+262.62,
+266.02,
+284.17
+]
+},
+"surfaces": {
+"seconds": 12,
+"text": "8a6252d237b1b5d2",
+"starts": [
+0.0,
+2.46
+]
+},
+"gluing-a-square": {
+"seconds": 100,
+"text": "3fe83e9173138326",
+"starts": [
+0.0,
+1.88,
+10.52,
+40.9,
+58.81,
+83.58,
+89.68
+]
+},
+"the-cylinder-and-the-torus": {
+"seconds": 93,
+"text": "e9d5120640b79883",
+"starts": [
+0.0,
+2.46,
+23.37,
+31.73,
+34.12,
+51.96,
+63.63,
+88.04
+]
+},
+"the-möbius-strip-and-the-klein-bottle": {
+"seconds": 93,
+"text": "c6d207b588c70d03",
+"starts": [
+0.0,
+2.88,
+19.55,
+36.85,
+55.8,
+59.49,
+77.37
+]
+},
+"the-projective-plane": {
+"seconds": 83,
+"text": "6036af10bb221cee",
+"starts": [
+0.0,
+2.03,
+16.6,
+37.51,
+42.85,
+60.39,
+69.95
+]
+},
+"square-forms": {
+"seconds": 144,
+"text": "663cf4f447444954",
+"starts": [
+0.0,
+1.82,
+44.2,
+69.31,
+84.55,
+99.72,
+129.38
+]
+},
+"triangulated-forms": {
+"seconds": 78,
+"text": "658792bf50f8f560",
+"starts": [
+0.0,
+2.29,
+20.81,
+33.42,
+50.51,
+66.19
+]
+},
+"invariance-under-subdivision": {
+"seconds": 225,
+"text": "df79d87cfda173f7",
+"starts": [
+0.0,
+2.58,
+12.74,
+31.15,
+55.07,
+61.88,
+115.25,
+182.7,
+189.93,
+207.56,
+214.98
+]
+},
+"one-shape-many-worlds": {
+"seconds": 192,
+"text": "f2fa9ab25c1db865",
+"starts": [
+0.0,
+2.2,
+11.65,
+39.65,
+77.98,
+132.5,
+154.61
+]
+},
+"renaming-is-not-topology": {
+"seconds": 85,
+"text": "31324da8c6d13567",
+"starts": [
+0.0,
+2.54,
+7.88,
+33.99,
+37.49,
+56.25,
+75.49
+]
+},
+"what-makes-a-surface": {
+"seconds": 242,
+"text": "5dc1d9e76ea2597a",
+"starts": [
+0.0,
+2.01,
+10.1,
+14.96,
+44.21,
+53.86,
+69.22,
+99.15,
+108.12,
+133.76,
+193.93,
+222.35
+]
+},
+"orientable": {
+"seconds": 107,
+"text": "164d864ae16d3f71",
+"starts": [
+0.0,
+1.71,
+12.23,
+34.65,
+51.34,
+80.63,
+100.33
+]
+},
+"counting-orientability": {
+"seconds": 258,
+"text": "6b5552040e7d0d85",
+"starts": [
+0.0,
+2.35,
+4.87,
+29.32,
+37.54,
+75.23,
+80.91,
+102.14,
+114.17,
+129.21,
+178.23,
+206.16,
+223.23
+]
+},
+"euler-count-and-genus": {
+"seconds": 139,
+"text": "56854927531ce487",
+"starts": [
+0.0,
+2.22,
+13.3,
+16.18,
+18.57,
+53.79,
+72.88,
+102.2,
+128.08
+]
+},
+"classification": {
+"seconds": 134,
+"text": "5b87a8ac12d325cb",
+"starts": [
+0.0,
+1.86,
+8.97,
+31.18,
+59.38,
+76.47,
+91.41,
+99.03
+]
+},
+"normal-forms": {
+"seconds": 95,
+"text": "a0a17902a636c83b",
+"starts": [
+0.0,
+1.86,
+8.79,
+36.27,
+48.46,
+64.8,
+89.06
+]
+},
+"loops-up-to-deformation": {
+"seconds": 102,
+"text": "f38fb917eb91984c",
+"starts": [
+0.0,
+2.22,
+8.86,
+34.18,
+47.84,
+91.78
+]
+},
+"from-loops-to-holes": {
+"seconds": 100,
+"text": "cf6f110489d00354",
+"starts": [
+0.0,
+2.09,
+7.0,
+29.02,
+57.46,
+90.29
+]
+},
+"riemann-surfaces": {
+"seconds": 74,
+"text": "57447a2e15ad04d7",
+"starts": [
+0.0,
+1.97,
+16.03,
+35.53,
+55.95,
+72.06
+]
+},
+"flows-and-the-euler-count": {
+"seconds": 58,
+"text": "9c9dce295a15c3dd",
+"starts": [
+0.0,
+2.33,
+22.75,
+43.14,
+47.56
+]
+},
+"discrete-flows": {
+"seconds": 123,
+"text": "d4b1d77df8d0094c",
+"starts": [
+0.0,
+1.86,
+39.36,
+62.3,
+74.95,
+114.45
+]
+},
+"duality": {
+"seconds": 17,
+"text": "64436827ec9917ca",
+"starts": [
+0.0,
+2.35
+]
+},
+"the-platonic-duals": {
+"seconds": 68,
+"text": "428c6d3aafe5060f",
+"starts": [
+0.0,
+1.97,
+24.13,
+35.53,
+63.33
+]
+},
+"the-dual-world": {
+"seconds": 113,
+"text": "004bf2aeec1781aa",
+"starts": [
+0.0,
+1.86,
+8.5,
+14.51,
+36.32,
+45.41,
+88.42,
+105.31
+]
+},
+"its-blocks-are-transposes-in-reverse": {
+"seconds": 125,
+"text": "3e787650b9e90033",
+"starts": [
+0.0,
+2.88,
+6.94,
+12.94,
+23.16,
+51.96,
+60.88,
+66.3,
+95.74,
+115.82
+]
+},
+"worked-the-cube-and-the-octahedron": {
+"seconds": 96,
+"text": "f3f33f3571b10fc9",
+"starts": [
+0.0,
+2.78,
+24.79,
+27.46,
+47.01,
+85.11
+]
+},
+"poincaré-duality-of-holes": {
+"seconds": 155,
+"text": "599f4dc108ff5991",
+"starts": [
+0.0,
+2.43,
+25.54,
+53.92,
+59.42,
+74.04,
+96.89,
+120.94,
+138.28
+]
+},
+"torsion-shifts-by-one": {
+"seconds": 155,
+"text": "a549b3afb3ef315e",
+"starts": [
+0.0,
+2.24,
+13.98,
+23.56,
+42.21,
+67.96,
+72.81,
+94.53,
+105.09,
+146.66
+]
+},
+"intersection-numbers": {
+"seconds": 166,
+"text": "3fe60fee083f2c8e",
+"starts": [
+0.0,
+2.05,
+5.47,
+28.49,
+55.52,
+114.7,
+131.91,
+147.34
+]
+},
+"only-for-orientable-worlds-over-the-whole-numbers": {
+"seconds": 80,
+"text": "9d56289e62bab039",
+"starts": [
+0.0,
+3.91,
+17.63,
+44.02,
+67.94
+]
+},
+"what-duality-says-about-the-transpose": {
+"seconds": 79,
+"text": "2d7839f37d77ad50",
+"starts": [
+0.0,
+2.99,
+17.73,
+32.88,
+52.45,
+74.89
+]
+},
+"what-a-metric-adds": {
+"seconds": 13,
+"text": "a17dc515fc51233f",
+"starts": [
+0.0,
+3.01
+]
+},
+"the-silent-choice": {
+"seconds": 113,
+"text": "6461a1c6ccf58fee",
+"starts": [
+0.0,
+1.88,
+13.57,
+29.17,
+52.21,
+78.69,
+94.71,
+103.53
+]
+},
+"sizes-on-cells": {
+"seconds": 138,
+"text": "a28a474b30ce9001",
+"starts": [
+0.0,
+2.01,
+14.96,
+41.14,
+59.64,
+87.42,
+112.74,
+126.4
+]
+},
+"the-hodge-star-discrete": {
+"seconds": 150,
+"text": "a5208c1e435ccd16",
+"starts": [
+0.0,
+2.31,
+16.69,
+32.65,
+39.58,
+67.41,
+107.87,
+129.83
+]
+},
+"the-laplacian": {
+"seconds": 110,
+"text": "36561c39ce844898",
+"starts": [
+0.0,
+1.79,
+7.86,
+11.51,
+15.5,
+28.62,
+33.83,
+36.5,
+48.87,
+59.48,
+67.35,
+71.47,
+96.44
+]
+},
+"two-laplacians-and-their-sum": {
+"seconds": 84,
+"text": "38c65761014310bf",
+"starts": [
+0.0,
+2.58,
+6.66,
+27.17,
+42.1,
+56.85,
+71.7
+]
+},
+"the-laplacian-at-every-depth": {
+"seconds": 169,
+"text": "47b27a6faf401bc5",
+"starts": [
+0.0,
+2.52,
+12.25,
+26.42,
+33.27,
+55.78,
+61.09,
+77.93,
+93.03,
+136.32,
+150.53
+]
+},
+"zero-modes-count-rational-holes": {
+"seconds": 221,
+"text": "bb2c9b7d0197dfe4",
+"starts": [
+0.0,
+2.88,
+15.32,
+39.35,
+55.43,
+89.69,
+115.34,
+200.64
+]
+},
+"hodges-theorem": {
+"seconds": 133,
+"text": "8e12fb6a7e5c2dde",
+"starts": [
+0.0,
+1.84,
+6.51,
+24.05,
+46.86,
+59.6,
+95.99
+]
+},
+"the-rest-of-the-spectrum-depends-on-the-metric": {
+"seconds": 71,
+"text": "b51d1d5a540ea9b5",
+"starts": [
+0.0,
+3.37,
+8.62,
+26.55,
+30.37,
+58.94
+]
+},
+"lorentzian-signature": {
+"seconds": 256,
+"text": "b03764b4226fb353",
+"starts": [
+0.0,
+2.16,
+10.54,
+16.31,
+23.03,
+64.67,
+126.17,
+212.39,
+243.09
+]
+},
+"circuits-again": {
+"seconds": 184,
+"text": "dde53e0d3ca8ed73",
+"starts": [
+0.0,
+1.82,
+11.74,
+42.21,
+49.53,
+61.41,
+67.0,
+119.84,
+127.25,
+156.41,
+162.13,
+173.89
+]
+},
+"two-resistors-in-parallel": {
+"seconds": 114,
+"text": "81f84df1a7e469a8",
+"starts": [
+0.0,
+2.52,
+12.89,
+33.48,
+36.15,
+48.18,
+57.06,
+62.63,
+74.94,
+87.02,
+89.69,
+103.33
+]
+},
+"the-circuit-as-hodge-theory": {
+"seconds": 169,
+"text": "5d7c74420815eae0",
+"starts": [
+0.0,
+2.26,
+7.64,
+25.2,
+29.92,
+56.72,
+97.67,
+113.46,
+158.73
+]
+},
+"heat-and-waves": {
+"seconds": 166,
+"text": "64fdb3109aaaa873",
+"starts": [
+0.0,
+1.79,
+5.98,
+26.14,
+41.25,
+62.09,
+131.33,
+149.98,
+160.35
+]
+},
+"d-dtop": {
+"seconds": 109,
+"text": "4943ecbd9b38e820",
+"starts": [
+0.0,
+2.22,
+4.72,
+14.66,
+17.12,
+32.42,
+62.29,
+87.21,
+98.97
+]
+},
+"telling-the-modes-apart": {
+"seconds": 115,
+"text": "768ab6b799559841",
+"starts": [
+0.0,
+2.18,
+6.85,
+10.87,
+19.91,
+39.5,
+50.19,
+86.86,
+104.8,
+110.74
+]
+},
+"the-index-of-d-dtop": {
+"seconds": 214,
+"text": "f66903b40d310796",
+"starts": [
+0.0,
+2.95,
+20.42,
+43.89,
+56.48,
+64.67,
+90.28,
+136.48,
+199.85
+]
+},
+"from-cochains-to-forms": {
+"seconds": 20,
+"text": "a1b2ac70a4f31e2d",
+"starts": [
+0.0,
+3.74
+]
+},
+"integrating-a-form-over-cells": {
+"seconds": 128,
+"text": "483ea813dbd808a2",
+"starts": [
+0.0,
+2.75,
+19.44,
+24.48,
+31.63,
+74.63,
+116.21
+]
+},
+"it-commutes-with-the-derivative": {
+"seconds": 75,
+"text": "e8902975b87165e4",
+"starts": [
+0.0,
+2.5,
+7.32,
+11.59,
+30.22,
+49.19,
+70.18
+]
+},
+"de-rhams-theorem": {
+"seconds": 97,
+"text": "2a570a4b7f8b53cd",
+"starts": [
+0.0,
+1.92,
+12.27,
+19.34,
+48.84,
+78.82,
+92.65
+]
+},
+"whitney-forms": {
+"seconds": 380,
+"text": "3ac9a45b2e58eae1",
+"starts": [
+0.0,
+1.77,
+11.61,
+27.7,
+34.81,
+42.23,
+59.19,
+70.57,
+93.65,
+98.84,
+108.93,
+139.12,
+161.42,
+177.66,
+233.14,
+269.62,
+279.26,
+301.86,
+345.14,
+356.62,
+368.18
+]
+},
+"where-whitney-forms-meet-the-metric": {
+"seconds": 266,
+"text": "53200d0eb982e334",
+"starts": [
+0.0,
+2.61,
+14.45,
+45.04,
+50.76,
+100.79,
+158.66,
+184.71,
+207.9,
+210.57,
+236.2,
+253.22
+]
+},
+"what-is-exact-and-what-is-a-limit": {
+"seconds": 102,
+"text": "51509cfb611f9b95",
+"starts": [
+0.0,
+2.69,
+11.74,
+78.69,
+93.78
+]
+},
+"multiplying-values": {
+"seconds": 144,
+"text": "2dd2a0ddb16621b2",
+"starts": [
+0.0,
+2.09,
+13.27,
+20.74,
+34.08,
+48.01,
+58.62,
+63.89,
+88.17,
+100.25,
+110.0,
+130.21
+]
+},
+"same-matrix-different-shape": {
+"seconds": 291,
+"text": "a267eb1cca25eab9",
+"starts": [
+0.0,
+2.5,
+5.3,
+18.67,
+58.67,
+63.07,
+101.51,
+138.97,
+143.7,
+158.66,
+206.53,
+226.18,
+236.32,
+259.38,
+272.46
+]
+},
+"associative-or-commutative-not-both": {
+"seconds": 136,
+"text": "11b2bbe0dedc43d0",
+"starts": [
+0.0,
+3.2,
+16.99,
+41.65,
+87.0,
+109.17,
+124.53
+]
+},
+"what-a-world-fixes": {
+"seconds": 157,
+"text": "ea107b584ea9f2ef",
+"starts": [
+0.0,
+2.11,
+8.11,
+51.67,
+97.21,
+118.1,
+142.79,
+153.48
+]
+},
+"pushing-chains-pulling-values": {
+"seconds": 139,
+"text": "22c722861b845502",
+"starts": [
+0.0,
+2.65,
+9.2,
+29.92,
+53.24,
+73.53,
+109.64,
+130.81
+]
+},
+"connections": {
+"seconds": 12,
+"text": "723a157c4cd45a1b",
+"starts": [
+0.0,
+2.63
+]
+},
+"two-letters": {
+"seconds": 47,
+"text": "d926be0c8efaec31",
+"starts": [
+0.0,
+1.6,
+8.62,
+27.36,
+32.29,
+42.13
+]
+},
+"a-group-on-each-edge": {
+"seconds": 90,
+"text": "41e678f66157d5c2",
+"starts": [
+0.0,
+2.14,
+13.3,
+30.73,
+53.07,
+73.29,
+82.73
+]
+},
+"parallel-transport": {
+"seconds": 61,
+"text": "4036618c3ff4bd90",
+"starts": [
+0.0,
+2.11,
+7.19,
+25.01,
+46.03,
+56.74
+]
+},
+"holonomy": {
+"seconds": 137,
+"text": "803ff0caa61a07fd",
+"starts": [
+0.0,
+1.65,
+10.46,
+20.74,
+25.53,
+37.41,
+57.19,
+78.5,
+86.66,
+109.85,
+113.67,
+129.71
+]
+},
+"changing-frames": {
+"seconds": 64,
+"text": "b6bc1fcb1dc312bc",
+"starts": [
+0.0,
+1.88,
+12.98,
+27.74,
+32.01,
+34.19,
+56.89
+]
+},
+"bundles-in-one-paragraph": {
+"seconds": 85,
+"text": "4c111427aaf96e61",
+"starts": [
+0.0,
+2.35,
+74.6
+]
+},
+"the-twisted-coboundary": {
+"seconds": 166,
+"text": "63ab2f155825e3d5",
+"starts": [
+0.0,
+2.24,
+11.76,
+15.99,
+28.11,
+38.22,
+48.19,
+69.37,
+84.52,
+114.01,
+128.65,
+158.54
+]
+},
+"its-square-is-curvature": {
+"seconds": 92,
+"text": "a6adc6ec39403774",
+"starts": [
+0.0,
+2.29,
+7.24,
+14.43,
+30.84,
+48.1,
+70.52,
+84.52
+]
+},
+"flat-means-square-zero": {
+"seconds": 169,
+"text": "a894516d4336bb5c",
+"starts": [
+0.0,
+2.14,
+29.34,
+45.43,
+67.83,
+121.27,
+131.32,
+155.53
+]
+},
+"pure-gauge": {
+"seconds": 127,
+"text": "0307f9b6f9666eb9",
+"starts": [
+0.0,
+1.62,
+5.59,
+11.02,
+14.79,
+31.67,
+60.26,
+70.14,
+93.21,
+120.73
+]
+},
+"the-bianchi-identity-is-associativity": {
+"seconds": 168,
+"text": "123eb26f34f81468",
+"starts": [
+0.0,
+3.27,
+5.77,
+9.52,
+26.29,
+56.93,
+109.42,
+134.62,
+162.25
+]
+},
+"fields-that-carry-the-group": {
+"seconds": 49,
+"text": "36dbd853ceaf9772",
+"starts": [
+0.0,
+2.31,
+9.14,
+19.93,
+22.73,
+29.92,
+35.07,
+44.86
+]
+},
+"moving-frames": {
+"seconds": 113,
+"text": "27e7081866dd3226",
+"starts": [
+0.0,
+1.79,
+15.02,
+56.9,
+74.63,
+105.74
+]
+},
+"cartans-structure-equations": {
+"seconds": 70,
+"text": "eb032fcd3c1bb927",
+"starts": [
+0.0,
+2.61,
+13.1,
+20.49,
+36.68,
+52.73,
+65.7
+]
+},
+"the-coframe-and-the-torsion-of-a-connection": {
+"seconds": 326,
+"text": "9e4129be06e13515",
+"starts": [
+0.0,
+3.33,
+23.64,
+70.08,
+98.8,
+102.47,
+110.92,
+123.13,
+129.12,
+139.13,
+205.51,
+226.38,
+231.76,
+248.21,
+303.42,
+311.82
+]
+},
+"spinors": {
+"seconds": 15,
+"text": "a57b830b0bd320b2",
+"starts": [
+0.0,
+2.54
+]
+},
+"forms-have-whole-number-spin": {
+"seconds": 107,
+"text": "4b6e4619b9f1f827",
+"starts": [
+0.0,
+2.65,
+16.18,
+75.6,
+88.94,
+97.79
+]
+},
+"a-full-turn-is-not-nothing": {
+"seconds": 74,
+"text": "f47a42e4f6bf061d",
+"starts": [
+0.0,
+2.46,
+17.26,
+41.12,
+58.04
+]
+},
+"the-clifford-algebra-of-forms": {
+"seconds": 104,
+"text": "caadf5077402a806",
+"starts": [
+0.0,
+2.54,
+9.33,
+83.35,
+95.1
+]
+},
+"the-dirackähler-field": {
+"seconds": 187,
+"text": "d514ccce1e229303",
+"starts": [
+0.0,
+2.16,
+14.43,
+18.87,
+25.99,
+56.74,
+121.39,
+165.97,
+179.18
+]
+},
+"where-it-fails": {
+"seconds": 55,
+"text": "d5eed0e5d88c89f1",
+"starts": [
+0.0,
+1.79,
+10.97,
+33.44,
+45.98
+]
+},
+"spin-structures": {
+"seconds": 169,
+"text": "df6a5cb5920ceb70",
+"starts": [
+0.0,
+1.86,
+12.12,
+34.4,
+53.77,
+72.25,
+91.39,
+107.54,
+122.07,
+157.2
+]
+},
+"counting-spin-structures": {
+"seconds": 74,
+"text": "4afd31eff1b9b3d5",
+"starts": [
+0.0,
+2.29,
+9.31,
+32.05,
+57.89,
+64.5
+]
+},
+"combinatorial-stiefelwhitney-classes": {
+"seconds": 214,
+"text": "2c3cd3e9673ea246",
+"starts": [
+0.0,
+3.05,
+8.99,
+46.79,
+58.61,
+103.34,
+198.3,
+206.43
+]
+},
+"fields": {
+"seconds": 2,
+"text": "4e29726024f47c3a",
+"starts": [
+0.0
+]
+},
+"maxwells-equations": {
+"seconds": 236,
+"text": "60c826d415f98481",
+"starts": [
+0.0,
+2.16,
+8.05,
+12.77,
+42.72,
+65.68,
+95.25,
+125.18,
+144.49,
+165.98,
+205.06,
+223.17
+]
+},
+"monopoles-and-diracs-quantization": {
+"seconds": 98,
+"text": "26560a22c0e5a7f6",
+"starts": [
+0.0,
+2.97,
+10.86,
+40.67,
+58.23,
+81.53
+]
+},
+"vortex-lines": {
+"seconds": 61,
+"text": "1d0eb40239799a58",
+"starts": [
+0.0,
+1.86,
+7.81,
+35.81,
+52.26
+]
+},
+"yangmills-theory-in-summary": {
+"seconds": 94,
+"text": "b7171e78dc17c857",
+"starts": [
+0.0,
+2.5,
+12.21,
+66.24,
+88.73
+]
+},
+"wilson-loops": {
+"seconds": 176,
+"text": "2be7d89725131433",
+"starts": [
+0.0,
+1.75,
+13.49,
+51.16,
+81.35,
+113.01,
+130.95,
+168.01
+]
+},
+"lattice-monopoles": {
+"seconds": 178,
+"text": "30b3b1aa3b5c5b9a",
+"starts": [
+0.0,
+2.16,
+19.89,
+29.81,
+71.28,
+101.15,
+125.79,
+163.29
+]
+},
+"gravity-in-summary": {
+"seconds": 79,
+"text": "45fc75c893f6464b",
+"starts": [
+0.0,
+2.03,
+27.82,
+44.87,
+71.58
+]
+},
+"regge-calculus": {
+"seconds": 94,
+"text": "23fd1382e3ad86fb",
+"starts": [
+0.0,
+1.97,
+28.95,
+48.99,
+88.09
+]
+},
+"feynman-diagrams": {
+"seconds": 110,
+"text": "467627a30e897645",
+"starts": [
+0.0,
+2.03,
+23.64,
+48.01,
+57.72,
+71.93,
+105.23
+]
+},
+"the-dirac-equation": {
+"seconds": 64,
+"text": "7518ff15927b946a",
+"starts": [
+0.0,
+2.05,
+16.15,
+20.57,
+43.17,
+57.57
+]
+},
+"mechanics-and-the-quantum": {
+"seconds": 3,
+"text": "e1094fb1a99856a2",
+"starts": [
+0.0
+]
+},
+"forces-in-a-bridge": {
+"seconds": 207,
+"text": "ca144749fc5ae876",
+"starts": [
+0.0,
+2.05,
+12.21,
+39.45,
+42.42,
+47.67,
+67.75,
+89.45,
+108.74,
+118.17,
+138.71,
+143.9,
+170.19,
+190.35
+]
+},
+"phase-space": {
+"seconds": 40,
+"text": "2c823eecd3d68db1",
+"starts": [
+0.0,
+1.71,
+16.45,
+20.42,
+23.18,
+34.91
+]
+},
+"absolute-and-relative-invariants": {
+"seconds": 153,
+"text": "c21ff61574da6032",
+"starts": [
+0.0,
+2.88,
+8.43,
+33.12,
+46.79,
+76.54,
+103.03,
+110.8,
+130.71
+]
+},
+"a-pendulums-states": {
+"seconds": 99,
+"text": "3c10ff0596250652",
+"starts": [
+0.0,
+2.09,
+11.38,
+25.01,
+32.46,
+45.24,
+94.45
+]
+},
+"heisenbergs-bound": {
+"seconds": 54,
+"text": "783246bb409a643e",
+"starts": [
+0.0,
+2.07,
+10.25,
+17.76,
+24.33,
+35.06,
+48.74
+]
+},
+"bohr-and-sommerfeld": {
+"seconds": 87,
+"text": "a1e5c9dfd404604b",
+"starts": [
+0.0,
+1.97,
+20.59,
+24.26,
+41.4,
+59.15,
+64.21,
+82.56
+]
+},
+"gromovs-theorem": {
+"seconds": 66,
+"text": "7c59774422bf3b3c",
+"starts": [
+0.0,
+1.77,
+32.41,
+61.17
+]
+},
+"computation-codes-and-choices": {
+"seconds": 4,
+"text": "30bf98f0d0379715",
+"starts": [
+0.0
+]
+},
+"computation": {
+"seconds": 123,
+"text": "ddf2dc42d07aea31",
+"starts": [
+0.0,
+1.77,
+25.29,
+33.97,
+96.0,
+116.85
+]
+},
+"a-matrix-that-is-mostly-zeros": {
+"seconds": 229,
+"text": "841f9edc5ed875e9",
+"starts": [
+0.0,
+2.84,
+12.1,
+55.49,
+79.19,
+117.29,
+134.85,
+140.72,
+165.9,
+217.29
+]
+},
+"a-million-cells-at-once": {
+"seconds": 237,
+"text": "05727e743bb6d096",
+"starts": [
+0.0,
+2.35,
+25.33,
+51.95,
+86.75,
+111.79,
+134.52,
+144.99,
+173.84,
+187.0,
+216.66
+]
+},
+"two-ways-to-count-holes": {
+"seconds": 237,
+"text": "86ceed038c1605f9",
+"starts": [
+0.0,
+2.22,
+12.44,
+27.04,
+34.55,
+60.43,
+62.52,
+105.31,
+133.88,
+174.82,
+203.81,
+221.44
+]
+},
+"solving-a-large-circuit": {
+"seconds": 283,
+"text": "0db407408383bcf1",
+"starts": [
+0.0,
+2.26,
+19.59,
+38.28,
+60.11,
+90.15,
+103.72,
+154.36,
+167.87,
+237.42,
+273.54
+]
+},
+"quantum-codes": {
+"seconds": 139,
+"text": "03ddfe4625e4b341",
+"starts": [
+0.0,
+1.79,
+21.72,
+57.56,
+74.07,
+109.16,
+129.5
+]
+},
+"ranking": {
+"seconds": 111,
+"text": "78f0653b5073adc2",
+"starts": [
+0.0,
+1.47,
+14.02,
+37.32,
+54.35,
+105.05
+]
+},
+"voting": {
+"seconds": 63,
+"text": "18bb89535135a565",
+"starts": [
+0.0,
+1.37,
+23.49,
+48.07,
+57.14
+]
+},
+"markets": {
+"seconds": 104,
+"text": "1bb8284528922fe7",
+"starts": [
+0.0,
+1.52,
+5.57,
+29.3,
+42.49,
+97.86
+]
+},
+"what-counting-does-not-give": {
+"seconds": 19,
+"text": "57518e4b9871bd71",
+"starts": [
+0.0,
+3.63
+]
+},
+"the-list": {
+"seconds": 153,
+"text": "7e6e92f76256c022",
+"starts": [
+0.0,
+1.47,
+12.36,
+128.23,
+142.36
+]
+},
+"which-equations-need-what": {
+"seconds": 79,
+"text": "0b26056f36e6d013",
+"starts": [
+0.0,
+2.35,
+5.02,
+66.56,
+72.75
+]
+},
+"order-is-not-causality": {
+"seconds": 65,
+"text": "25d2952717d36318",
+"starts": [
+0.0,
+2.37,
+13.59,
+29.85,
+57.16
+]
+},
+"causal-order-and-conformal-geometry": {
+"seconds": 198,
+"text": "9e735d387be79837",
+"starts": [
+0.0,
+3.22,
+9.93,
+29.23,
+80.22,
+106.89,
+124.26,
+140.24,
+191.92
+]
+},
+"two-component-spinors": {
+"seconds": 170,
+"text": "94f5a548a71136ff",
+"starts": [
+0.0,
+2.09,
+30.13,
+82.71,
+100.51,
+145.22,
+154.5
+]
+},
+"twistors": {
+"seconds": 82,
+"text": "57d37b72a5138e25",
+"starts": [
+0.0,
+1.54,
+10.8,
+50.5,
+71.47
+]
+},
+"the-metric-from-a-dirac-operator": {
+"seconds": 93,
+"text": "492efe192ae5d57c",
+"starts": [
+0.0,
+2.67,
+15.37,
+66.28,
+83.91
+]
+},
+"order-plus-number": {
+"seconds": 178,
+"text": "47621c65541a3fe5",
+"starts": [
+0.0,
+2.11,
+11.48,
+36.02,
+53.98,
+73.12,
+126.88,
+154.21,
+169.79
+]
+},
+"spin-networks": {
+"seconds": 117,
+"text": "f098440e7500d3a6",
+"starts": [
+0.0,
+1.88,
+11.61,
+56.04,
+102.04
+]
+},
+"ponzano-and-regge": {
+"seconds": 75,
+"text": "d1979344a88b3875",
+"starts": [
+0.0,
+2.14,
+30.51,
+46.32,
+70.45
+]
+},
+"turaev-and-viro": {
+"seconds": 92,
+"text": "402ed5d915f2d1e2",
+"starts": [
+0.0,
+2.01,
+8.69,
+42.52,
+58.29,
+65.05,
+85.07
+]
+},
+"spin-foams": {
+"seconds": 79,
+"text": "3baea8fdfc99a3d3",
+"starts": [
+0.0,
+1.77,
+21.34,
+55.98,
+73.56
+]
+},
+"causal-dynamical-triangulations": {
+"seconds": 100,
+"text": "341ec80c769efa5b",
+"starts": [
+0.0,
+2.93,
+20.25,
+62.38,
+82.91
+]
+},
+"lattices-and-lorentz": {
+"seconds": 151,
+"text": "73e1160eab7515c0",
+"starts": [
+0.0,
+2.22,
+10.07,
+23.62,
+44.94,
+126.03,
+143.49
+]
+},
+"discrete-noether": {
+"seconds": 101,
+"text": "9d13ed007c30c351",
+"starts": [
+0.0,
+1.84,
+9.07,
+35.51,
+76.08,
+94.94
+]
+},
+"stueckelberg-and-feynman": {
+"seconds": 78,
+"text": "c181aec1cef6eee3",
+"starts": [
+0.0,
+2.29,
+42.62,
+72.66
+]
+},
+"what-tells-them-apart": {
+"seconds": 169,
+"text": "17c2564504fb80a0",
+"starts": [
+0.0,
+2.05,
+4.27,
+25.52,
+126.56,
+151.42
+]
+},
+"what-is-left-to-explain": {
+"seconds": 70,
+"text": "a61fac53e028de5c",
+"starts": [
+0.0,
+2.26,
+21.02,
+24.41,
+43.45,
+66.0
+]
+},
+"dates-proofs-and-checks": {
+"seconds": 3,
+"text": "97bac3eca8900de6",
+"starts": [
+0.0
+]
+},
+"what-is-proved-and-what-is-checked": {
+"seconds": 85,
+"text": "4451579900a591b4",
+"starts": [
+0.0,
+2.61,
+20.85,
+24.78,
+79.0
+]
+},
+"the-machine-checked-core": {
+"seconds": 223,
+"text": "525cfd30e836a830",
+"starts": [
+0.0,
+2.14,
+18.82,
+37.53,
+182.17,
+212.78
+]
+},
+"reading-the-lean-code": {
+"seconds": 169,
+"text": "0d12001af53b80df",
+"starts": [
+0.0,
+1.92,
+13.27,
+15.2,
+54.08,
+67.12,
+79.14,
+80.63,
+107.45,
+117.48,
+120.04,
+162.62
+]
+},
+"one-world-or-every-world": {
+"seconds": 113,
+"text": "38ec18ffb5610721",
+"starts": [
+0.0,
+2.54,
+13.72,
+19.42,
+33.44,
+45.5,
+57.15,
+72.96,
+87.83,
+96.86,
+103.79
+]
+},
+"what-a-machine-check-is-worth": {
+"seconds": 173,
+"text": "4065678768b75449",
+"starts": [
+0.0,
+2.39,
+26.71,
+49.35,
+76.81,
+100.79,
+113.74,
+150.75,
+161.02
+]
+},
+"neighboring-fields": {
+"seconds": 529,
+"text": "8489232b1d9d67d9",
+"starts": [
+0.0,
+1.88,
+15.83,
+521.2
+]
+},
+"a-way-onward": {
+"seconds": 156,
+"text": "fe19e0bcaae0ed47",
+"starts": [
+0.0,
+1.9,
+7.88
+]
+},
+"a.-conservation-laws-in-physics": {
+"seconds": 12,
+"text": "6659eaf3c0f088f0",
+"starts": [
+0.0,
+2.88
+]
+},
+"what-conserved-means": {
+"seconds": 173,
+"text": "1e496defabd7624a",
+"starts": [
+0.0,
+2.11,
+30.49,
+58.76,
+84.51,
+90.87,
+113.59,
+141.97
+]
+},
+"four-ways-a-law-can-arise": {
+"seconds": 110,
+"text": "043a2ac8d50b2f92",
+"starts": [
+0.0,
+2.5,
+19.76,
+40.11,
+52.85,
+67.7,
+72.81,
+83.75,
+107.18
+]
+},
+"space-time-and-motion": {
+"seconds": 195,
+"text": "df2d50db1ecac774",
+"starts": [
+0.0,
+2.22,
+161.49,
+185.77
+]
+},
+"charges-and-gauge-fields": {
+"seconds": 188,
+"text": "9454ee5884fdf31a",
+"starts": [
+0.0,
+2.2,
+170.83
+]
+},
+"numbers-of-particles": {
+"seconds": 294,
+"text": "f12fe58175d633fc",
+"starts": [
+0.0,
+2.16,
+133.95,
+153.43,
+160.99,
+163.55,
+181.69,
+184.36,
+202.0,
+209.56,
+217.13,
+256.04,
+287.49
+]
+},
+"labels-from-symmetries-that-jump": {
+"seconds": 107,
+"text": "a6e7ac2b439c6e3b",
+"starts": [
+0.0,
+2.63,
+26.35,
+82.33
+]
+},
+"numbers-from-shape": {
+"seconds": 106,
+"text": "327dd126713019cb",
+"starts": [
+0.0,
+1.88,
+97.93
+]
+},
+"fluids-plasmas-and-phase-space": {
+"seconds": 177,
+"text": "acd0d8112021cb11",
+"starts": [
+0.0,
+2.78,
+161.7
+]
+},
+"extra-constants-of-motion": {
+"seconds": 106,
+"text": "ed4e2d36e2c75dff",
+"starts": [
+0.0,
+2.54,
+91.66
+]
+},
+"networks-and-ledgers": {
+"seconds": 82,
+"text": "b90875efa91c4be7",
+"starts": [
+0.0,
+2.09
+]
+},
+"what-the-tables-show": {
+"seconds": 140,
+"text": "c0c0da397cdb5e51",
+"starts": [
+0.0,
+2.09,
+59.95,
+69.31,
+112.3
+]
+},
+"card-ungraded": {
+"seconds": 32,
+"text": "520f25af98625392",
+"starts": [
+0.0,
+2.8
+]
+},
+"card-snf": {
+"seconds": 20,
+"text": "6cd1fdc70c88cbc3",
+"starts": [
+0.0,
+4.1
+]
+},
+"card-world": {
+"seconds": 44,
+"text": "9fd9871754d2264d",
+"starts": [
+0.0,
+3.05
+]
+},
+"card-cobound": {
+"seconds": 27,
+"text": "aad314285e36ed5e",
+"starts": [
+0.0,
+3.52
+]
+},
+"card-glue": {
+"seconds": 26,
+"text": "f797d635ea004b88",
+"starts": [
+0.0,
+3.22
+]
+},
+"card-cut": {
+"seconds": 24,
+"text": "b5151fd5b9c00e54",
+"starts": [
+0.0,
+3.48
+]
+},
+"card-circuit": {
+"seconds": 27,
+"text": "5533a3243f010549",
+"starts": [
+0.0,
+3.35
+]
+},
+"card-heat": {
+"seconds": 27,
+"text": "e43d34802947f62b",
+"starts": [
+0.0,
+3.2
+]
+},
+"card-holonomy": {
+"seconds": 29,
+"text": "275f060f5d14b5ee",
+"starts": [
+0.0,
+3.84
+]
+},
+"card-pendulum": {
+"seconds": 23,
+"text": "279dd822fe56505b",
+"starts": [
+0.0,
+3.35
+]
+},
+"card-cool": {
+"seconds": 23,
+"text": "ee3dfc5430033fd5",
+"starts": [
+0.0,
+3.22
+]
+},
+"card-solve": {
+"seconds": 29,
+"text": "d6934e089216cde7",
+"starts": [
+0.0,
+3.44
+]
+},
+"card-ranking": {
+"seconds": 16,
+"text": "9f5f0c7eee825b8d",
+"starts": [
+0.0,
+2.78
+]
+},
+"card-proof": {
+"seconds": 26,
+"text": "611998a991080e4a",
+"starts": [
+0.0,
+3.48
+]
+},
+"card-laws": {
+"seconds": 11,
+"text": "3742b440f5564dfb",
+"starts": [
+0.0,
+4.1
+]
+}
+}

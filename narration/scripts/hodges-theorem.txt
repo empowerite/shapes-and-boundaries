@@ -1,0 +1,24 @@
+Hodge's theorem.
+
+The number of zero modes does not depend on the sizes chosen.
+
+What it means.
+Give the cells any positive sizes.
+The Laplacian changes, and so do most of its eigenvalues.
+The number of zero modes in each depth stays the same: it is the number of holes counted with fractions, which does not mention sizes at all.
+
+Why.
+Every chain splits uniquely into three parts: a boundary, a coboundary in the chosen inner product, and a zero mode.
+The boundaries are fixed by {D}.
+The zero modes are the cycles orthogonal to the boundaries.
+Changing the inner product tilts which cycle is called orthogonal, but each hole still has exactly one zero mode.
+
+A small world that shows it.
+The weighted triangle of the Laplacian at every depth showed it on the edges: a size changed, an eigenvalue moved, and one zero remained, the loop.
+
+On the vertices of the same triangle, keep the empty cell in the count, as this book does.
+Then the vertex block is the graph Laplacian plus {D} zero transpose {D} zero, its eigenvalues are 3, 3, 5, and there is no zero: the constant potential is {D} zero transpose of the value 1 on the empty cell, so it is exact, and depth 0 has no hole.
+The graph Laplacian alone, which leaves out the empty cell, keeps the constant as its one zero; that zero counts the ordinary beta zero equals 1, one piece.
+
+In standard terms: the Hodge decomposition, {C} sub {k} equals the image of partial sub {k} plus one plus the image of partial sub {k} star plus the kernel of Delta sub {k}, for any inner product.
+W. V. D. Hodge proved the smooth version between 1933 and 1941; Beno Eckmann proved this combinatorial one in 1944, and Jozef Dodziuk and Vijay Kumar Patodi showed in 1976 that the combinatorial Laplacians of finer and finer triangulations converge to the smooth one.

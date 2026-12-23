@@ -1,0 +1,27 @@
+What the identity proves and what it does not.
+
+It is easy to claim too much for the boundary of a boundary is zero, so this section says what it gives and what it does not.
+
+What it proves.
+Anything that is a boundary has no boundary of its own.
+A flow that is the boundary of something, such as a current running around a loop, has no sources and no sinks.
+At every vertex, what arrives equals what leaves.
+
+What it does not prove.
+It does not say which flows occur.
+It does not say that a given current is a boundary.
+That takes physics: a field equation that sets the current equal to the boundary of something.
+
+Maxwell's equations are the clearest case.
+One of them says the current is a combination of derivatives of the field.
+Once that is assumed, the identity forces the current to be conserved.
+The equation is physics; the conservation is then automatic.
+
+This distinction has a name.
+A statement that follows from the shape of things alone is kinematic.
+A statement about which things actually happen is dynamical.
+The boundary of a boundary is kinematic.
+It turns every field equation of the right form into a conservation law, but it does not supply the field equation.
+
+So Wheeler's idea, stated carefully, is this.
+Wherever physics writes a source as a boundary, conservation of that source follows by counting, with no further assumption.

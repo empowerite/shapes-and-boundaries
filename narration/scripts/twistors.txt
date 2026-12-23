@@ -1,0 +1,15 @@
+Twistors.
+
+Roger Penrose's twistor theory of 1967 takes the light rays of the last section, not the points, as primary.
+
+What it does.
+A twistor is, roughly, a light ray with a spin.
+Points of spacetime become lines in a three-dimensional complex projective space, twistor space, and two points are joined by a light ray exactly when their lines meet.
+Solutions of the massless field equations become cohomology classes on twistor space, by the Penrose transform, so that differential equations turn into complex geometry.
+Penrose's nonlinear graviton of 1976 does the same for curved spacetimes whose curvature is anti-self-dual: each corresponds to a deformed twistor space.
+
+What it assumes.
+Complex numbers throughout, a conformal structure, and a spacetime of four dimensions; the full correspondence works for conformally flat or anti-self-dual spaces, and general curved spacetimes remain the open problem of the program.
+It starts from the light cone; it does not produce it.
+
+In standard terms: twistor theory (Penrose 1967); the Penrose transform; the nonlinear graviton (Penrose 1976).

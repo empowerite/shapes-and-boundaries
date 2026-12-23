@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 430" width="1000" height="430">
+<rect x="0" y="0" width="1000" height="430" fill="#ffffff"/>
+<text x="28.0" y="34.0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" fill="#1f2933" text-anchor="start" font-weight="bold">One triangle, two readings: Kirchhoff's spanning trees and a Feynman graph's</text>
+<rect x="24" y="52" width="470" height="356" rx="8" fill="#f7f8fa" stroke="#d5dbe2" stroke-width="0.9"/>
+<text x="38.0" y="74.0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" text-anchor="start" font-weight="bold">The circuit: three wires, three spanning trees</text>
+<line x1="73.5" y1="210.5" x2="140.0" y2="119.5" stroke="#3e4c59" stroke-width="1.8"/>
+<path d="M109.7,161.0 L101.2,165.9 L107.6,170.6 Z" fill="#3e4c59"/>
+<line x1="140.0" y1="119.5" x2="206.5" y2="210.5" stroke="#3e4c59" stroke-width="1.8"/>
+<path d="M176.2,169.0 L174.1,159.4 L167.7,164.1 Z" fill="#3e4c59"/>
+<line x1="73.5" y1="210.5" x2="206.5" y2="210.5" stroke="#3e4c59" stroke-width="1.8"/>
+<path d="M145.0,210.5 L136.0,206.5 L136.0,214.5 Z" fill="#3e4c59"/>
+<circle cx="73.5" cy="210.5" r="3.6" fill="#1f2933"/>
+<text x="73.5" y="226.5" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#1f2933" text-anchor="middle" font-weight="normal">v₀</text>
+<circle cx="140.0" cy="119.5" r="3.6" fill="#1f2933"/>
+<text x="140.0" y="110.5" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#1f2933" text-anchor="middle" font-weight="normal">v₁</text>
+<circle cx="206.5" cy="210.5" r="3.6" fill="#1f2933"/>
+<text x="206.5" y="226.5" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#1f2933" text-anchor="middle" font-weight="normal">v₂</text>
+<text x="84.0" y="150.0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#52606d" text-anchor="end" font-weight="normal">e₀₁, g₀₁</text>
+<text x="196.0" y="150.0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#52606d" text-anchor="start" font-weight="normal">e₁₂, g₁₂</text>
+<text x="140.0" y="232.0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#52606d" text-anchor="middle" font-weight="normal">e₀₂, g₀₂</text>
+<text x="140.0" y="256.0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" fill="#7b8794" text-anchor="middle" font-weight="normal">each wire carries a conductance g</text>
+<line x1="277.2" y1="141.2" x2="322.8" y2="141.2" stroke="#d5dbe2" stroke-width="1.2" stroke-dasharray="3 3"/>
+<line x1="277.2" y1="141.2" x2="300.0" y2="110.0" stroke="#1d5fa8" stroke-width="2.2"/>
+<path d="M291.6,121.6 L283.0,126.5 L289.5,131.2 Z" fill="#1d5fa8"/>
+<line x1="300.0" y1="110.0" x2="322.8" y2="141.2" stroke="#1d5fa8" stroke-width="2.2"/>
+<path d="M314.4,129.6 L312.3,120.0 L305.8,124.7 Z" fill="#1d5fa8"/>
+<circle cx="277.2" cy="141.2" r="3.6" fill="#1f2933"/>
+<circle cx="300.0" cy="110.0" r="3.6" fill="#1f2933"/>
+<circle cx="322.8" cy="141.2" r="3.6" fill="#1f2933"/>
+<text x="300.0" y="164.0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#1d5fa8" text-anchor="middle" font-weight="normal">g₀₁g₁₂</text>
+<line x1="341.2" y1="141.2" x2="364.0" y2="110.0" stroke="#d5dbe2" stroke-width="1.2" stroke-dasharray="3 3"/>
+<line x1="364.0" y1="110.0" x2="386.8" y2="141.2" stroke="#1d5fa8" stroke-width="2.2"/>
+<path d="M378.4,129.6 L376.3,120.0 L369.8,124.7 Z" fill="#1d5fa8"/>
+<line x1="341.2" y1="141.2" x2="386.8" y2="141.2" stroke="#1d5fa8" stroke-width="2.2"/>
+<path d="M369.0,141.2 L360.0,137.2 L360.0,145.2 Z" fill="#1d5fa8"/>
+<circle cx="341.2" cy="141.2" r="3.6" fill="#1f2933"/>
+<circle cx="364.0" cy="110.0" r="3.6" fill="#1f2933"/>
+<circle cx="386.8" cy="141.2" r="3.6" fill="#1f2933"/>
+<text x="364.0" y="164.0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#1d5fa8" text-anchor="middle" font-weight="normal">g₁₂g₀₂</text>
+<line x1="428.0" y1="110.0" x2="450.8" y2="141.2" stroke="#d5dbe2" stroke-width="1.2" stroke-dasharray="3 3"/>
+<line x1="405.2" y1="141.2" x2="428.0" y2="110.0" stroke="#1d5fa8" stroke-width="2.2"/>
+<path d="M419.6,121.6 L411.0,126.5 L417.5,131.2 Z" fill="#1d5fa8"/>
+<line x1="405.2" y1="141.2" x2="450.8" y2="141.2" stroke="#1d5fa8" stroke-width="2.2"/>
+<path d="M433.0,141.2 L424.0,137.2 L424.0,145.2 Z" fill="#1d5fa8"/>
+<circle cx="405.2" cy="141.2" r="3.6" fill="#1f2933"/>
+<circle cx="428.0" cy="110.0" r="3.6" fill="#1f2933"/>
+<circle cx="450.8" cy="141.2" r="3.6" fill="#1f2933"/>
+<text x="428.0" y="164.0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#1d5fa8" text-anchor="middle" font-weight="normal">g₀₁g₀₂</text>
+<text x="364.0" y="196.0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" fill="#7b8794" text-anchor="middle" font-weight="normal">the three spanning trees, each weighted</text>
+<text x="364.0" y="211.0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" fill="#7b8794" text-anchor="middle" font-weight="normal">by the conductances of the wires it keeps</text>
+<text x="259.0" y="290.0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal">Kirchhoff (1847): delete v₀'s row and column of Y = D₁ G D₁ᵀ;</text>
+<text x="259.0" y="312.0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#1d5fa8" text-anchor="middle" font-weight="bold">det = g₀₁g₁₂ + g₁₂g₀₂ + g₀₁g₀₂</text>
+<text x="259.0" y="334.0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal">one term for each spanning tree; with every g = 1, det = 3.</text>
+<text x="259.0" y="380.0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#7b8794" text-anchor="middle" font-weight="normal">The solution of the circuit is a sum over the same trees.</text>
+<rect x="506" y="52" width="470" height="356" rx="8" fill="#f7f8fa" stroke="#d5dbe2" stroke-width="0.9"/>
+<text x="520.0" y="74.0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" text-anchor="start" font-weight="bold">The same triangle as a Feynman graph: one loop</text>
+<line x1="563.1" y1="214.1" x2="622.0" y2="133.5" stroke="#3e4c59" stroke-width="1.8"/>
+<text x="576.2" y="170.3" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#b7791f" text-anchor="middle" font-weight="normal">x₀₁</text>
+<line x1="622.0" y1="133.5" x2="680.9" y2="214.1" stroke="#3e4c59" stroke-width="1.8"/>
+<text x="667.8" y="170.3" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#b7791f" text-anchor="middle" font-weight="normal">x₁₂</text>
+<line x1="563.1" y1="214.1" x2="680.9" y2="214.1" stroke="#3e4c59" stroke-width="1.8"/>
+<text x="622.0" y="236.1" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#b7791f" text-anchor="middle" font-weight="normal">x₀₂</text>
+<line x1="563.1" y1="214.1" x2="542.2" y2="226.1" stroke="#3e4c59" stroke-width="1.4" stroke-dasharray="5 3"/>
+<text x="533.5" y="235.1" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#52606d" text-anchor="middle" font-weight="normal">p₁</text>
+<circle cx="563.1" cy="214.1" r="3.6" fill="#1f2933"/>
+<line x1="622.0" y1="133.5" x2="622.0" y2="109.5" stroke="#3e4c59" stroke-width="1.4" stroke-dasharray="5 3"/>
+<text x="630.0" y="103.5" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#52606d" text-anchor="middle" font-weight="normal">p₂</text>
+<circle cx="622.0" cy="133.5" r="3.6" fill="#1f2933"/>
+<line x1="680.9" y1="214.1" x2="701.8" y2="226.1" stroke="#3e4c59" stroke-width="1.4" stroke-dasharray="5 3"/>
+<text x="710.5" y="235.1" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#52606d" text-anchor="middle" font-weight="normal">p₃</text>
+<circle cx="680.9" cy="214.1" r="3.6" fill="#1f2933"/>
+<text x="660.0" y="272.0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" fill="#7b8794" text-anchor="middle" font-weight="normal">each internal line carries a Feynman parameter x;</text>
+<text x="660.0" y="286.0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" fill="#7b8794" text-anchor="middle" font-weight="normal">dashed: momenta entering from outside</text>
+<line x1="759.2" y1="141.2" x2="804.8" y2="141.2" stroke="#b7791f" stroke-width="2.2"/>
+<path d="M787.0,141.2 L778.0,137.2 L778.0,145.2 Z" fill="#b7791f"/>
+<line x1="759.2" y1="141.2" x2="782.0" y2="110.0" stroke="#d5dbe2" stroke-width="1.2" stroke-dasharray="3 3"/>
+<line x1="782.0" y1="110.0" x2="804.8" y2="141.2" stroke="#d5dbe2" stroke-width="1.2" stroke-dasharray="3 3"/>
+<circle cx="759.2" cy="141.2" r="3.6" fill="#1f2933"/>
+<circle cx="782.0" cy="110.0" r="3.6" fill="#1f2933"/>
+<circle cx="804.8" cy="141.2" r="3.6" fill="#1f2933"/>
+<text x="782.0" y="164.0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#b7791f" text-anchor="middle" font-weight="normal">x₀₂</text>
+<line x1="823.2" y1="141.2" x2="846.0" y2="110.0" stroke="#b7791f" stroke-width="2.2"/>
+<path d="M837.6,121.6 L829.0,126.5 L835.5,131.2 Z" fill="#b7791f"/>
+<line x1="846.0" y1="110.0" x2="868.8" y2="141.2" stroke="#d5dbe2" stroke-width="1.2" stroke-dasharray="3 3"/>
+<line x1="823.2" y1="141.2" x2="868.8" y2="141.2" stroke="#d5dbe2" stroke-width="1.2" stroke-dasharray="3 3"/>
+<circle cx="823.2" cy="141.2" r="3.6" fill="#1f2933"/>
+<circle cx="846.0" cy="110.0" r="3.6" fill="#1f2933"/>
+<circle cx="868.8" cy="141.2" r="3.6" fill="#1f2933"/>
+<text x="846.0" y="164.0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#b7791f" text-anchor="middle" font-weight="normal">x₀₁</text>
+<line x1="910.0" y1="110.0" x2="932.8" y2="141.2" stroke="#b7791f" stroke-width="2.2"/>
+<path d="M924.4,129.6 L922.3,120.0 L915.8,124.7 Z" fill="#b7791f"/>
+<line x1="887.2" y1="141.2" x2="910.0" y2="110.0" stroke="#d5dbe2" stroke-width="1.2" stroke-dasharray="3 3"/>
+<line x1="887.2" y1="141.2" x2="932.8" y2="141.2" stroke="#d5dbe2" stroke-width="1.2" stroke-dasharray="3 3"/>
+<circle cx="887.2" cy="141.2" r="3.6" fill="#1f2933"/>
+<circle cx="910.0" cy="110.0" r="3.6" fill="#1f2933"/>
+<circle cx="932.8" cy="141.2" r="3.6" fill="#1f2933"/>
+<text x="910.0" y="164.0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#b7791f" text-anchor="middle" font-weight="normal">x₁₂</text>
+<text x="846.0" y="196.0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" fill="#7b8794" text-anchor="middle" font-weight="normal">the same three trees; each term is</text>
+<text x="846.0" y="211.0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11" fill="#7b8794" text-anchor="middle" font-weight="normal">the parameter of the line a tree leaves out</text>
+<text x="741.0" y="312.0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#b7791f" text-anchor="middle" font-weight="bold">Symanzik (1958): U = x₀₂ + x₀₁ + x₁₂</text>
+<text x="741.0" y="334.0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2933" text-anchor="middle" font-weight="normal">With x = 1/g, U = det ÷ (g₀₁g₁₂g₀₂).</text>
+<text x="741.0" y="380.0" font-family="Inter, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="11.5" fill="#7b8794" text-anchor="middle" font-weight="normal">Figure 20's two-loop graph has eight trees; this one has three.</text>
+</svg>

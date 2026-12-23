@@ -1,0 +1,18 @@
+What duality says about the transpose.
+
+Chapter 9 met the transpose as the coboundary: it acts on values on cells, and summing a value over a boundary is summing its coboundary over the inside.
+Duality gives the transpose a second meaning.
+
+On a closed orientable world, the transpose is the boundary matrix of the dual world.
+Values on the cells of a surface are chains on the cells of its dual.
+The coboundary on the surface is the boundary on the dual.
+
+This is why the transpose so often looks like a boundary.
+On a closed orientable world it is one, of a different world built from the same pieces.
+On other worlds, a surface with an edge, a non-orientable surface, or a world with a four-ended cell, it is only a coboundary.
+
+Physics uses the second meaning without saying so.
+Yee's grid for electromagnetism puts the electric field on the edges of one grid and the magnetic field on the edges of a second grid, shifted by half a cell, each of whose edges crosses one face of the first.
+That is duality: the values on one world are the chains on the other.
+
+Yee's grid is the basis of the finite-difference time-domain method.

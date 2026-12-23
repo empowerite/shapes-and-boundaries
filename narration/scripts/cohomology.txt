@@ -1,0 +1,25 @@
+Cohomology.
+
+A closed value that is not exact, counted up to exact values, is a cohomology class: a hole seen from the side of values.
+
+{H} upper {k} equals closed values on depth {k} over exact values on depth {k} equals the kernel of {D} sub {k} plus one transpose over the image of {D} sub {k} transpose.
+
+What it means.
+A cohomology class is a measurement that a hole makes possible.
+In the hollow triangle, the value omega measures how many times a loop winds around the missing face.
+On any boundary it gives 0; on the loop it gives 1.
+In the filled triangle there is no such measurement, because every loop bounds.
+
+That reading is right for holes counted by Betti numbers, and wrong for torsion.
+The face wrapped twice has a cohomology class in depth 2: the value 1 on its face is closed, since there is nothing above it, and it is not exact, since every coboundary from the edges gives the face an even number.
+Yet it pairs to zero with every cycle of depth 2, because the face is not a cycle and there is no other.
+So this class measures nothing by pairing.
+It records instead that a loop goes around twice, which is a relation among chains, not a measurement of any one of them.
+
+How to compute it.
+The same way as homology, with the transposed blocks.
+Counted with fractions, cohomology and homology have the same size in every depth: the Betti numbers count both.
+Over the whole numbers they differ in where torsion appears.
+For the face wrapped twice, homology has its torsion in depth 1, and cohomology has it in depth 2.
+
+In standard terms: {H} upper {k} is the cohomology of the world; the universal coefficient theorem, {H} upper {k} is the same as Hom of {H} sub {k}, the integers plus Ext of {H} sub {k} minus one, the integers, relates it to homology, shifting torsion up by one degree; the classes from Ext pair to zero with every cycle.

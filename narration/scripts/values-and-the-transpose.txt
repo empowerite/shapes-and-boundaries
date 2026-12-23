@@ -1,0 +1,27 @@
+Values and the transpose.
+
+A value puts a whole number on each cell.
+Values and chains are paired: the pairing of phi with {c} equals the sum sigma phi of sigma {c} sub sigma.
+The transpose {D} transpose acts on values, and the pairing turns one into the other:
+
+the pairing of {D} transpose phi with {c} equals the pairing of phi with {D} {c}.
+
+That is Stokes' theorem, with no depth anywhere in it.
+Chapter 9 works it out at length.
+
+Since {D} transpose squared equals {D} squared transpose equals 0, values have cycles, boundaries, and holes of their own.
+There are as many as the chains have, since {D} transpose and {D} have the same rank.
+
+They also have the same torsion.
+In pairs and singles, the transpose of a pair with rows 0, {d} and 0, 0 is with rows 0, 0 and {d}, 0: the same pair, read the other way.
+
+A small world that shows it.
+The square of two cells has, on values as on chains, one free hole and one of order 2.
+
+How to compute it.
+Transpose {D} and count its holes as for {D}: the rank is the same, so the free count is the same, and Smith normal form gives the same invariant factors.
+
+Chapter 9 shows that in a graded world the torsion of values sits one depth higher than the torsion of chains.
+That shift is bookkeeping that the grading introduces; with no depth, there is nothing to shift.
+
+In standard terms: the cohomology of the dual differential module Hom of {C}, the integers; for a finite free module it has the same free rank and the same torsion as {H} of {C}, and the degree shift of the universal coefficient theorem appears only with a grading.

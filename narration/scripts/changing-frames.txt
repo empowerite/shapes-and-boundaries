@@ -1,0 +1,20 @@
+Changing frames.
+
+The numbers on the edges depend on how values are measured at each vertex.
+Change the reference at each vertex, and the numbers change, while nothing physical does.
+
+What it means.
+Choose a group element {g} sub {x} at each vertex {x}: a new frame there.
+A value psi at {x} becomes {g} sub {x} psi.
+To keep comparisons the same, each edge from {s} to {t} changes too:
+
+{U} sub {e} to {g} sub {s} {U} sub {e} {g} sub {t} inverse.
+
+This is a gauge change.
+
+A small world that shows it.
+The holonomy around the triangle changes from the holonomy to {g} zero times the holonomy {g} zero inverse: the same rotation, seen in the new frame at {v} zero.
+For rotations of the plane, which commute, it does not change at all.
+That is why holonomy is physical and the edge numbers are not.
+
+In standard terms: gauge transformations; the holonomy is gauge covariant, and its trace is gauge invariant.

@@ -1,0 +1,21 @@
+Regge calculus.
+
+In 1961 Tullio Regge rebuilt general relativity on a geometry of flat simplices glued together.
+Each simplex is flat inside.
+Curvature sits on the hinges, two dimensions down: in four dimensions, triangles.
+The curvature at a hinge is its deficit angle, 2 pi minus the sum of the angles of the simplices around it, as at the corner of five triangles in Chapter 14.
+
+What is counted and what is given.
+The combinatorics is exact: which simplices meet at which hinges is a world.
+The geometry is given: the lengths of the edges are input, and the angles are computed from them.
+So Regge calculus is a world with a metric, not a world from which the metric emerges.
+
+How to compute it.
+Find each angle from the lengths.
+For a triangle, that is the law of cosines: with all sides 1, the cosine is one half and the angle is 60 degrees.
+Add the angles at each vertex, and subtract from 360.
+Five such triangles leave 60 degrees.
+The twelve corners of an icosahedron leave 12 by 60 equals 720 degrees, two full turns, which is 2 pi chi for a sphere, as in Chapter 12.
+In higher dimensions the angles between faces come from the lengths by a determinant, one simplex at a time.
+
+In standard terms: simplicial gravity, with edge lengths as the dynamical variables.

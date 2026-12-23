@@ -1,0 +1,20 @@
+From loops to holes.
+
+The fundamental group and the holes of depth 1 are close relatives.
+
+What it means.
+Take the fundamental group and declare that all loops commute: {a} {b} equals {b} {a} for every pair.
+What remains is the group of holes of depth 1.
+In the world's matrix language, this is exactly what writing the face's boundary as a chain does: a chain adds its edges, and addition does not care about order.
+
+A small world that shows it.
+For the two-holed torus, the word {a} one {b} one {a} one inverse {b} one inverse {a} two {b} two {a} two inverse {b} two inverse becomes, as a chain, {a} one plus {b} one minus {a} one minus {b} one plus {a} two plus {b} two minus {a} two minus {b} two equals 0.
+So {D} two equals 0, and the four edges are four independent holes of depth 1, while the fundamental group is not commutative.
+
+The warning.
+Holes can miss what loops see.
+In 1904, in the fifth complement to Analysis situs, Poincare built a three-dimensional shape with exactly the holes of a sphere and a fundamental group of 120 elements.
+Its loops cannot all be shrunk, but every loop's commuting shadow is a boundary.
+Holes are a coarse summary of shape, and the counts of holes computed from a matrix are only that summary; for a regular world the matrix itself fixes much more (Chapter 13).
+
+In standard terms: the Hurewicz theorem, {H} one is the same as pi one abelianized for connected spaces; the Poincare homology sphere.

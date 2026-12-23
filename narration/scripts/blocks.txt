@@ -1,0 +1,24 @@
+Blocks.
+
+List the cells by depth: the empty cell first, then the vertices, then the edges, then the faces.
+Then {D} breaks into blocks.
+The block {D} sub {k} takes the cells of depth {k} to those of depth {k} minus 1.
+
+The matrix is shown on the page.
+
+{D} zero is the single row that takes vertices to the empty cell.
+{D} one takes edges to vertices.
+{D} two takes faces to edges.
+
+A small world that shows it.
+For the filled triangle:
+
+The matrix is shown on the page.
+
+with rows and columns in the order of Chapter 3.
+These three small matrices hold every nonzero entry of the 8 by 8 matrix {D}.
+
+Blocks are how the book's matrices are drawn from here on.
+New vertices are listed together, new edges together, and so on, so that each block is one rectangle.
+
+In standard terms: {D} sub {k} is the boundary map partial sub {k}: {C} sub {k} to {C} sub {k} minus one, and {D} zero is the augmentation epsilon.

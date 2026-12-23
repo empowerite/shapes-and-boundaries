@@ -1,0 +1,11 @@
+Extra constants of motion.
+
+A table on the page. 4 laws follow.
+The Laplace Runge Lenz vector, along the long axis of an orbit. By symmetry: a rotation in four dimensions that acts on motions, not on space (Fock, 1935). By the identity: no. How far it holds: only for a force that falls exactly as the square of the distance. It is why such an orbit closes.
+Carter's constant. By symmetry: a hidden symmetry of free fall, not of the spacetime (Carter, 1968; Walker and Penrose, 1970). By the identity: no. How far it holds: for free fall around a rotating black hole.
+The endless list for the Korteweg de Vries equation of shallow water. By symmetry: an endless list of symmetries, each a further equation that commutes with it. By the identity: with a field equation. The equation says that a connection is flat, and the holonomy of a flat connection keeps its traces (Flat means square zero). How far it holds: only for equations with this structure, called integrable (Miura, Gardner, and Kruskal, and Lax, 1968; Ablowitz, Kaup, Newell, and Segur, 1974).
+Adiabatic invariants, such as the area a pendulum's motion encloses in phase space. By symmetry: none that is exact. By the identity: no. How far it holds: approximate: the slower the change from outside, the better.
+
+A list of conserved quantities is never complete.
+Any function of conserved quantities is conserved, and a system with enough of them, called integrable, may have an endless supply.
+These tables hold the ones with names.

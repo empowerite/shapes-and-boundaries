@@ -1,0 +1,5 @@
+Chapter six. Building worlds.
+
+One move builds every ordered world: attach a new cell along a cycle.
+Two standard constructions, the cone and the cylinder, are made of that move.
+With maps between worlds and the chain homotopies between maps, they prove the first theorems about holes.

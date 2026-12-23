@@ -1,0 +1,29 @@
+Wilson loops.
+
+A Wilson loop is the trace of the holonomy around a closed path.
+It is gauge invariant, so it is something physics can measure, and it is a function of the loop alone.
+
+In lattice computations of the strong force without dynamical quarks, the average of the Wilson loop around a large rectangle of width {R} in space and length {T} in time falls off like the exponential of minus the area of the smallest surface spanning it.
+That behavior, the area law, means the energy of a quark and an antiquark held apart grows in proportion to their distance: they are confined.
+With dynamical quarks, the string of flux between them breaks once its energy can make a new quark and antiquark, and at large sizes the fall-off follows the perimeter instead.
+
+On a world.
+The loop is a cycle of depth 1, and the Wilson loop is a number attached to it.
+Its average is an integral over the group elements {U} sub {e} on every edge, each with the group's own uniform measure (Haar measure), weighted by an action summed over the faces, the plaquettes. That average depends on the surfaces the loop bounds: at strong coupling, the leading terms are exactly the surfaces of smallest area, as in Wilson's expansion of 1974.
+
+How to compute it.
+Sample.
+Pick an edge, propose a small random change to its {U} sub {e}, and add up how much the action changes on the faces that touch it.
+If the action falls, accept the change; if it rises by {a}, accept it with probability {e} to the minus {a}.
+Sweep over all the edges many times, and average the Wilson loop along the way.
+Nicholas Metropolis and coauthors introduced this rule in 1953, and Michael Creutz used it for the forces of particle physics in 1980.
+
+Two edges that share no face do not affect each other's choice, so they can be changed at the same time.
+On a square grid, four colors are enough: horizontal edges in even rows, horizontal edges in odd rows, and the same for vertical edges and columns.
+
+One case can be checked exactly.
+On a flat grid, with phases on the edges and the action beta 1 minus cosine theta on each face, where theta is the face's holonomy angle, the average of cosine theta is a ratio of two Bessel functions, {I} one of beta over {I} zero of beta.
+At beta equals 2 that is 0.6978.
+A run on a grid of 64 by 64 squares, with 4,000 sweeps, gave 0.6977 plus or minus 0.0002.
+
+In standard terms: the Wilson loop and the area law for confinement in pure gauge theory; string breaking in full QCD.

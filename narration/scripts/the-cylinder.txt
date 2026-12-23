@@ -1,0 +1,32 @@
+The cylinder.
+
+A map can also be drawn as a world of its own.
+
+Take a map Phi from a world {X} to a world {Y}.
+The cylinder of Phi has every cell of {X}, every cell of {Y}, and, for each cell {c} of {X} other than the empty cell, a new cell {H} {c} that sweeps {c} to its image:
+
+the boundary of {H} {c} equals Phi {c} minus {c} minus {H} of the boundary of {c}, {H} the empty cell equals 0.
+
+The empty cells of {X} and {Y} are identified, so the cylinder has one.
+Rearranged, boundary {H} plus {H} boundary equals Phi minus 1 on the cells of {X}.
+
+A small world that shows it.
+Let Phi carry an edge {e} zero-one to a second edge {e} two-three, with {v} zero goes to {v} two and {v} one goes to {v} three.
+The cylinder adds {H} {v} zero, an edge from {v} zero to {v} two, and {H} {v} one, an edge from {v} one to {v} three.
+It adds {H} {e} zero-one, a square, with boundary {e} two-three minus {e} zero-one minus {H} {v} one plus {H} {v} zero: across the top, back along the bottom, and up and down the sides.
+The cylinder on an edge is a square.
+
+The cylinder is also called the prism: on a triangle it is a triangular prism, and {H} is what algebraic topology calls the prism operator.
+
+How to compute it.
+As for the cone: go up by depth, compute Phi {c} minus {c} minus {H} of the boundary of {c}, and attach it to {H} {c}.
+
+What the cylinder shows, and what it does not.
+In the cylinder, every cycle {z} of {X} is homologous to Phi {z}: they differ by the boundary of {H} {z}.
+That is a statement about the cylinder, a larger world with new cells.
+It does not say that {z} and Phi {z} were homologous before the new cells were added.
+Every map has a cylinder, so if the cylinder proved homotopy invariance, every map would act on holes like the identity.
+The next section shows that this is false.
+Homotopy invariance needs the chain homotopy of the last section, built inside the worlds as they are.
+
+In standard terms: this is the mapping cylinder, and {H} is its prism operator.

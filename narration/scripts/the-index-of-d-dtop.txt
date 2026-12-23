@@ -1,0 +1,33 @@
+The index of {D} plus {D} transpose.
+
+Split a world's chains into those of even depth and those of odd depth, counting the empty cell, at depth minus 1, as odd.
+{D} and {D} transpose each change depth by one, so {D} plus {D} transpose carries even chains to odd chains, and back.
+
+Take the part that goes from even to odd.
+Its index is the number of independent solutions of its equation, minus the number of independent equations it fails to reach: the size of its kernel minus the size of its cokernel.
+(The index of a zero of a flow, in Chapter 10, is a different number with the same name; both add up to the Euler count.)
+
+What it means.
+The kernel and cokernel are exactly the zero modes, of even and of odd depth.
+So the index is the even holes minus the odd holes, counted with fractions:
+
+index of {D} plus {D} transpose even to odd equals sum sub {k} of minus 1 to the {k} beta sub {k}.
+
+the Euler count of Chapter 8, in its reduced form: with the empty cell counted, it is tilde chi equals chi minus 1.
+For a finite matrix the index is also the size of its domain minus the size of its range, the alternating count of cells, which is the other side of the Euler count.
+So the theorem is the Euler count once more, now read as a statement about an operator.
+
+A small world that shows it.
+The hollow triangle has three vertices at even depth, and the empty cell and three edges at odd depth.
+{D} plus {D} transpose from even to odd is a matrix with 3 columns and 4 rows.
+Its kernel is zero, and its cokernel is one-dimensional: the loop.
+The index is 0 minus 1 equals minus 1, and the alternating count of cells is 3 minus 4 equals minus 1.
+That is the reduced count of a circle: chi equals 0, and tilde chi equals minus 1.
+Leave the empty cell out and the index becomes 0, which is chi; the hollow tetrahedron gives plus 1 with the empty cell and 2 without, against chi of {S} squared equals 2.
+
+Why it matters.
+In the continuum, {d} plus delta from even forms to odd forms on a closed manifold has index equal to the Euler characteristic, which matches the count without the empty cell; and the Atiyah Singer index theorem of Michael Atiyah and Isadore Singer, announced in 1963 and proved in 1968, computes such indices from local data: for a surface, the Euler characteristic is the integral of the curvature, divided by 2 pi, which is the Gauss Bonnet theorem.
+On a world the same index is a count of cells, and the curvature integral has a discrete counterpart in the angle deficits of Chapter 14: on a closed surface built from flat triangles, the deficits at the vertices add to 2 pi chi, as Descartes knew for polyhedra.
+The analytic content of the theorem, that the index is stable under any continuous change of the operator, is what this finite version does not need: here the index is fixed because the matrix's size is.
+
+In standard terms: the index of the de Rham operator {d} plus {d} star: Omega even to Omega odd is chi of {M}; the Atiyah Singer index theorem; Descartes' theorem on total angular defect.

@@ -1,0 +1,23 @@
+Feynman diagrams.
+
+A Feynman diagram is a graph, and momentum is conserved at every vertex: Kirchhoff's current law with momenta in place of currents.
+The momenta that remain free are the loop momenta, one for each independent cycle of the graph: edges minus vertices plus one, its first Betti number in the ordinary count.
+
+When the loop integrals are written in Feynman parameters, two polynomials appear, named for Kurt Symanzik (1958).
+The first is a sum over spanning trees.
+The second is a sum over spanning forests of two trees, each weighted by the momentum that flows between the two trees.
+The first goes back to Kirchhoff's 1847 work on circuits.
+
+Figure 22. Left: a Feynman diagram of quantum electrodynamics, one of the two-loop corrections to the photon's propagator.
+
+What it assumes.
+Momentum conservation at a vertex comes from the symmetry of continuous space under translations.
+A Feynman diagram carries that continuum with it; the graph alone does not supply it.
+
+How to compute it.
+Count the trees with a determinant.
+Write the graph Laplacian, delete one vertex's row and column, and take the determinant of what is left: for the graph of Figure 22 it is 8.
+To evaluate {U} at given parameters {x} sub {e}, give each edge the weight 1 over {x} sub {e}, take the same determinant, and multiply by the product of all the {x} sub {e}.
+The number of trees grows exponentially with the number of loops; the determinant adds them all up without listing one.
+
+In standard terms: graph polynomials, and the matrix-tree theorem.

@@ -1,0 +1,16 @@
+Order is not causality.
+
+Chapter 5 put an order on the cells of a world: a cell comes after the cells in its boundary.
+It is natural to read that order as time.
+This book does not.
+
+The order of Chapter 5 is face inclusion.
+An edge comes after its two vertices because they are its ends, not because they happen earlier.
+In a filled triangle, the face comes after its three edges; nothing happens in sequence.
+
+A causal order is a different relation: one event comes before another when a signal could travel from the first to the second.
+In relativity it is fixed by light cones.
+A face-inclusion order and a causal order can both be partial orders on a set; nothing in this book identifies the one with the other.
+The order complex of a causal set, in Order plus number below, goes the other way: it builds a face order from a causal one.
+
+In standard terms: the face poset of a cell complex versus the causal relation of a Lorentzian manifold.

@@ -1,0 +1,29 @@
+Square forms.
+
+The glued squares above are the square forms of their surfaces: one square, with its sides glued.
+They are small, but not always the smallest.
+The torus and the Klein bottle cannot be built with fewer cells than one vertex, two edges, and one face.
+The projective plane can: one vertex {v} zero, one edge {e} zero-zero from {v} zero to {v} zero, and one face with the boundary of {f} equals 2 {e} zero-zero, glued along the word {e} zero-zero {e} zero-zero.
+The sphere can too: one vertex and one face with boundary 0, and no edges at all.
+So the smallest form of every closed surface has a single vertex.
+
+Square forms are economical and a little strange.
+In the torus, both edges run from {v} zero to {v} zero, so each edge's boundary is zero.
+The face's boundary is zero too.
+Read by depth alone, all three would sit at depth 0, with the vertex, although one is two-dimensional; that is why, as Chapter 5 says, these worlds are given their dimensions as data.
+
+Square forms also need entries larger than 1.
+The Klein bottle's {D} two has a 2 in it, and so does the projective plane's.
+That is because the face's boundary runs along one edge twice in the same direction.
+
+None of this is wrong.
+A square form is a CW complex: cells glued along their boundaries, with dimension given as data.
+But it hides the geometry: from the matrix alone, nothing says the face is a face.
+
+A table on the page.
+surface, sphere; square form: {V}, {E}, {F}, 3, 2, 1; smallest form: {V}, {E}, {F}, 1, 0, 1.
+surface, torus; square form: {V}, {E}, {F}, 1, 2, 1; smallest form: {V}, {E}, {F}, 1, 2, 1.
+surface, projective plane; square form: {V}, {E}, {F}, 2, 2, 1; smallest form: {V}, {E}, {F}, 1, 1, 1.
+surface, Klein bottle; square form: {V}, {E}, {F}, 1, 2, 1; smallest form: {V}, {E}, {F}, 1, 2, 1.
+
+In standard terms: the minimal CW structure of a closed surface has one 0-cell, 2 g 1-cells for an orientable surface of genus {g} or {k} for a sphere with {k} crosscaps, and one 2-cell.

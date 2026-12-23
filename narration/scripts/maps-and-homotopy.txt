@@ -1,0 +1,37 @@
+Maps and homotopy.
+
+A map from one world to another is a matrix Phi of whole numbers, one column for each cell of the first and one row for each cell of the second, with
+
+{D} prime Phi equals Phi {D}.
+
+Taking the boundary and then mapping gives the same as mapping and then taking the boundary.
+So a map sends cycles to cycles and boundaries to boundaries, and holes to holes.
+
+Two maps Phi and Psi are homotopic when some matrix {H} satisfies
+
+{D} prime {H} plus {H} {D} equals Phi minus Psi.
+
+Homotopic maps do the same thing to every hole: for a cycle {z}, Phi {z} minus Psi {z} equals {D} prime of {H} {z}, a boundary.
+
+A small world that shows it.
+In the edge with its two ends, let {H} send the empty cell to {v} zero and {v} one to {e} zero-one, and every other cell to 0.
+Then {D} {H} plus {H} {D} is the identity, cell by cell:
+
+- on the empty cell: the boundary of {v} zero plus 0 equals the empty cell;
+- on {v} zero: 0 plus {H} the empty cell equals {v} zero;
+- on {v} one: the boundary of {e} zero-one plus {H} the empty cell equals {v} one minus {v} zero plus {v} zero equals {v} one;
+- on {e} zero-one: 0 plus {H} of {v} one minus {v} zero equals {e} zero-one.
+
+So the identity is homotopic to the zero matrix, and every cycle is a boundary.
+
+What it means.
+Over the whole numbers, a world has no holes at all, free or torsion, exactly when its identity is homotopic to zero.
+In pairs and singles: no holes means every piece is a pair with {d} equals 1, and for a pair, {H} sending {b} to {c} does the job.
+
+How to compute it.
+To test whether two maps are homotopic, solve {D} prime {H} plus {H} {D} equals Phi minus Psi for the entries of {H}: it is a system of linear equations with whole-number unknowns, and Smith normal form decides whether it has a whole-number solution.
+To test whether a world is contractible, its identity homotopic to zero, count its holes, torsion included: it is contractible exactly when there are none.
+
+Chapter 6 adds what depth and the empty cell ask of a map, and works the filled triangle.
+
+In standard terms: chain maps and chain homotopies of differential modules; a finite free differential module over the integers is contractible exactly when it is acyclic.

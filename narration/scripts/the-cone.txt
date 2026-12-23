@@ -1,0 +1,27 @@
+The cone.
+
+The first construction made of attachments is the cone.
+
+Take a world that contains, with each cell, every cell in its boundary.
+Add a new vertex {a}, the apex.
+For each old cell {c}, add a new cell kappa {c}: the cone on {c}, joining {c} to the apex.
+Its boundary is
+
+the boundary of kappa {c} equals {c} minus kappa of the boundary of {c}, kappa the empty cell equals {a}.
+
+A small world that shows it.
+The cone on a vertex {v} zero is an edge: the boundary of kappa {v} zero equals {v} zero minus kappa the empty cell equals {v} zero minus {a}, an edge from the apex to {v} zero.
+The cone on an edge {e} zero-one is a triangle: the boundary of kappa {e} zero-one equals {e} zero-one minus kappa of {v} one minus {v} zero equals {e} zero-one minus kappa {v} one plus kappa {v} zero, the loop around the triangle with corners {a}, {v} zero, {v} one.
+The cone on a triangle is a tetrahedron.
+
+How to compute it.
+List the old cells in any order in which each comes after the cells in its boundary, by depth if there is one.
+For each, compute {c} minus kappa of the boundary of {c}; every cell in the boundary of {c} is earlier, so its cone is already built.
+Attach the result to kappa {c}.
+It is always a cycle, which the next section shows.
+No depth is needed for the formula: the boundary of the boundary of kappa {c} equals the boundary of {c} minus the boundary of {c} plus kappa the boundary of the boundary of {c} equals 0 for any world, once kappa the empty cell equals {a} and the boundary of {a} equals the empty cell.
+This is the cone of the identity map of Chapter 4, with the apex {a} equals kappa the empty cell added, and it has no holes for the same reason.
+
+Figure 4. Left: the cone on an edge {e} zero-one, with apex {a}, drawn at {v} two.
+
+In standard terms: this is the algebraic cone, and on a simplicial complex it is the geometric cone, the join with a point.

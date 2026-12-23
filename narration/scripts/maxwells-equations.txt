@@ -1,0 +1,42 @@
+Maxwell's equations.
+
+In the language of forms, Maxwell's equations are two lines and a link between them.
+
+{d} {F} equals 0, {d} {H} equals {j}, {H} equals star {F}.
+
+{F} is the electromagnetic field, a 2-form on spacetime: its parts are the electric and magnetic fields.
+{H} is the excitation, the field as sources see it, also a 2-form.
+{j} is the current written as a 3-form: the charge that crosses each small piece of spacetime of dimension 3.
+star is the Hodge star of Chapter 12, and in vacuum, in suitable units, {H} equals star {F}.
+Combined, the last two give the familiar {d} star {F} equals {j}.
+
+What each needs.
+The first equation, {d} {F} equals 0, needs nothing but the coboundary.
+It says there are no magnetic charges and that changing magnetic flux makes electric circulation: Gauss's law for magnetism and Faraday's law together.
+On a world it is {D} transpose {F} equals 0, exact, for any cells.
+
+The second, {d} {H} equals {j}, needs nothing either: it is Gauss's law for electricity and Ampère's law with Maxwell's correction.
+On a world, {H} lives on the faces of the dual world, and its coboundary there is the dual world's; by the transpose rule of Chapter 11, that coboundary is {D} itself, read on the primal world.
+So on the primal world the equation is {D} {H} equals {j}, with {H} a chain on faces and {j} a chain on edges, the current.
+
+The link {H} equals star {F} needs the star.
+In four dimensions, the star on 2-forms depends only on angles, not lengths: it is unchanged when every length is scaled by the same factor at each point.
+So Maxwell's equations need the conformal part of the metric and nothing more.
+That would fail if the current were written as a 1-form {J} with {j} equals star {J}, since the star on 1-forms depends on lengths; written as the 3-form {j}, the current needs no metric.
+
+Charge conservation needs nothing: apply {d} to the second equation, and {d} {j} equals {d} {d} {H} equals 0.
+On the world it reads {D} {j} equals {D} {D} {H} equals 0: the current, as a chain, is a cycle, which is Kirchhoff's current law of Chapter 2 exactly.
+
+A small world that shows it.
+On Yee's grid of Chapter 18, {F} lives on faces and {H} on the faces of the dual grid; the two coboundary equations are exact sums around cells, and the star is a diagonal matrix of ratios of dual to primal sizes, the only place where the grid's spacing appears.
+
+How to compute it.
+Take turns.
+From the electric field on the edges, change the magnetic field on each face by the sum around its boundary.
+Then, half a time step later, change the electric field on each edge by the sum of the magnetic field around the edge's dual face.
+Each face reads four edges and each edge reads four faces, so on a cubic grid every face can be updated at once, and then every edge.
+The magnetic field only ever changes by coboundaries, so its total through any closed box never changes, whatever the time step and however rough the grid.
+
+Friedrich Kottler (1922), Elie Cartan (1923), and David van Dantzig (1934) saw that the two field equations need no metric, and Friedrich Hehl and Yuri Obukhov set out this premetric form in 2003.
+
+In standard terms: premetric electrodynamics; Maxwell theory is conformally invariant in four dimensions, and {d} {F} equals 0 and {d} {H} equals {j} are metric-free.

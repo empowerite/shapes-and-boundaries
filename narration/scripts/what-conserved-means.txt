@@ -1,0 +1,31 @@
+What "conserved" means.
+
+A quantity is conserved when its total over all of space, at one time, is the same at every later time.
+For most of the quantities in this appendix more is true: the quantity does not vanish here and appear there, it flows.
+Write the flow as a chain {J} on the edges of a world, or as a form {j} on spacetime.
+That nothing is made or lost at any vertex says {D} {J} equals 0; in the continuum, {d} {j} equals 0.
+
+A small world that shows it.
+Take four vertices, with {v} zero first, {v} one and {v} two next, and {v} three last, and four edges, {e} zero-one, {e} zero-two, {e} one-three, and {e} two-three.
+Send 2 units by way of {v} one and 1 by way of {v} two: {J} equals 2 {e} zero-one plus {e} zero-two plus 2 {e} one-three plus {e} two-three.
+Its boundary is 3 {v} three minus 3 {v} zero: nothing is made or lost on the way.
+
+Now cut the world in two, with {v} zero on one side and {v} three on the other, and add up what crosses.
+There are four ways to do it, and each of them gives 3.
+Such a cut is a slice at one time, and slices may tilt: two of the four put one of the middle vertices early and the other late.
+Moving a vertex from one side to the other changes the total by what is made at that vertex, which is nothing.
+
+Figure 28. The flow {J}, and the four slices that separate {v} zero from {v} three.
+
+So "conserved" is itself a statement about boundaries.
+Two slices are the ends of a region, and Stokes turns the difference of their totals into the total of {D} {J} inside it.
+Every law about a flow uses the identity in this sense, wherever the law comes from.
+What the tables ask is the next question: what makes {D} {J} zero?
+
+When the flow is itself a boundary.
+If {J} equals {D} {H} for some {H}, then {D} {J} equals {D} {D} {H} equals 0 with no further question.
+Such a flow has a second property: its total in any region can be read off the region's surface, as Gauss's law reads the charge in a box from the field on the box.
+On a closed space, which has no surface, the total is therefore zero.
+A closed universe has no net electric charge.
+
+In standard terms: conserved currents are {n} minus 1-forms closed on every solution, those that are exact count as trivial, and the quotient is the characteristic cohomology of the field equations (Vinogradov, 1984; Bryant and Griffiths, 1995; Barnich, Brandt, and Henneaux, 1995). A gauge theory's own currents are trivial in this sense, and its charges appear one degree lower, as closed {n} minus 2-forms such as star {F} away from the sources.

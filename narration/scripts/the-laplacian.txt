@@ -1,0 +1,34 @@
+The Laplacian.
+
+With sizes on the cells, the coboundary and its adjoint combine into the Laplacian.
+
+For values on vertices, the Laplacian is
+
+{L} equals {D} one times {G} {D} one transpose.
+
+with {G} the diagonal matrix of edge weights.
+Read from right to left: take a potential on the vertices, take its gradient on the edges, weigh each edge, and sum what arrives at each vertex.
+
+A small world that shows it.
+In the hollow triangle with all weights 1,
+
+The matrix is shown on the page.
+
+Each vertex's row has its number of edges on the diagonal, and minus 1 for each neighbor.
+This is the graph Laplacian, introduced by Kirchhoff in 1847.
+
+How to compute it.
+Multiply the three matrices.
+The result is symmetric, its rows add to zero, and its eigenvalues are zero or positive.
+
+The same construction works at every depth.
+With all sizes equal to 1, the Laplacian of the whole world is
+
+Delta equals {D} {D} transpose plus {D} transpose {D}.
+
+At scale.
+Do not multiply the matrices, and do not store the result.
+To apply {L} to a potential, go through the edges: take the difference of the potentials at the two ends, multiply it by the weight, subtract the product at the end where the edge leaves, and add it at the end where the edge arrives.
+Everything that follows, heat, waves and circuits, needs only this one step, repeated.
+
+In standard terms: the combinatorial Hodge Laplacian, Delta equals the boundary of the boundary map star plus the boundary of star the boundary map, here for the inner product in which cells are orthonormal.

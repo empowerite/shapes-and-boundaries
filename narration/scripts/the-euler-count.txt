@@ -1,0 +1,43 @@
+The Euler count.
+
+Add up the cells with alternating signs: vertices minus edges plus faces minus solids, and so on.
+Then add up the holes the same way.
+The two sums are equal.
+
+sum sub {k} of minus 1 to the {k} cells of depth {k} equals sum sub {k} of minus 1 to the {k} beta sub {k}.
+
+What it means.
+The left side depends only on how many cells there are.
+The right side depends only on the holes.
+So the alternating count of cells cannot change when cells are added or removed in ways that keep the holes.
+
+A small world that shows it.
+Include the empty cell, at depth minus 1, with sign minus 1.
+The hollow tetrahedron has minus 1 plus 4 minus 6 plus 4 equals 1 on the left.
+On the right it has one hole in depth 2, so plus 1.
+The filled tetrahedron adds a solid: 1 minus 1 equals 0 on the left, and it has no holes.
+
+Leaving out the empty cell gives the familiar form.
+For a hollow convex solid, {V} minus {E} plus {F} equals 2: Euler's formula.
+
+Why it holds.
+At each depth, the number of cells is the number of independent cycles plus the rank of {D} sub {k}.
+The number of independent cycles is beta sub {k} plus the rank of {D} sub {k} plus one.
+So the cells of depth {k} number beta sub {k} plus the rank of {D} sub {k} plus the rank of {D} sub {k} plus one.
+In the alternating sum each rank appears twice, with opposite signs, and cancels.
+What remains is the alternating sum of the Betti numbers.
+
+What it needs.
+Only the signs minus 1 to the {k} enter, so only whether a depth is even or odd matters.
+Chapter 4 showed that a parity is enough for this count, and that with no parity at all only the parity of the number of holes survives.
+
+Poincare proved that the alternating count of cells equals the alternating count of holes in 1895 and 1899, and the short proof given here, through ranks, is Hopf's (1928).
+
+How to compute it.
+The left side needs no matrix: count the cells of each depth.
+It costs almost nothing, so it is a good check on Betti numbers found some other way.
+Chapter 18 finds the holes of a world with 16,777,217 cells.
+They number 0, 3, 3 and 1 in depths 0 to 3, which gives 0 minus 3 plus 3 minus 1 equals minus 1.
+The cells are the empty cell, 2,097,152 vertices, three times as many edges, three times as many faces, and 2,097,152 solids, and their alternating sum is minus 1 as well.
+
+In standard terms: this is the Euler Poincare formula; with the empty cell included, both sides give the reduced Euler characteristic tilde chi equals chi minus 1.

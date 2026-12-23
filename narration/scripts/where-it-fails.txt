@@ -1,0 +1,14 @@
+Where it fails.
+
+In flat space, the four pieces of the Kahler field can be taken apart as four separate Dirac fields.
+In curved space they cannot.
+
+Tom Banks, Yitzhak Dothan, and David Horn showed in 1982 that a Kahler field in curved space couples to gravity in a way that four Dirac fields do not: the split into four depends on a choice of frames, and curvature mixes the pieces.
+So the Kahler field is not a substitute for spinors once gravity is present.
+
+What it means for counting.
+A world gives forms, and therefore Kahler fields, for free.
+It does not give spinors.
+To have spinors, a shape needs more structure, which the next section names.
+
+In standard terms: the Dirac Kahler equation is equivalent to four Dirac equations only on flat, parallelizable backgrounds.

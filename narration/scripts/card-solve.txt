@@ -1,0 +1,5 @@
+Live figure: three ways to solve a circuit.
+
+A grid of unit resistors, joined to itself on opposite sides, with one unit of current fed in at one junction and taken out at another. Three methods find the potentials, side by side, with the same amount of work each.
+Averaging spreads outward and stalls. Conjugate gradient crosses the grid like a wave and then closes in. Multigrid has the whole shape from its first round.
+Press Try it to start.

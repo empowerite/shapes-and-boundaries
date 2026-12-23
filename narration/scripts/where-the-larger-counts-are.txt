@@ -1,0 +1,10 @@
+Where the larger counts are.
+
+The same recipe, run by a computer, continues the counts, and they grow quickly.
+This book does not print them: they are not in the published tables, and a survey is the wrong place to report counts that no one has published or checked independently.
+They are collected, with the programs and methods that produced them, in a companion note, Counting small worlds (2026), listed in the Sources; until someone checks them independently, they should be read as unconfirmed.
+
+The nearest published sequence is the number of nilpotent square matrices with entries minus 1, 0, 1, OEIS A306820 in the On-Line Encyclopedia of Integer Sequences, founded by Neil Sloane: 1, 9, 481, 148,817, … for sizes 1, 2, 3, 4.
+Square zero is a stronger condition than nilpotent, so those counts bound the counts of square-zero matrices from above.
+
+What this book needs from the counts is one qualitative fact, visible already in Figure 11: worlds with a geometric reading are a small minority of all worlds, and, in the counts up to six cells, the minority shrinks as worlds grow.

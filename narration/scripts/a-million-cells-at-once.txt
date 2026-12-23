@@ -1,0 +1,48 @@
+A million cells at once.
+
+The coboundary on an edge needs two numbers, and it does not need the answer from any other edge.
+So every edge can be computed at the same time.
+That is what a graphics processor is for: thousands of small arithmetic units that all take the same step, each on its own data.
+The machines that train today's neural networks are built the same way.
+
+Read, do not write.
+Taking a coboundary is easy to share out: each edge reads the values at its two ends.
+Taking a boundary looks harder, because each edge adds its current at two vertices, and two edges may reach for the same vertex at the same moment.
+The cure is to turn it around, and let each vertex read from its edges.
+Then no two units ever write to the same place.
+That is why the rows are worth storing.
+
+What limits it.
+Not arithmetic.
+One widely used processor, NVIDIA's H100, can do 67 trillion operations each second in single precision, and can read 3.35 trillion bytes from its memory, which is 0.84 trillion numbers.
+To keep busy, it needs 80 operations for every number it reads.
+Taking a boundary does about one.
+So a computation on a world runs at a percent or two of the advertised speed, and spends the rest of its time waiting for memory.
+
+This holds for the largest machines too.
+Supercomputers are ranked by a test on a full matrix, and are also measured on a test with a sparse one, much like a large circuit.
+On the list of November 2026, the fastest machine, LineShine in Shenzhen, scored 2,198 on the first test and 22 on the second, in the same units: one percent.
+
+What helps.
+Read less.
+The entries of {D} are mostly plus 1 and minus 1, so one bit can hold the sign and nothing need be multiplied.
+On a regular grid, the neighbors' numbers can be worked out instead of read.
+And when the same matrix is applied to several values, apply it to all of them together, so that the lists are read only once.
+
+Measured.
+One pass of the Laplacian over all the edges of a 3-torus, {D} transpose {D} plus {D} {D} transpose, in thousandths of a second:
+
+A table on the page.
+edges, 6,291,456; one core, in order, 22; one core, renamed, 129; graphics, in order, 2.6; graphics, renamed, 4.0.
+edges, 50,331,648; one core, in order, 178; one core, renamed, 2,489; graphics, in order, 22; graphics, renamed, 65.
+
+The machine was a desktop computer with an Apple M2 Ultra processor, with 60 graphics cores.
+The cells were stored as lists, and the program did not know that they came from a grid.
+
+The same pattern, with learning.
+Let each cell collect values from its boundary, and from the cells it helps bound; multiply them by weights; and pass the sum through a simple nonlinear function.
+Repeat, and adjust the weights until the output is useful.
+That is a neural network whose wiring is {D} and {D} transpose.
+On graphs such networks are common, and Cristian Bodnar, Fabrizio Frasca, and coauthors extended them to cells of every depth in 2021.
+
+In standard terms: sparse matrix vector products, limited by memory bandwidth; Nathan Bell and Michael Garland (2009) worked them out for graphics processors, and Samuel Williams, Andrew Waterman, and David Patterson (2009) gave the picture of speed against operations for each byte.

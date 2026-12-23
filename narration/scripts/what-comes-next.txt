@@ -1,0 +1,31 @@
+What comes next.
+
+Four examples, one identity.
+In each, something flows along edges, and the identity says it cannot pile up at an end.
+
+The rest of the book builds the identity from scratch and sees what it holds.
+
+Part II, Worlds, turns shapes into worlds, sets of cells with a boundary for each, written as one table of whole numbers, the boundary matrix {D}, with the single rule D squared equals zero.
+It shows how to read the table and what the rule allows and refuses.
+Before any further assumption, it finds what the rule alone gives: holes and their torsion, values on cells and the transpose of {D}, a harmonic split, maps and homotopies.
+Then it adds an order and a grading, says what each costs, shows how one operation, attaching a cell, builds every ordered world, and counts the small worlds up to renaming.
+
+Part III, Measuring shape, counts holes: loops that bound nothing, surfaces that enclose nothing.
+It computes them from the matrix, including the holes only whole numbers can see.
+It takes values on cells and the transpose of {D} depth by depth, which turns Stokes' theorem into one line and Kirchhoff's laws into two.
+It glues squares into tori, Klein bottles, and projective planes, tells by counting whether a surface can be oriented, and turns a world inside out to find its dual.
+
+Part IV, Geometry added, says what counting alone does not give.
+Lengths and angles add a Laplacian and its vibrations; a Lorentzian signature adds light cones.
+Differential forms meet cells in de Rham's theorem, and Whitney's forms carry values back.
+A group element on each edge adds parallel transport and curvature, and an arrow on each edge adds the coframe and its torsion.
+Spinors need one more count, and something counting cannot give.
+
+Part V, The gallery, returns to physics, now with the tools to read each example as a statement about a matrix: Maxwell's equations, fluids, gauge fields, gravity, mechanics, and quantum mechanics.
+It ends with computing: how a world of millions of cells is stored, how its holes are found, and how its equations are solved.
+
+Part VI, Where counting stops, lists what a world does not determine, and what earlier programs assumed when they tried to supply it: causal sets, spin networks, Ponzano Regge and Turaev Viro, causal dynamical triangulations, and lattices.
+It closes with a timeline, an account of what is proved and what is only checked, and the neighboring fields and books that go further.
+
+The parts are meant to be read in order, but no part needs all of what comes before it.
+For any one idea, the Concepts view shows what it rests on and what it leads to, and the line under each section's title names the assumptions that section uses.

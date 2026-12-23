@@ -1,0 +1,19 @@
+Bohr and Sommerfeld.
+
+Niels Bohr's atom of 1913 quantized one orbit.
+In 1915 and 1916, William Wilson, Jun Ishiwara, and Arnold Sommerfeld independently generalized the rule, quantizing the loop integral of the section on invariants above:
+
+the loop integral of {p} {d} {q} equals {n} {h}.
+
+That carves phase space into rings of area {h}.
+Max Planck had already counted the states of an oscillator as cells of that size, and statistical mechanics still counts states as phase-space cells of volume {h} to the {n} for {n} degrees of freedom.
+
+Albert Einstein pointed out in 1917 that the loops must be taken on the tori that the motion fills, for any motion with enough conserved quantities, and Leon Brillouin and Joseph Keller corrected the rule, in 1926 and 1958:
+
+the loop integral of {p} {d} {q} equals {n} plus mu over 4 {h}.
+
+where the Maslov index mu, named for Victor Maslov's work of 1965, counts the turning points of the motion.
+For an oscillator mu equals 2, which gives the half quantum of the lowest state.
+The Maslov index is itself a count of crossings with signs.
+
+In standard terms: Einstein Brillouin Keller quantization.

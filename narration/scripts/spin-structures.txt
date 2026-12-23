@@ -1,0 +1,30 @@
+Spin structures.
+
+To define spinors on a shape, the double cover of the rotations must be chosen consistently from point to point.
+Such a choice is a spin structure.
+
+In spacetime the same holds with the Lorentz group in place of the rotations: its double cover is Spin one three is the same as {S} {L} two {C}, and Robert Geroch's theorem, below, says which spacetimes carry a spin structure; Two-component spinors in Chapter 19 takes it up.
+This chapter works in Euclidean signature throughout.
+
+What it means.
+A spin structure says, for each loop in the shape, whether carrying a frame around it counts as one full turn or as none, for the purpose of the sign of a spinor.
+The choice must be consistent: on every small loop that bounds a disc, it must agree with the actual turning.
+
+Not every shape allows a consistent choice.
+Whether it does is decided by a count modulo 2, the second Stiefel Whitney class {w} two.
+A shape that is orientable, so {w} one equals 0, has a spin structure exactly when {w} two equals 0.
+
+A small world that shows it.
+Every orientable surface has {w} two equals 0, and so does every orientable three-dimensional space.
+The complex projective plane of Chapter 13 has {w} two is not 0: it is orientable and has no spin structure.
+
+A table on the page.
+count, {w} one, modulo 2; what it decides, whether the shape can be oriented; Chapter, 10.
+count, {w} two, modulo 2; what it decides, whether an oriented shape can carry spinors; Chapter, 15.
+
+How to compute it.
+For an oriented triangulated manifold, compute {w} two by the combinatorial formula of the section on Stiefel Whitney classes below, and check whether its class is zero modulo 2.
+
+Andre Haefliger (1956) and John Milnor (1963) identified {w} two as the obstruction and the choices as a torsor. Robert Geroch proved in 1968 that a non-compact spacetime of dimension 4 is spin exactly when it is parallelizable, when it carries a frame at every point at once. A space with {w} two is not 0, such as {C} {P} two, can still carry charged spinors, a spin^c structure, as Stephen Hawking and Christopher Pope showed in 1978.
+
+In standard terms: an oriented manifold is spin if and only if {w} two of {M} equals 0 in {H} upper 2 of {M} with coefficients in the integers modulo two.

@@ -1,0 +1,26 @@
+Lattices and Lorentz.
+
+A regular lattice is the first discrete structure most physicists meet, in lattice gauge theory and in crystals.
+
+What it keeps.
+Gauge symmetry, exactly: Wilson's link variables respect it with no approximation.
+The lattice's own translations and rotations, by whole steps and by right angles.
+
+What it loses.
+The continuous symmetries of space and time.
+A lattice has preferred directions, the directions of its edges, so it breaks rotation symmetry and the symmetry of special relativity.
+Lattice computations recover those symmetries only in the limit of small spacing, by taking that limit carefully.
+
+What it means.
+A regular lattice also loses something about matter.
+Holger Nielsen and Masao Ninomiya proved in 1981 that a lattice theory of free fermions that is local, keeps a lattice's translations, has a Hermitian action, and has an exact chiral symmetry, with conserved, quantized chiral charges, cannot have a net handedness: fermions come in left- and right-handed pairs.
+The chiral-symmetry hypothesis is the one that does the work: Wilson's extra term breaks it and removes the unwanted partners.
+The staggered fermions of Chapter 15 and their four tastes are one way of living with that theorem.
+The weak force acts on left-handed particles only, so this is a real obstruction, and the ways around it, such as the Ginsparg Wilson relation of 1982 and the overlap operator of Herbert Neuberger (1998), all change the lattice's fermions in some way: David Kaplan's domain-wall fermions (1992) put them in a fifth dimension, and Martin Lüscher showed in 1998 that Ginsparg Wilson fermions have an exact, modified lattice chiral symmetry.
+A non-abelian chiral gauge theory such as the weak force has still not been fully constructed on a lattice.
+
+A regular lattice is one discrete structure among many.
+Causal sets show that a discrete structure can avoid preferred directions.
+The worlds of this book are not lattices either: they have no positions, and no directions until a metric or a connection is added.
+
+In standard terms: breaking of Poincare symmetry by a lattice regulator, restored in the continuum limit.

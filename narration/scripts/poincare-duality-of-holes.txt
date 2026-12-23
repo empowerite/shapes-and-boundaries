@@ -1,0 +1,28 @@
+Poincare duality of holes.
+
+Duality is cleanest in the ordinary count, without the empty cell and without the added solid.
+Use only the blocks between vertices and the top cells.
+For a closed oriented surface these are {D} one and {D} two, and the dual world's blocks are {D} one star equals {D} two transpose and {D} two star equals {D} one transpose.
+
+So the dual world's holes are the original's cohomology, read in reverse: the holes of the dual in depth {k} are the cohomology of the original in depth {n} minus {k}.
+And a surface and its dual are the same surface: both have a common subdivision, the barycentric subdivision of the original, so by invariance under subdivision they have the same holes.
+With fractions allowed, cohomology and holes have the same counts, and together:
+
+beta sub {k} equals beta sub {n} minus {k}, ordinary Betti numbers.
+
+What it means.
+On a closed oriented manifold of dimension {n}, the holes in depth {k} and in depth {n} minus {k} come in equal numbers, counted the ordinary way: beta zero is the number of pieces.
+
+The reduced count of this book, with the empty cell, changes only depth 0: there it is one less.
+So in the reduced count the equality holds for every depth strictly between 0 and {n}, and fails at the two ends.
+For a connected closed oriented manifold, the reduced count has beta zero equals 0 and beta sub {n} equals 1.
+
+A small world that shows it.
+For a closed oriented surface, {n} equals 2.
+The sphere, counted the ordinary way, has beta zero equals 1 and beta two equals 1: they match.
+In the reduced count, beta zero equals 0 and beta two equals 1, and they do not.
+The torus has beta one equals 2, matched with itself in either count.
+
+Poincare stated duality in 1895; Poul Heegaard's objection of 1898 to that proof led Poincare to the proof by dual cells in his first complement (1899), where he also found the shift of torsion by one.
+
+In standard terms: Poincare duality, {H} sub {k} of {M} is the same as {H} upper {n} minus {k} {M} for a closed oriented {n}-manifold, and beta sub {k} equals beta sub {n} minus {k} for ordinary, unreduced Betti numbers.

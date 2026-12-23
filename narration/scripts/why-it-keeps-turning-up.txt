@@ -1,0 +1,21 @@
+Why it keeps turning up.
+
+The examples in this book come from physics, chemistry, biology, economics, voting, and computing.
+It is fair to ask why one identity should turn up in all of them.
+
+The reason is bookkeeping.
+Whenever things are recorded as leaving one place and arriving at another, each record has two ends, one counted with a minus sign and one with a plus.
+A list of such records is a boundary matrix, and the two signs of each record cancel in the total.
+Nothing about charge, or atoms, or money is used.
+
+Two features come back every time.
+
+The balance holds whatever the numbers are.
+Change the currents, the reaction rates, or the prices, and the sums at the ends still cancel.
+
+Where something closed is not a boundary, there is something to look at.
+It is a hole in a shape, a magnetic monopole, a price loop that makes money, a vote that goes in a circle, or a protected bit in a quantum code.
+The chapters ahead meet each of these.
+
+What differs from one field to the next is everything else: which flows occur, how large they are, and what drives them.
+The identity does not say.

@@ -1,0 +1,32 @@
+The Laplacian at every depth.
+
+Hodge's theorem, two sections on, varies the sizes at every depth, so the Laplacian at every depth should be written down with them first.
+
+Take values on the cells of depth {k}.
+The coboundary sends them up a depth, {D} sub {k} plus one transpose.
+Its adjoint in the weighted inner products of the section on sizes sends them back down:
+
+delta sub {k} equals {W} sub {k} minus one inverse {D} sub {k} {W} sub {k}.
+
+Why. For values alpha on depth {k} minus 1 and beta on depth {k}, the {W} inner product of {D} sub {k} transpose alpha and beta equals alpha transpose {D} sub {k} {W} sub {k} beta equals the {W} inner product of alpha and {W} sub {k} minus one inverse {D} sub {k} {W} sub {k} beta.
+
+The Laplacian on values of depth {k} is the sum of the two round trips:
+
+Delta sub {k} equals {D} sub {k} transpose {W} sub {k} minus one inverse {D} sub {k} {W} sub {k} plus {W} sub {k} inverse {D} sub {k} plus one {W} sub {k} plus one {D} sub {k} plus one transpose.
+
+With every weight equal to 1 this is the Delta of the earlier sections, cut into depths.
+On vertices, leaving out the empty cell, the second term alone is the graph Laplacian {D} one {G} {D} one transpose.
+
+A small world that shows it.
+The hollow triangle, with edge weights {G} equals {W} one equals diag of 2, 1, 1 on {e} zero-one, {e} one-two, {e} zero-two and weight 1 on the vertices.
+There are no faces, so on the edges only the first term acts, Delta one equals {D} one transpose {D} one {G}.
+Its eigenvalues are 0, 3, and 5; with equal weights they were 0, 3, and 3.
+Its zero mode is the value one half, 1, minus 1: the loop, divided cell by cell by the weights.
+With equal weights it was 1, 1, minus 1.
+The number of zero modes stayed at one; its shape moved with the weights.
+
+How to compute it.
+Multiply the five matrices of each term and add.
+The result is symmetric in the weighted inner product, not as a plain matrix: {W} sub {k} Delta sub {k} is symmetric.
+
+In standard terms: the weighted combinatorial Hodge Laplacian Delta sub {k} equals {d} star {k} {d} sub {k} plus {d} sub {k} minus one {d} star {k} minus 1 on cochains, with the adjoint taken in the diagonal inner products of discrete exterior calculus.

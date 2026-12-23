@@ -1,0 +1,17 @@
+Riemann surfaces.
+
+A Riemann surface is a surface on which complex numbers make sense locally: each small piece is a piece of the complex plane, and pieces overlap by maps that complex calculus can differentiate.
+
+What it means.
+Riemann introduced them in the 1850s to make sense of functions like the square root of {z}, which take two values at each point.
+Glue two copies of the plane, cut along a line, crosswise, and the square root of {z} becomes an ordinary function on the glued surface.
+
+Every compact Riemann surface is an orientable closed surface, so it is a sphere with {g} handles.
+The genus is its main topological invariant, and it controls much of its analysis: for instance, the number of independent holomorphic differentials on it is {g}, half of beta one.
+
+What a world sees.
+A world sees the genus: it is half of beta one, read from {D}.
+It does not see the complex structure, which is extra data in the same way that lengths and angles are.
+Part IV says what such extra data adds.
+
+For more, see Riemann surface.

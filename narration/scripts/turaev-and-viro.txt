@@ -1,0 +1,19 @@
+Turaev and Viro.
+
+Vladimir Turaev and Oleg Viro made the Ponzano Regge sum finite in 1992.
+
+What it does.
+Replace {S} {U} two by its quantum group at a root of unity, which has only finitely many spins.
+The sum over 6 j symbols is then a finite sum, and its value does not depend on the triangulation: any two triangulations of a three-dimensional manifold are related by a finite sequence of local moves, the Pachner moves of Udo Pachner (1991), and the sum is unchanged by each.
+So the sum is a number attached to the manifold itself, a topological invariant.
+
+What it means.
+This is the clean version of what Part III did for holes: a computation on cells whose answer does not depend on the cells.
+It is a theory with no local degrees of freedom, as three-dimensional gravity is.
+
+What it assumes.
+The quantum group and its representations, and a root of unity, chosen in advance.
+
+Nicolai Reshetikhin and Vladimir Turaev built invariants of 3-manifolds from the same quantum groups in 1991; the Turaev Viro invariant is the square of the absolute value of theirs, as Turaev, Kevin Walker, and Justin Roberts showed in the mid-1990s.
+
+In standard terms: the Turaev Viro state sum invariant of 3-manifolds; Pachner moves.

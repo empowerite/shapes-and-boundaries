@@ -1,0 +1,21 @@
+The projective plane.
+
+Glue both pairs of opposite sides with a flip.
+The word is {a} {b} {a} {b}.
+The result is the real projective plane: the set of lines through the center of a ball, each meeting the sphere in two opposite points.
+
+A small world that shows it.
+Diagonally opposite corners are glued together, so the four corners become two vertices, {v} zero and {v} one.
+The two pairs of sides become two edges between them, {e} zero-one from {a} and {e} one-zero from {b}.
+The face meets each edge twice in the same direction:
+
+the boundary of {f} zero-one equals 2 {e} zero-one plus 2 {e} one-zero.
+
+That is the world of Chapter 8's torsion section: a circle with a face wrapped around it twice.
+Its holes: none in depth 0, torsion of order 2 in depth 1, and none in depth 2.
+Counted modulo 2: one hole in depth 1 and one in depth 2.
+
+The projective plane is the simplest closed surface with no consistent sense of hand.
+It is where Chapter 8's torsion lives in nature.
+
+For more, see the real projective plane. The rotations of space form a three-dimensional projective space, and its loop of order 2 is why spinors exist, as Chapter 15 shows.

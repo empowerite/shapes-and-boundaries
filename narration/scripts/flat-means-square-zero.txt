@@ -1,0 +1,31 @@
+Flat means square zero.
+
+A connection is flat when every face has holonomy 1.
+Then the twisted coboundary squares to zero, and its holes can be counted with twisted values: cohomology with local coefficients, introduced by Norman Steenrod in 1943.
+Not everything of Parts II and III carries over: Smith normal form and torsion need whole-number entries, and values in a group of rotations are not whole numbers.
+
+What it means.
+On a flat connection, carrying a value around any loop that bounds a face brings it back unchanged.
+Loops that cannot be shrunk across faces can still have holonomy; for a commutative group, these are seen by the holes.
+
+A small world that shows it.
+On the hollow triangle, there is no face, so every connection is flat.
+The holonomy around the loop can still be any rotation.
+That rotation is the only physical content of the connection: up to gauge changes, a flat connection on the hollow triangle is fixed by its holonomy around the one loop.
+
+What fixes a flat connection in general.
+Not its holonomies around the holes, but its holonomies around every loop, kept in order.
+The loops at a vertex, up to deformation, form the fundamental group of Chapter 10, and a flat connection gives each loop its holonomy, multiplying as the loops do.
+Two flat connections are the same up to gauge changes exactly when these assignments differ by one conjugation, the holonomy to {g} the holonomy {g} inverse, applied to all loops at once.
+When the group is commutative, as for phases, the holonomy depends only on the hole a loop goes around, and the holes are enough.
+When it is not, they are not: on the two-holed torus, or on Poincare's sphere of Chapter 10, which has no holes of depth 1 at all, there are flat connections of rotations with holonomy that no count of holes could predict.
+
+The Aharonov Bohm effect is this case: zero field on the path, which is flat, and nonzero holonomy around the hole that the solenoid makes.
+
+How to compute it.
+First check that every face has holonomy 1.
+Then choose a spanning tree and change frames, as in the next section, until every edge of the tree carries 1.
+What is left on each other edge is the holonomy of the loop that the edge closes with the tree.
+Those few elements determine the connection, and the connection is trivial exactly when all of them are 1.
+
+In standard terms: flat connections correspond to representations of the fundamental group; twisted cohomology, or cohomology with local coefficients (Steenrod 1943).

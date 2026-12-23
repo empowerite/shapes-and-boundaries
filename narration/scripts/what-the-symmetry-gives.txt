@@ -1,0 +1,11 @@
+What the symmetry gives.
+
+Whatever reading is chosen, reversal has consequences inside a world.
+Part VI asks what physics adds to tell the two readings apart; this section stays inside the world.
+
+- Conservation of ends. Every cell's boundary has as many vertices as antivertices, counted with signs, because the boundary of its boundary is zero.
+  Whether one says "an edge has two ends" or "a pair has a particle and an antiparticle", it is the same statement, {D} zero {D} one equals 0.
+- Pairs from nothing. Vertices can be made from nothing only as a vertex and an antivertex together.
+- One census. Because reversal is a renaming, vertices and antivertices are counted as one kind of cell.
+
+In standard terms: epsilon partial one equals 0, where epsilon equals {D} zero is the augmentation, which adds up the coefficients of a chain's vertices; read as conservation of a charge.

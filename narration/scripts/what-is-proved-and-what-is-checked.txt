@@ -1,0 +1,13 @@
+What is proved and what is checked.
+
+About this book says that the theorems here are other people's, and where their names and dates are.
+This section says how each kind of statement is supported.
+The small counts of Chapter 7 are a direct enumeration that any reader can repeat; no result is claimed for them.
+
+Every statement in this book is of one of three kinds.
+
+- Proved here. The rule as a matrix, attaching, the cone identity, chain homotopy and homotopy invariance, the Euler count, Stokes on a world, the block form of duality. All but the Euler count and duality have also been proved in a form that a machine has checked, as the next section says. Each proof is a few lines of algebra, given where the statement appears. These are standard proofs, in this book's notation, not new ones.
+- Standard, cited. Theorems of topology and physics, such as de Rham's theorem, the classification of surfaces, Poincare duality, Hodge's theorem, and Noether's theorems. Each is named and attributed; the book does not reprove them.
+- Checked by computer. Every matrix, every count of holes, and every eigenvalue in the examples. Each was computed from the world's matrix, and the computation is part of the book's sources.
+
+No statement in the book is of a fourth kind: a claim of the author's own about physics.

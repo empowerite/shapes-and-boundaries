@@ -1,0 +1,22 @@
+About this book.
+
+This book is a survey of results in topology and physics that rest on one identity, discovered by Henri Poincare in 1895 and popularized by John Wheeler 77 years later.
+Nothing in it is new mathematics: every theorem it states was proved by someone else, most of them long ago, and the text names them where they appear, with dates in the timeline and references in the Sources.
+What the book adds is a way of reading the subject.
+It writes that identity, the boundary of a boundary is zero, as one integer matrix {D} with D squared equals zero, and reads the standard results of topology and physics as statements about that matrix, each worked by hand on a world small enough to check.
+Where earlier attempts to build physics from counting stopped, it says what they assumed.
+It argues for no program of its own.
+
+The continuous form typically used in mathematics and physics is built from a linear boundary operator partial with the boundary of a boundary is zero.
+It takes a solid region to its bounding surface, a surface to its edge curve, and a curve to its two endpoints, each with a sign; applied twice it always gives nothing, because a boundary has no boundary of its own.
+Its dual, the exterior derivative {d} on differential forms, obeys {d} {d} equals 0, and Stokes' theorem ties the two together.
+In three dimensions the same identity appears as curl grad = 0 and div curl = 0.
+The matrix {D} is this operator once a space is cut into finitely many cells: each column lists the boundary of one cell, and D squared equals zero is the boundary of a boundary is zero checked entry by entry.
+
+Most sections follow one pattern.
+A short statement comes first, then a small world that shows it, worked by hand, then how to compute it on any world, and last, a line in standard terms for a reader who already knows the subject.
+Under its title, each section from Chapter 3 on names the assumptions it uses, so that a reader can see exactly where each one enters.
+The Contents button in the bar opens six views that stand outside the text: the contents, the assumptions, the concepts with what each idea rests on and leads to, the timeline, a list of the figures, and a list of the live demonstrations.
+The figures marked Live can be tried in the page: press Try it to open each one, and the enlarge button to give it the whole window.
+Every section can also be heard: the button beside each heading plays that section, the button beside a chapter plays the chapter, the button beside a part plays the part, and the button beside the title plays the entire book.
+In the contents, a tick on any line adds it to what plays next.

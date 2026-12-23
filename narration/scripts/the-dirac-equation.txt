@@ -1,0 +1,14 @@
+The Dirac equation.
+
+Paul Dirac's equation of 1928, {i} gamma mu partial mu minus {m} psi equals 0 in the Lorentzian convention of Chapter 12, describes the electron.
+Its field psi is a spinor.
+
+Chapter 15 gave the parts that a world with sizes supplies:
+
+- a square root of the Laplacian, {D} plus {D} transpose, which is the discrete Dirac Kahler operator;
+- on a hypercubic lattice, the staggered fermions of lattice computations, which that operator yields as four tastes (Becher and Joos, and Rabin);
+- a count modulo 2, {w} two, that says whether spinors can be defined at all.
+
+And it named what a world does not supply: the spinors themselves, values in a Clifford module acted on by Spin {n} or {S} {L} two {C}, which need a group on the edges and sizes as well as a spin structure.
+
+In standard terms: the Dirac operator on a spin manifold, and its lattice discretizations.

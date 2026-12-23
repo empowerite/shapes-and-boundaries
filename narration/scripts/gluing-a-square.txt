@@ -1,0 +1,22 @@
+Gluing a square.
+
+Take a square and label its four sides.
+Glue the sides in pairs, matching arrows, and the square closes up into a surface.
+
+The instructions fit in one line, the gluing word: walk around the square and write down each side as you meet it, with an exponent minus 1 when you walk against its arrow.
+For the torus, the word is {a} {b} {a} inverse {b} inverse: the top side runs the same way as the bottom, and the left the same way as the right.
+The letters name pairs of sides of the square, not cells of a world; once the square is glued, each letter becomes one edge, and the world names it as every edge is named, by its ends.
+
+As a world, the glued square has very few cells.
+Each pair of glued sides becomes one edge.
+Corners glued together become one vertex.
+The square itself becomes one face, whose boundary is the gluing word read as a chain: each side with its sign.
+
+A small world that shows it.
+For the torus, all four corners become one vertex {v} zero.
+The two pairs of sides become two edges, {e} zero-zero from {a} and {e} prime zero-zero from {b}, each running from {v} zero to {v} zero.
+The face's boundary is {e} zero-zero plus {e} prime zero-zero minus {e} zero-zero minus {e} prime zero-zero equals 0.
+
+Figure 14. Eight surfaces, each a square or an octagon with its sides glued.
+
+In standard terms: a surface given as a polygon with side identifications, the polygonal presentation used in every classification proof.

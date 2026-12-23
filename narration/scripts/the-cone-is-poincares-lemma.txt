@@ -1,0 +1,29 @@
+The cone is Poincare's lemma.
+
+Rearrange the definition of the cone:
+
+the boundary of kappa {c} plus kappa of the boundary of {c} equals {c}.
+
+As an identity on chains, the boundary of kappa plus kappa the boundary map equals 1.
+It follows that a cone has no holes.
+
+Why.
+First extend kappa to the new cells by zero: kappa {a} equals 0 and kappa of kappa {c} equals 0.
+Then the identity holds on every cell of the cone, old and new.
+On the apex, the boundary of kappa {a} plus kappa of the boundary of {a} equals 0 plus kappa the empty cell equals {a}.
+On a new cell, the boundary of kappa kappa {c} plus kappa the boundary of kappa {c} equals 0 plus kappa of {c} minus kappa the boundary of {c} equals kappa {c}, since kappa applied twice is zero.
+Now take any cycle {z} of the cone, so the boundary of {z} equals 0.
+Then {z} equals the boundary of kappa {z} plus kappa of the boundary of {z} equals the boundary of kappa {z}.
+So {z} is the boundary of kappa {z}: every cycle of the cone bounds, including the cycles that run through the apex.
+
+A machine-checked proof of this, for the cone on any world, is in Chapter 20.
+
+The same identity runs through calculus.
+On a region shaped like a star, every closed differential form is exact: a field with zero curl is a gradient, a field with zero divergence is a curl.
+This is Poincare's lemma, and its proof builds an operator kappa from straight lines to the center, the cone construction, with {d} kappa plus kappa {d} equals 1.
+The discrete identity is the same statement with the boundary in place of the derivative.
+
+The identity also shows why the attachment in the cone is allowed.
+The boundary of {c} minus kappa of the boundary of {c} is the boundary of {c} minus the boundary of kappa of the boundary of {c} equals the boundary of {c} minus the boundary of {c} minus kappa the boundary of the boundary of {c} equals 0.
+
+In calculus this is Poincare's lemma, which Henri Poincare used in 1886 to 87 and Vito Volterra proved in general in 1889.

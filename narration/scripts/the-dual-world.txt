@@ -1,0 +1,28 @@
+The dual world.
+
+The construction works for any closed surface built from faces, not only the Platonic solids.
+
+For each cell of the surface, the dual world has one cell of the complementary dimension.
+
+A table on the page.
+cell of the surface, a face; its dual cell, a vertex at its center.
+cell of the surface, an edge; its dual cell, an edge crossing it, joining the centers of its two faces.
+cell of the surface, a vertex; its dual cell, a face around it, bounded by the dual edges of the edges at that vertex.
+
+In a solid of dimension {n}, a cell of depth {k} has a dual cell of depth {n} minus {k}.
+For surfaces, {n} equals 2.
+
+The algebra needs no surface.
+In any graded world, the transposed blocks taken in reverse order still square to zero, since the transpose of a product of two blocks is the product of their transposes in the other order, and that product is zero.
+So the transpose, read backward, is a world of its own.
+What needs a surface is reading that world as cells on the same shape.
+Each edge must lie on exactly two faces, so that its dual edge has two ends.
+The faces around each vertex must form one disc, so that the dual face is a polygon.
+Chapter 10's conditions are what that geometric reading requires.
+
+How to compute it.
+In each block, turn rows into columns, and take the blocks in reverse order.
+There is no arithmetic.
+A program that keeps both the columns of {D} and its rows as lists already holds the dual: it reads the other set of lists.
+
+In standard terms: the dual chain complex, for any complex; the dual cell complex, for a closed manifold.

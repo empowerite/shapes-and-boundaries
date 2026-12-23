@@ -1,0 +1,4 @@
+Chapter twelve. What a metric adds.
+
+Counting gives the holes exactly.
+Lengths and angles are extra data, and they give everything that vibrates: Laplacians, modes, and waves.

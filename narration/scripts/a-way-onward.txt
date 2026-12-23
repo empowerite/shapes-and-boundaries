@@ -1,0 +1,11 @@
+A way onward.
+
+Every subject in this book has a standard textbook that goes further, with full proofs.
+
+- Algebraic topology. Allen Hatcher's Algebraic Topology (2002) for chain complexes, homology, cohomology, and the cup product, with cell complexes throughout; James Munkres' Elements of Algebraic Topology (1984) for the simplicial side, subdivision, and simplicial approximation.
+- Forms and topology together. Raoul Bott and Loring Tu's Differential Forms in Algebraic Topology (1982), which runs de Rham's theorem, Mayer Vietoris, and characteristic classes in parallel.
+- Forms for physicists. Harley Flanders' Differential Forms with Applications to the Physical Sciences (1963), short and concrete; Theodore Frankel's The Geometry of Physics (third edition, 2012), and Mikio Nakahara's Geometry, Topology and Physics (second edition, 2003), for connections, bundles, and their use in gauge theory and gravity; John Baez and Javier Muniain's Gauge Fields, Knots and Gravity (1994) for a gentle start.
+- Integration on cells. Hassler Whitney's Geometric Integration Theory (1957), the source of Whitney forms.
+- Discrete calculus and computation. Mathieu Desbrun, Anil Hirani, Melvin Leok, and Jerrold Marsden's Discrete Exterior Calculus (2005); Douglas Arnold's Finite Element Exterior Calculus (2018); Paul Gross and Robert Kotiuga's Electromagnetic Theory and Computation: A Topological Approach (2004); Herbert Edelsbrunner and John Harer's Computational Topology (2010); Leo Grady and Jonathan Polimeni's Discrete Calculus (2010), for graphs and images; Keenan Crane's notes Discrete Differential Geometry: An Applied Introduction (2018), the most direct way in to discrete exterior calculus; Enzo Tonti's The Mathematical Structure of Classical and Relativistic Physics (2013), which sorts physical quantities into chains and cochains and builds the cell method on them.
+- Gravity. Misner, Thorne, and Wheeler's Gravitation (1973), especially Chapters 4 and 15, for forms and the boundary of a boundary.
+- Spinors and light cones. Roger Penrose and Wolfgang Rindler's Spinors and Space-Time (1984).

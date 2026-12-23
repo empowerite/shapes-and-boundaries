@@ -1,0 +1,20 @@
+Renaming.
+
+The names of cells are labels.
+Two changes leave a world the same.
+
+1. Listing the cells in another order. Swap two cells: swap their rows and their columns.
+2. Reversing a cell. Flip its orientation: change the sign of its row and its column.
+
+In matrix terms, a renaming replaces {D} by {P} {D} {P} inverse, where {P} is a permutation matrix with a sign on each entry.
+For a world of {N} cells there are 2 to the {N} {N}! such renamings: {N}! orders, and a choice of sign for each cell.
+Signed permutation matrices are exactly the integer matrices whose inverse is their transpose, so for them {P} inverse equals {P} transpose.
+
+A small world that shows it.
+In the filled triangle, list {v} one before {v} zero.
+The rows and columns of {v} zero and {v} one swap places, and the column of {e} zero-one now reads plus 1 in the second vertex row and minus 1 in the first.
+Nothing else changes: the edge still leaves {v} zero and arrives at {v} one, wherever their rows are drawn.
+
+Renaming keeps everything that this book computes: the rule, the order, the depths, and the holes that Part III counts.
+
+In standard terms: an isomorphism of based chain complexes that maps basis to basis, up to sign.

@@ -1,0 +1,33 @@
+Multiplying values.
+
+Forms can be multiplied: two 1-forms give a 2-form by the wedge product, alpha wedge beta.
+The derivative obeys a product rule, the Leibniz rule:
+
+{d} of alpha wedge beta equals {d} alpha wedge beta plus minus 1 to the {p} alpha wedge {d} beta.
+
+for a {p}-form alpha.
+Much of geometry rests on this product: curvature {F} equals {d} {A} plus {A} wedge {A}, the Maurer Cartan equation, and the Chern Weil forms that count twisting.
+
+Values on cells can be multiplied too.
+On a simplicial world, the cup product of a value phi on {p}-simplices and a value psi on {q}-simplices is a value on {p} plus {q}-simplices:
+
+phi cup psi {v} zero and so on {v} sub {p} plus {q} equals phi {v} zero and so on {v} sub {p} psi {v} sub {p} and so on {v} sub {p} plus {q}.
+
+Evaluate phi on the front face and psi on the back face, and multiply.
+
+A small world that shows it.
+On the filled triangle, let phi be 1 on {e} zero-one and 0 elsewhere, and psi be 1 on {e} one-two and 0 elsewhere.
+Then phi cup psi {f} zero-one-two equals phi of {e} zero-one psi of {e} one-two equals 1.
+But psi cup phi {f} zero-one-two equals psi of {e} zero-one phi of {e} one-two equals 0.
+
+The cup product obeys the Leibniz rule with {D} transpose, and it is associative.
+It is not commutative, even with the sign that commutativity of forms would require.
+
+Andrey Kolmogorov found the same product independently, announced in Moscow in 1935 and published in 1936.
+
+How to compute it.
+For each simplex, look up the value of phi on its front face and the value of psi on its back face, and multiply.
+The only preparation is two more lists, which say for each simplex which cells its front and back faces are.
+Same matrix, different shape carries it out on a whole torus.
+
+In standard terms: the Alexander Whitney cup product on simplicial cochains, introduced by James Alexander, Eduard Čech, and Hassler Whitney between 1935 and 1938.

@@ -1,0 +1,30 @@
+Euler count and genus.
+
+For a closed surface with {V} vertices, {E} edges, and {F} faces, the Euler count of Chapter 8, left in its familiar form without the empty cell, is
+
+chi equals {V} minus {E} plus {F}.
+
+A small world that shows it.
+
+A table on the page.
+surface, sphere; vertices, 2; edges, 1; faces, 1; chi, 2.
+surface, torus; vertices, 1; edges, 2; faces, 1; chi, 0.
+surface, two-holed torus; vertices, 1; edges, 4; faces, 1; chi, minus 2.
+surface, projective plane; vertices, 2; edges, 2; faces, 1; chi, 1.
+surface, Klein bottle; vertices, 1; edges, 2; faces, 1; chi, 0.
+surface, 7-vertex torus; vertices, 7; edges, 21; faces, 14; chi, 0.
+
+The first five are single polygons with their sides glued: the sphere here is the two-sided polygon {a} {a} inverse, whose square form, with 3 vertices, 2 edges, and 1 face, gives the same count.
+The two tori agree, as invariance under subdivision requires.
+
+For an orientable surface, the genus {g} counts its handles: 0 for the sphere, 1 for the torus, 2 for the two-holed torus.
+Then chi equals 2 minus 2 g, and the surface has 2 g independent loops: beta one equals 2 g.
+Bernhard Riemann measured the same thing by cutting, in 1857: a closed surface of genus {g} can be cut along {g} closed curves that do not meet without falling apart, and not along {g} plus 1.
+
+How to compute it.
+Count the cells, then test orientability.
+If the surface is orientable, {g} equals 2 minus chi over 2; if not, it is a sphere with {k} equals 2 minus chi crosscaps.
+The 7-vertex torus has 7 minus 21 plus 14 equals 0 and is orientable, so {g} equals 1.
+Two numbers, found by counting, name any connected closed surface.
+
+In standard terms: chi equals 2 minus 2 g for orientable closed surfaces, and chi equals 2 minus {k} for the connected sum of {k} projective planes.

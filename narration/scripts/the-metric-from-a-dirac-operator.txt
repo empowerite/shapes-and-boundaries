@@ -1,0 +1,15 @@
+The metric from a Dirac operator.
+
+Alain Connes's noncommutative geometry goes the other way from this book: it starts from an operator of the kind {D} plus {D} transpose and recovers the space and its metric.
+
+What it does.
+A spectral triple is an algebra of functions, a space it acts on, and a Dirac-type operator mathcal {D}.
+The distance between two points is the largest difference that a function can show between them while its commutator with mathcal {D} stays at most 1: Connes's distance formula of the late 1980s, set out in his book Noncommutative Geometry (1994).
+His reconstruction theorem (2008, published 2013) says that a commutative spectral triple meeting his axioms, with a real structure, comes from a spin manifold and its Dirac operator.
+Finite spectral triples, with finite matrices for mathcal {D}, are studied on graphs and lattices, where {D} plus {D} transpose of Chapter 12 is a natural candidate.
+
+What it assumes.
+The Clifford module, the space on which mathcal {D} acts, is given, and so are several axioms, among them a first-order condition on how mathcal {D} meets the algebra.
+So the spinors are put in, which is the gap Chapter 15 names.
+
+In standard terms: spectral triples, Connes's distance formula, and the reconstruction theorem for commutative spectral triples.

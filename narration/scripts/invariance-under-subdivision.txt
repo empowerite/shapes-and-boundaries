@@ -1,0 +1,37 @@
+Invariance under subdivision.
+
+The smallest torus and the triangulated torus have different cells and different matrices, of sizes 5 and 43.
+They have the same holes.
+
+It is a theorem: subdividing a world does not change its holes.
+Cut an edge in two at a new vertex, or cut a face in two along a new edge, or cone a cell from a new center vertex.
+The new world's holes, counted over the whole numbers, are the old world's holes.
+
+A small world that shows it.
+Cut the edge {e} zero-one of the hollow triangle at a new vertex {v} three, into {e} zero-three and {e} three-one.
+The world now has four vertices and four edges.
+The Betti number is 4 minus 1 minus 3 equals 0 in depth 0, and 4 minus 3 minus 0 equals 1 in depth 1: still one loop.
+
+Why.
+Two maps carry holes back and forth between the coarse world {X} and its subdivision {X} prime.
+
+- Subdividing, {S}. Each cell of {X} goes to the sum of the pieces it was cut into, with matching orientations. For the cut edge, {S} {e} zero-one equals {e} zero-three plus {e} three-one. This is a map of worlds: cutting and then taking the boundary gives the same as taking the boundary and then cutting, because the inner pieces of a cut cell cancel in pairs.
+- Approximating, {T}. Send each new vertex to one vertex of the smallest old cell that contains it, and each new cell to the old cell it lands on, or to 0 if it collapses. A new edge cut across an old face, between two old vertices, lands on no single old cell: send it to a path of old edges between the same two ends. For the cut edge, send {v} three to {v} zero; then {e} zero-three collapses to 0, and {e} three-one goes to {e} zero-one.
+
+Going down and back up changes nothing: {T} {S} equals 1 on {X}.
+For the cut edge, {T} {S} {e} zero-one equals {T} {e} zero-three plus {T} {e} three-one equals 0 plus {e} zero-one.
+Going up and back down is not the identity on {X} prime, since it moves {v} three to {v} zero, but it is homotopic to the identity in the sense of Chapter 6.
+Here the chain homotopy sends {v} three to {e} zero-three, and the check is a few lines: on {v} three, the boundary of {H} {v} three plus {H} the empty cell equals {v} three minus {v} zero equals {v} three minus {S} {T} {v} three.
+In general it is built cell by cell inside the cells of {X}, each of which has no holes once subdivided, and that is enough to fill in each step.
+So {S} and {T} carry holes to holes, each undoing the other, and the two worlds have the same holes.
+This is the argument of every textbook, from Poincare's own to Munkres', and the step that builds {H} cell by cell is called the method of acyclic carriers.
+
+A machine check computed the holes before and after every subdivision used in this book, and they agree.
+
+This is what makes the counts topology and not bookkeeping.
+Two worlds that differ by subdivision describe the same shape.
+Renaming the cells, which Chapter 7 treats, is a much finer relation: two worlds related by renaming have the same number of cells.
+
+The map {T} is a simplicial approximation, the tool of L. E. J. Brouwer (1911 to 12).
+
+In standard terms: simplicial and cellular homology are invariant under subdivision, which is how they compute the homology of the underlying space.

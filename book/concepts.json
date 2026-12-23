@@ -1,0 +1,3390 @@
+{
+ "concepts": [
+  {
+   "name": "boundary, and signs as orientation",
+   "says": "The boundary of a cell is a sum of the cells around it, each with a sign. The sign says whether the two orientations agree, and reversing a cell reverses its sign.",
+   "introduced_in": "signs-are-orientation",
+   "rests_on": [],
+   "assumes": [],
+   "used_in": [
+    "what-comes-next",
+    "vertices-and-antipoints-first-meeting",
+    "cells-with-many-ends",
+    "what-needs-a-parity",
+    "renaming",
+    "which-numbers-you-count-with",
+    "forms-in-coordinates",
+    "invariance-under-subdivision",
+    "orientable",
+    "counting-orientability",
+    "its-blocks-are-transposes-in-reverse",
+    "poincaré-duality-of-holes",
+    "torsion-shifts-by-one",
+    "intersection-numbers",
+    "only-for-orientable-worlds-over-the-whole-numbers",
+    "the-coframe-and-the-torsion-of-a-connection",
+    "spin-structures",
+    "combinatorial-stiefelwhitney-classes",
+    "stueckelberg-and-feynman",
+    "what-tells-them-apart",
+    "what-is-left-to-explain",
+    "neighboring-fields"
+   ]
+  },
+  {
+   "name": "cycle",
+   "says": "A chain whose boundary is zero: a loop, a closed surface. The rule says that every boundary is a cycle.",
+   "introduced_in": "the-identity-in-one-line",
+   "rests_on": [
+    "D² = 0"
+   ],
+   "assumes": [],
+   "used_in": [
+    "reactions",
+    "what-the-rule-allows-and-refuses",
+    "where-an-expert-can-stop",
+    "cycles",
+    "boundaries",
+    "homologous-chains",
+    "homology",
+    "counting-holes",
+    "every-world-is-pairs-and-singles",
+    "cells-with-many-ends",
+    "values-and-the-transpose",
+    "maps-and-homotopy",
+    "what-survives-without-a-grading",
+    "attaching-a-cell",
+    "the-cone",
+    "the-cone-is-poincarés-lemma",
+    "homotopy-invariance",
+    "the-cylinder",
+    "a-census-of-small-worlds",
+    "the-geometric-worlds-are-few",
+    "holes-by-depth",
+    "betti-numbers",
+    "the-euler-count",
+    "why-the-empty-cell-matters-for-counting",
+    "a-hole-only-whole-numbers-see",
+    "which-numbers-you-count-with",
+    "holes-are-intrinsic",
+    "closed-and-exact-values",
+    "cohomology",
+    "kirchhoffs-voltage-law-correctly",
+    "potentials",
+    "what-the-transpose-did-not-need",
+    "the-cylinder-and-the-torus",
+    "what-makes-a-surface",
+    "counting-orientability",
+    "intersection-numbers",
+    "zero-modes-count-rational-holes",
+    "hodges-theorem",
+    "the-circuit-as-hodge-theory",
+    "same-matrix-different-shape",
+    "combinatorial-stiefelwhitney-classes",
+    "maxwells-equations",
+    "wilson-loops",
+    "feynman-diagrams",
+    "two-ways-to-count-holes",
+    "voting",
+    "the-machine-checked-core",
+    "what-a-machine-check-is-worth"
+   ]
+  },
+  {
+   "name": "kinematic and dynamical",
+   "says": "A kinematic statement follows from the shape of things alone, as conservation follows from $\\partial\\partial = 0$. A dynamical statement says what actually happens, and needs a field equation.",
+   "introduced_in": "what-the-identity-proves-and-what-it-does-not",
+   "rests_on": [
+    "D² = 0"
+   ],
+   "assumes": [],
+   "used_in": [
+    "what-comes-next",
+    "lorentzian-signature",
+    "wilson-loops",
+    "regge-calculus",
+    "causal-dynamical-triangulations",
+    "neighboring-fields"
+   ]
+  },
+  {
+   "name": "cell, chain, world",
+   "says": "A world is a finite set of cells, each with a boundary. A chain is a sum of cells with whole-number coefficients, and every boundary is a chain.",
+   "introduced_in": "cells",
+   "rests_on": [
+    "boundary, and signs as orientation"
+   ],
+   "assumes": [
+    "rule"
+   ],
+   "used_in": [
+    "one-edge",
+    "the-identity-in-one-line",
+    "currents-in-a-circuit",
+    "the-empty-cell",
+    "the-rule-as-a-matrix",
+    "what-the-rule-allows-and-refuses",
+    "a-cell-with-four-ends",
+    "where-an-expert-can-stop",
+    "cell-complexes",
+    "chains",
+    "cycles",
+    "boundaries",
+    "homologous-chains",
+    "every-world-is-pairs-and-singles",
+    "cells-with-many-ends",
+    "values-and-the-transpose",
+    "maps-and-homotopy",
+    "depth",
+    "depth-and-dimension",
+    "graded-worlds",
+    "ordered-is-more-than-square-zero",
+    "seeing-the-blocks",
+    "what-survives-without-a-grading",
+    "attaching-a-cell",
+    "attaching-keeps-the-rule-and-the-order",
+    "the-cone-is-poincarés-lemma",
+    "maps-between-worlds",
+    "chain-homotopy",
+    "homotopy-invariance",
+    "the-cylinder",
+    "renaming",
+    "what-the-symmetry-gives",
+    "a-census-of-small-worlds",
+    "the-geometric-worlds-are-few",
+    "holes-by-depth",
+    "a-hole-only-whole-numbers-see",
+    "classification-up-to-change-of-basis",
+    "which-numbers-you-count-with",
+    "exact-sequences",
+    "values-on-cells-1",
+    "two-kinds-of-vector",
+    "the-pairing",
+    "stokes-on-a-world",
+    "closed-and-exact-values",
+    "cohomology",
+    "what-the-transpose-did-not-need",
+    "kirchhoff-complete",
+    "gluing-a-square",
+    "invariance-under-subdivision",
+    "from-loops-to-holes",
+    "discrete-flows",
+    "the-dual-world",
+    "its-blocks-are-transposes-in-reverse",
+    "torsion-shifts-by-one",
+    "what-duality-says-about-the-transpose",
+    "the-silent-choice",
+    "sizes-on-cells",
+    "zero-modes-count-rational-holes",
+    "hodges-theorem",
+    "circuits-again",
+    "the-circuit-as-hodge-theory",
+    "telling-the-modes-apart",
+    "the-index-of-d-dtop",
+    "same-matrix-different-shape",
+    "pushing-chains-pulling-values",
+    "the-clifford-algebra-of-forms",
+    "maxwells-equations",
+    "lattice-monopoles",
+    "computation",
+    "quantum-codes",
+    "the-list",
+    "order-plus-number",
+    "what-is-left-to-explain",
+    "what-is-proved-and-what-is-checked",
+    "the-machine-checked-core",
+    "reading-the-lean-code",
+    "one-world-or-every-world",
+    "neighboring-fields",
+    "a-way-onward"
+   ]
+  },
+  {
+   "name": "the empty cell ∅",
+   "name_md": "the empty cell, $\\varnothing$",
+   "says": "The cell $\\varnothing$ that is the boundary of every vertex. With it, the rule says that the signed ends of every edge add to zero.",
+   "introduced_in": "the-empty-cell",
+   "rests_on": [
+    "boundary, and signs as orientation"
+   ],
+   "assumes": [
+    "rule",
+    "empty"
+   ],
+   "used_in": [
+    "one-edge",
+    "cells",
+    "vertices-and-antipoints-first-meeting",
+    "numbering",
+    "reading-a-column",
+    "reading-a-row",
+    "the-rule-as-a-matrix",
+    "what-the-rule-allows-and-refuses",
+    "a-cell-with-four-ends",
+    "where-an-expert-can-stop",
+    "cell-complexes",
+    "chains",
+    "cycles",
+    "boundaries",
+    "homology",
+    "counting-holes",
+    "every-world-is-pairs-and-singles",
+    "cells-with-many-ends",
+    "the-harmonic-split",
+    "how-far-a-matrix-is-from-the-rule",
+    "maps-and-homotopy",
+    "the-cone-of-a-map",
+    "what-needs-a-parity",
+    "order",
+    "depth",
+    "blocks",
+    "graded-worlds",
+    "worlds-that-are-not-graded",
+    "seeing-the-blocks",
+    "what-survives-without-a-grading",
+    "attaching-a-cell",
+    "the-cone",
+    "the-cone-is-poincarés-lemma",
+    "maps-between-worlds",
+    "chain-homotopy",
+    "the-cylinder",
+    "a-world-joined-to-itself",
+    "the-platonic-solids-built",
+    "one-cell-two-readings",
+    "a-census-of-small-worlds",
+    "the-geometric-worlds-are-few",
+    "holes-by-depth",
+    "betti-numbers",
+    "the-euler-count",
+    "why-the-empty-cell-matters-for-counting",
+    "torsion-from-small-entries",
+    "products-of-worlds",
+    "potentials",
+    "invariance-under-subdivision",
+    "euler-count-and-genus",
+    "discrete-flows",
+    "its-blocks-are-transposes-in-reverse",
+    "poincaré-duality-of-holes",
+    "two-laplacians-and-their-sum",
+    "the-laplacian-at-every-depth",
+    "hodges-theorem",
+    "the-index-of-d-dtop",
+    "de-rhams-theorem",
+    "same-matrix-different-shape",
+    "a-matrix-that-is-mostly-zeros",
+    "what-tells-them-apart"
+   ]
+  },
+  {
+   "name": "antivertex",
+   "says": "A vertex with the opposite orientation, $\\bar v$: its boundary is $-\\varnothing$.",
+   "introduced_in": "vertices-and-antipoints-first-meeting",
+   "rests_on": [
+    "the empty cell ∅"
+   ],
+   "assumes": [
+    "rule",
+    "empty"
+   ],
+   "used_in": [
+    "what-the-rule-allows-and-refuses",
+    "where-an-expert-can-stop",
+    "one-cell-two-readings",
+    "what-the-symmetry-gives",
+    "a-census-of-small-worlds",
+    "stueckelberg-and-feynman",
+    "what-tells-them-apart"
+   ]
+  },
+  {
+   "name": "the boundary matrix D",
+   "name_md": "the boundary matrix $D$",
+   "says": "The boundaries of a world, written as a square matrix of whole numbers. Column $j$ is the boundary of cell $j$, and multiplying by $D$ takes the boundary of any chain.",
+   "introduced_in": "reading-a-column",
+   "rests_on": [
+    "cell, chain, world"
+   ],
+   "assumes": [
+    "rule"
+   ],
+   "used_in": [
+    "why-it-keeps-turning-up",
+    "what-comes-next",
+    "reading-a-row",
+    "where-an-expert-can-stop",
+    "cell-complexes",
+    "seeing-the-blocks",
+    "the-geometric-worlds-are-few",
+    "classification-up-to-change-of-basis",
+    "exact-sequences",
+    "stokes-on-a-world",
+    "what-duality-says-about-the-transpose",
+    "two-resistors-in-parallel",
+    "de-rhams-theorem",
+    "same-matrix-different-shape",
+    "two-letters",
+    "a-matrix-that-is-mostly-zeros",
+    "the-list",
+    "neighboring-fields"
+   ]
+  },
+  {
+   "name": "D² = 0",
+   "name_md": "$D^2 = 0$",
+   "says": "The boundary of a boundary is zero, for every chain at once. It is the one rule a world must obey.",
+   "introduced_in": "the-rule-as-a-matrix",
+   "rests_on": [
+    "the boundary matrix D"
+   ],
+   "assumes": [
+    "rule"
+   ],
+   "used_in": [
+    "what-comes-next",
+    "a-cell-with-four-ends",
+    "where-an-expert-can-stop",
+    "what-this-chapter-assumes",
+    "how-far-a-matrix-is-from-the-rule",
+    "graded-worlds",
+    "ordered-is-more-than-square-zero",
+    "what-survives-without-a-grading",
+    "attaching-builds-every-ordered-world",
+    "closed-and-exact-values",
+    "its-blocks-are-transposes-in-reverse",
+    "d-dtop",
+    "two-letters",
+    "its-square-is-curvature",
+    "the-clifford-algebra-of-forms",
+    "lattice-monopoles",
+    "what-is-left-to-explain",
+    "the-machine-checked-core",
+    "reading-the-lean-code"
+   ],
+   "timeline": [
+    "1977: Checking a matrix product with random numbers"
+   ]
+  },
+  {
+   "name": "CW complex",
+   "says": "A space built in stages, by gluing balls along their boundaries. Its cells and their signed boundaries make a world.",
+   "introduced_in": "cell-complexes",
+   "rests_on": [
+    "D² = 0"
+   ],
+   "assumes": [
+    "rule",
+    "order",
+    "parity",
+    "grading",
+    "complex"
+   ],
+   "used_in": [
+    "a-cell-with-four-ends",
+    "cells-with-many-ends",
+    "depth-and-dimension",
+    "attaching-a-cell",
+    "attaching-builds-every-ordered-world",
+    "the-geometric-worlds-are-few",
+    "square-forms",
+    "one-shape-many-worlds",
+    "loops-up-to-deformation",
+    "de-rhams-theorem",
+    "what-a-world-fixes",
+    "the-list"
+   ],
+   "timeline": [
+    "1949: Whitehead introduced CW complexes"
+   ]
+  },
+  {
+   "name": "differential module, a world with no depth",
+   "says": "Cells and a square matrix with $D^2 = 0$, and nothing said about depth or dimension. That is already enough to define holes and count them.",
+   "introduced_in": "what-this-chapter-assumes",
+   "rests_on": [
+    "D² = 0"
+   ],
+   "assumes": [
+    "rule"
+   ],
+   "used_in": [
+    "where-an-expert-can-stop",
+    "homology",
+    "counting-holes",
+    "cells-with-many-ends",
+    "values-and-the-transpose",
+    "maps-and-homotopy",
+    "what-needs-a-parity",
+    "worlds-that-are-not-graded",
+    "a-world-joined-to-itself",
+    "classification-up-to-change-of-basis",
+    "values-on-cells-1",
+    "telling-the-modes-apart"
+   ],
+   "timeline": [
+    "1956: Homological Algebra, with modules that have a square-zero differential",
+    "1963: Homology, which begins complexes with differential groups"
+   ]
+  },
+  {
+   "name": "homologous chains",
+   "says": "Two cycles are homologous when their difference is a boundary: one can be swept onto the other across cells of the world.",
+   "introduced_in": "homologous-chains",
+   "rests_on": [
+    "cycle"
+   ],
+   "assumes": [
+    "rule"
+   ],
+   "used_in": [
+    "what-the-rule-allows-and-refuses",
+    "homology",
+    "the-cylinder",
+    "a-world-joined-to-itself",
+    "quantum-codes",
+    "the-machine-checked-core"
+   ]
+  },
+  {
+   "name": "homology, holes",
+   "says": "A hole is a cycle that is not a boundary, and homologous cycles count as the same hole. Together the holes form the homology, $\\ker D/\\operatorname{im} D$.",
+   "introduced_in": "homology",
+   "rests_on": [
+    "homologous chains"
+   ],
+   "assumes": [
+    "rule"
+   ],
+   "used_in": [
+    "one-edge",
+    "no-magnetic-charges",
+    "why-it-keeps-turning-up",
+    "what-comes-next",
+    "the-empty-cell",
+    "where-an-expert-can-stop",
+    "cell-complexes",
+    "chains",
+    "boundaries",
+    "homologous-chains",
+    "counting-holes",
+    "every-world-is-pairs-and-singles",
+    "cells-with-many-ends",
+    "values-and-the-transpose",
+    "the-harmonic-split",
+    "maps-and-homotopy",
+    "the-cone-of-a-map",
+    "what-needs-a-parity",
+    "two-assumptions-and-what-they-cost",
+    "depth-and-dimension",
+    "graded-worlds",
+    "worlds-that-are-not-graded",
+    "what-survives-without-a-grading",
+    "the-cone",
+    "the-cone-is-poincarés-lemma",
+    "maps-between-worlds",
+    "homotopy-invariance",
+    "the-cylinder",
+    "a-world-joined-to-itself",
+    "the-platonic-solids-built",
+    "renaming",
+    "a-census-of-small-worlds",
+    "the-geometric-worlds-are-few",
+    "holes-by-depth",
+    "betti-numbers",
+    "the-euler-count",
+    "why-the-empty-cell-matters-for-counting",
+    "a-hole-only-whole-numbers-see",
+    "torsion-coefficients",
+    "smith-normal-form",
+    "torsion-from-small-entries",
+    "which-numbers-you-count-with",
+    "holes-are-intrinsic",
+    "exact-sequences",
+    "products-of-worlds",
+    "values-on-cells-1",
+    "closed-and-exact-values",
+    "cohomology",
+    "kirchhoffs-voltage-law-correctly",
+    "potentials",
+    "what-the-transpose-did-not-need",
+    "gluing-a-square",
+    "the-cylinder-and-the-torus",
+    "the-möbius-strip-and-the-klein-bottle",
+    "the-projective-plane",
+    "triangulated-forms",
+    "invariance-under-subdivision",
+    "one-shape-many-worlds",
+    "renaming-is-not-topology",
+    "what-makes-a-surface",
+    "counting-orientability",
+    "euler-count-and-genus",
+    "loops-up-to-deformation",
+    "from-loops-to-holes",
+    "worked-the-cube-and-the-octahedron",
+    "poincaré-duality-of-holes",
+    "torsion-shifts-by-one",
+    "intersection-numbers",
+    "only-for-orientable-worlds-over-the-whole-numbers",
+    "the-silent-choice",
+    "zero-modes-count-rational-holes",
+    "hodges-theorem",
+    "the-rest-of-the-spectrum-depends-on-the-metric",
+    "the-circuit-as-hodge-theory",
+    "the-index-of-d-dtop",
+    "de-rhams-theorem",
+    "what-is-exact-and-what-is-a-limit",
+    "same-matrix-different-shape",
+    "associative-or-commutative-not-both",
+    "what-a-world-fixes",
+    "pushing-chains-pulling-values",
+    "flat-means-square-zero",
+    "cartans-structure-equations",
+    "a-full-turn-is-not-nothing",
+    "counting-spin-structures",
+    "combinatorial-stiefelwhitney-classes",
+    "monopoles-and-diracs-quantization",
+    "lattice-monopoles",
+    "forces-in-a-bridge",
+    "two-ways-to-count-holes",
+    "quantum-codes",
+    "twistors",
+    "order-plus-number",
+    "turaev-and-viro",
+    "what-is-left-to-explain",
+    "what-is-proved-and-what-is-checked",
+    "the-machine-checked-core",
+    "one-world-or-every-world",
+    "neighboring-fields",
+    "a-way-onward"
+   ],
+   "timeline": [
+    "1925: Noether recast Betti numbers and torsion coefficients as groups: the closed chains of each dimension, with the boundaries set to zero"
+   ]
+  },
+  {
+   "name": "counting holes, N − 2 rank D",
+   "name_md": "counting holes, $N - 2\\operatorname{rank} D$",
+   "says": "A world of $N$ cells has $N - 2\\operatorname{rank} D$ independent holes when fractions are allowed, so counting them takes one rank.",
+   "introduced_in": "counting-holes",
+   "rests_on": [
+    "homology, holes"
+   ],
+   "assumes": [
+    "rule"
+   ],
+   "used_in": [
+    "every-world-is-pairs-and-singles",
+    "what-survives-without-a-grading"
+   ]
+  },
+  {
+   "name": "pairs and singles",
+   "says": "Over the whole numbers, a change of cells takes every world apart into singles, each a hole, and pairs, in which one chain bounds $d$ times the other.",
+   "introduced_in": "every-world-is-pairs-and-singles",
+   "rests_on": [
+    "homology, holes"
+   ],
+   "assumes": [
+    "rule",
+    "whole"
+   ],
+   "used_in": [
+    "homologous-chains",
+    "values-and-the-transpose",
+    "maps-and-homotopy",
+    "what-needs-a-parity",
+    "two-assumptions-and-what-they-cost",
+    "graded-worlds",
+    "ordered-is-more-than-square-zero",
+    "what-survives-without-a-grading",
+    "a-census-of-small-worlds",
+    "a-hole-only-whole-numbers-see",
+    "torsion-coefficients",
+    "smith-normal-form",
+    "classification-up-to-change-of-basis",
+    "discrete-flows",
+    "the-machine-checked-core"
+   ],
+   "timeline": [
+    "1861: The normal form of an integer matrix",
+    "1870: The normal form of a matrix, with square-zero blocks of size 1 or 2"
+   ]
+  },
+  {
+   "name": "torsion of holes",
+   "says": "A hole that disappears when it is taken $d$ times: the cycle is not a boundary, but $d$ copies of it are. It comes from a pair with $d > 1$.",
+   "introduced_in": "every-world-is-pairs-and-singles",
+   "rests_on": [
+    "pairs and singles"
+   ],
+   "assumes": [
+    "rule",
+    "whole"
+   ],
+   "used_in": [
+    "what-comes-next",
+    "where-an-expert-can-stop",
+    "what-this-chapter-assumes",
+    "cells-with-many-ends",
+    "values-and-the-transpose",
+    "maps-and-homotopy",
+    "the-cone-of-a-map",
+    "what-needs-a-parity",
+    "two-assumptions-and-what-they-cost",
+    "what-survives-without-a-grading",
+    "a-census-of-small-worlds",
+    "a-hole-only-whole-numbers-see",
+    "torsion-coefficients",
+    "smith-normal-form",
+    "classification-up-to-change-of-basis",
+    "torsion-from-small-entries",
+    "which-numbers-you-count-with",
+    "products-of-worlds",
+    "values-on-cells-1",
+    "cohomology",
+    "kirchhoffs-voltage-law-correctly",
+    "potentials",
+    "the-möbius-strip-and-the-klein-bottle",
+    "the-projective-plane",
+    "renaming-is-not-topology",
+    "poincaré-duality-of-holes",
+    "torsion-shifts-by-one",
+    "zero-modes-count-rational-holes",
+    "the-rest-of-the-spectrum-depends-on-the-metric",
+    "the-circuit-as-hodge-theory",
+    "what-is-exact-and-what-is-a-limit",
+    "what-a-world-fixes",
+    "flat-means-square-zero",
+    "moving-frames",
+    "cartans-structure-equations",
+    "the-coframe-and-the-torsion-of-a-connection",
+    "a-full-turn-is-not-nothing",
+    "regge-calculus",
+    "two-ways-to-count-holes",
+    "what-is-left-to-explain",
+    "the-machine-checked-core",
+    "one-world-or-every-world"
+   ],
+   "timeline": [
+    "1861: The normal form of an integer matrix",
+    "1870: The normal form of a matrix, with square-zero blocks of size 1 or 2"
+   ]
+  },
+  {
+   "name": "cells with many ends",
+   "says": "The rule allows a cell with any number of ends, as long as the signs cancel, such as one with boundary $v_1+v_2+v_3-3v_0$. No edge of a drawing has that boundary.",
+   "introduced_in": "cells-with-many-ends",
+   "rests_on": [
+    "the empty cell ∅",
+    "D² = 0"
+   ],
+   "assumes": [
+    "rule",
+    "empty",
+    "whole"
+   ],
+   "used_in": [
+    "reactions",
+    "the-empty-cell",
+    "a-cell-with-four-ends",
+    "graded-worlds",
+    "the-geometric-worlds-are-few",
+    "what-makes-a-surface"
+   ],
+   "timeline": [
+    "2012: Oriented hypergraphs and their incidence matrices"
+   ]
+  },
+  {
+   "name": "the harmonic split",
+   "says": "With an inner product, every chain is, in exactly one way, a boundary plus a coboundary plus a zero mode of $DD^{\\top}+D^{\\top}D$. There is one independent zero mode for each hole counted with fractions.",
+   "introduced_in": "the-harmonic-split",
+   "rests_on": [
+    "homology, holes"
+   ],
+   "assumes": [
+    "rule",
+    "sizes"
+   ],
+   "used_in": [
+    "what-comes-next",
+    "what-this-chapter-assumes",
+    "how-far-a-matrix-is-from-the-rule",
+    "what-survives-without-a-grading",
+    "the-laplacian-at-every-depth",
+    "zero-modes-count-rational-holes",
+    "hodges-theorem",
+    "the-rest-of-the-spectrum-depends-on-the-metric",
+    "lorentzian-signature",
+    "the-circuit-as-hodge-theory",
+    "d-dtop",
+    "telling-the-modes-apart",
+    "the-index-of-d-dtop",
+    "two-ways-to-count-holes",
+    "solving-a-large-circuit",
+    "neighboring-fields"
+   ],
+   "timeline": [
+    "1944: The combinatorial Hodge theorem"
+   ]
+  },
+  {
+   "name": "distance from the rule",
+   "says": "The size of $D^2$, which says how badly a square matrix breaks the rule. It can be read off two traces, and it is zero exactly for worlds.",
+   "introduced_in": "how-far-a-matrix-is-from-the-rule",
+   "rests_on": [
+    "the harmonic split"
+   ],
+   "assumes": [
+    "sizes"
+   ],
+   "used_in": [
+    "what-this-chapter-assumes",
+    "what-needs-a-parity"
+   ]
+  },
+  {
+   "name": "map of worlds (chain map)",
+   "says": "A matrix $\\Phi$ from the chains of one world to the chains of another, with $D'\\Phi = \\Phi D$. It sends cycles to cycles and boundaries to boundaries.",
+   "introduced_in": "maps-and-homotopy",
+   "rests_on": [
+    "cycle"
+   ],
+   "assumes": [
+    "rule",
+    "whole"
+   ],
+   "used_in": [
+    "the-cone-of-a-map",
+    "what-needs-a-parity",
+    "maps-between-worlds",
+    "chain-homotopy",
+    "the-cylinder",
+    "a-world-joined-to-itself",
+    "when-nothing-is-built-over-a-fixed-part",
+    "two-kinds-of-vector",
+    "invariance-under-subdivision",
+    "it-commutes-with-the-derivative",
+    "whitney-forms",
+    "pushing-chains-pulling-values",
+    "the-dirackähler-field",
+    "the-machine-checked-core"
+   ]
+  },
+  {
+   "name": "chain homotopy",
+   "says": "Two maps are homotopic when $\\Phi -\\Psi =D'H+HD$ for some matrix $H$, which sweeps one into the other.",
+   "introduced_in": "maps-and-homotopy",
+   "rests_on": [
+    "map of worlds (chain map)"
+   ],
+   "assumes": [
+    "rule",
+    "whole"
+   ],
+   "used_in": [
+    "what-comes-next",
+    "the-cone-of-a-map",
+    "what-survives-without-a-grading",
+    "maps-between-worlds",
+    "chain-homotopy",
+    "homotopy-invariance",
+    "the-cylinder",
+    "a-world-joined-to-itself",
+    "invariance-under-subdivision",
+    "whitney-forms",
+    "associative-or-commutative-not-both",
+    "what-a-world-fixes",
+    "pushing-chains-pulling-values",
+    "what-is-proved-and-what-is-checked",
+    "the-machine-checked-core"
+   ]
+  },
+  {
+   "name": "the cone of a map",
+   "says": "A map from $A$ to $B$, made into a world whose cells are those of both. It has no holes exactly when the map matches the holes of $A$ with those of $B$ one to one.",
+   "introduced_in": "the-cone-of-a-map",
+   "rests_on": [
+    "homology, holes",
+    "map of worlds (chain map)"
+   ],
+   "assumes": [
+    "rule"
+   ],
+   "used_in": [
+    "the-machine-checked-core"
+   ],
+   "timeline": [
+    "1958: The exact sequence of a map",
+    "1967: Exact triangles and triangulated categories"
+   ]
+  },
+  {
+   "name": "parity",
+   "says": "A split of the cells into even and odd, with every even cell's boundary made of odd cells and every odd cell's of even ones. Products with signs and the Euler count need it; holes do not.",
+   "introduced_in": "what-needs-a-parity",
+   "rests_on": [
+    "D² = 0"
+   ],
+   "assumes": [
+    "rule",
+    "parity"
+   ],
+   "used_in": [
+    "what-this-chapter-assumes",
+    "counting-holes",
+    "graded-worlds",
+    "worlds-that-are-not-graded",
+    "what-survives-without-a-grading",
+    "the-euler-count",
+    "the-index-of-d-dtop",
+    "quantum-codes"
+   ]
+  },
+  {
+   "name": "ordered world",
+   "says": "A world in which following boundaries down never comes back to the same cell. Its cells can then be listed so that $D$ is strictly upper triangular.",
+   "introduced_in": "order",
+   "rests_on": [
+    "the boundary matrix D"
+   ],
+   "assumes": [
+    "rule",
+    "order"
+   ],
+   "used_in": [
+    "what-comes-next",
+    "numbering",
+    "two-assumptions-and-what-they-cost",
+    "depth",
+    "ordered-is-more-than-square-zero",
+    "worlds-that-are-not-graded",
+    "seeing-the-blocks",
+    "attaching-builds-every-ordered-world",
+    "a-census-of-small-worlds",
+    "same-matrix-different-shape"
+   ]
+  },
+  {
+   "name": "depth, and dimension given as data",
+   "says": "How many steps down a cell's boundary reaches, with $\\varnothing$ at $-1$. In most shapes it is the dimension; where it is not, as for a loop with boundary 0, the dimension is given as data.",
+   "introduced_in": "depth-and-dimension",
+   "rests_on": [
+    "the empty cell ∅",
+    "ordered world"
+   ],
+   "assumes": [
+    "rule",
+    "order",
+    "parity",
+    "grading",
+    "complex"
+   ],
+   "used_in": [
+    "one-edge",
+    "what-comes-next",
+    "cells",
+    "the-empty-cell",
+    "where-an-expert-can-stop",
+    "cell-complexes",
+    "what-this-chapter-assumes",
+    "chains",
+    "homology",
+    "every-world-is-pairs-and-singles",
+    "cells-with-many-ends",
+    "values-and-the-transpose",
+    "the-harmonic-split",
+    "maps-and-homotopy",
+    "the-cone-of-a-map",
+    "what-needs-a-parity",
+    "two-assumptions-and-what-they-cost",
+    "depth",
+    "blocks",
+    "graded-worlds",
+    "worlds-that-are-not-graded",
+    "seeing-the-blocks",
+    "what-survives-without-a-grading",
+    "the-cone",
+    "maps-between-worlds",
+    "chain-homotopy",
+    "homotopy-invariance",
+    "the-cylinder",
+    "a-world-joined-to-itself",
+    "the-platonic-solids-built",
+    "a-census-of-small-worlds",
+    "the-geometric-worlds-are-few",
+    "holes-by-depth",
+    "betti-numbers",
+    "the-euler-count",
+    "a-hole-only-whole-numbers-see",
+    "torsion-coefficients",
+    "smith-normal-form",
+    "classification-up-to-change-of-basis",
+    "torsion-from-small-entries",
+    "which-numbers-you-count-with",
+    "holes-are-intrinsic",
+    "exact-sequences",
+    "products-of-worlds",
+    "values-on-cells-1",
+    "the-coboundary",
+    "cohomology",
+    "kirchhoffs-voltage-law-correctly",
+    "potentials",
+    "forms-in-coordinates",
+    "the-cylinder-and-the-torus",
+    "the-möbius-strip-and-the-klein-bottle",
+    "the-projective-plane",
+    "square-forms",
+    "triangulated-forms",
+    "invariance-under-subdivision",
+    "one-shape-many-worlds",
+    "counting-orientability",
+    "euler-count-and-genus",
+    "from-loops-to-holes",
+    "discrete-flows",
+    "the-dual-world",
+    "its-blocks-are-transposes-in-reverse",
+    "poincaré-duality-of-holes",
+    "torsion-shifts-by-one",
+    "only-for-orientable-worlds-over-the-whole-numbers",
+    "the-silent-choice",
+    "sizes-on-cells",
+    "the-laplacian",
+    "the-laplacian-at-every-depth",
+    "zero-modes-count-rational-holes",
+    "hodges-theorem",
+    "telling-the-modes-apart",
+    "the-index-of-d-dtop",
+    "de-rhams-theorem",
+    "same-matrix-different-shape",
+    "two-letters",
+    "the-twisted-coboundary",
+    "flat-means-square-zero",
+    "cartans-structure-equations",
+    "forms-have-whole-number-spin",
+    "a-full-turn-is-not-nothing",
+    "the-clifford-algebra-of-forms",
+    "counting-spin-structures",
+    "monopoles-and-diracs-quantization",
+    "wilson-loops",
+    "lattice-monopoles",
+    "a-million-cells-at-once",
+    "two-ways-to-count-holes",
+    "solving-a-large-circuit",
+    "quantum-codes",
+    "order-is-not-causality",
+    "neighboring-fields"
+   ]
+  },
+  {
+   "name": "blocks Dₖ",
+   "name_md": "blocks $D_k$",
+   "says": "With the cells listed by depth, $D$ breaks into blocks: $D_k$ takes cells of depth $k$ to cells of depth $k-1$, and the rule becomes $D_{k-1}D_k=0$.",
+   "introduced_in": "blocks",
+   "rests_on": [
+    "D² = 0",
+    "depth, and dimension given as data"
+   ],
+   "assumes": [
+    "rule",
+    "order",
+    "parity",
+    "grading"
+   ],
+   "used_in": [
+    "every-world-is-pairs-and-singles",
+    "the-cone-of-a-map",
+    "depth-and-dimension",
+    "graded-worlds",
+    "worlds-that-are-not-graded",
+    "seeing-the-blocks",
+    "what-survives-without-a-grading",
+    "the-platonic-solids-built",
+    "holes-by-depth",
+    "smith-normal-form",
+    "classification-up-to-change-of-basis",
+    "exact-sequences",
+    "cohomology",
+    "the-dual-world",
+    "its-blocks-are-transposes-in-reverse",
+    "worked-the-cube-and-the-octahedron",
+    "poincaré-duality-of-holes",
+    "only-for-orientable-worlds-over-the-whole-numbers",
+    "hodges-theorem",
+    "maxwells-equations",
+    "a-matrix-that-is-mostly-zeros",
+    "quantum-codes",
+    "what-is-proved-and-what-is-checked"
+   ]
+  },
+  {
+   "name": "graded world",
+   "says": "A world with a degree on each cell such that $D$ lowers the degree by exactly one. The degrees are data; they are not read off $D$.",
+   "introduced_in": "graded-worlds",
+   "rests_on": [
+    "blocks Dₖ"
+   ],
+   "assumes": [
+    "rule",
+    "order",
+    "parity",
+    "grading"
+   ],
+   "used_in": [
+    "where-an-expert-can-stop",
+    "chains",
+    "homology",
+    "values-and-the-transpose",
+    "how-far-a-matrix-is-from-the-rule",
+    "what-needs-a-parity",
+    "two-assumptions-and-what-they-cost",
+    "depth-and-dimension",
+    "worlds-that-are-not-graded",
+    "seeing-the-blocks",
+    "maps-between-worlds",
+    "chain-homotopy",
+    "a-census-of-small-worlds",
+    "the-geometric-worlds-are-few",
+    "holes-by-depth",
+    "classification-up-to-change-of-basis",
+    "torsion-from-small-entries",
+    "the-dual-world",
+    "same-matrix-different-shape",
+    "associative-or-commutative-not-both"
+   ]
+  },
+  {
+   "name": "nilpotent",
+   "says": "A matrix is nilpotent when some power of it is zero. Every ordered matrix is, and so is every $D$ with $D^2 = 0$, even one whose cells lie in their own boundaries.",
+   "introduced_in": "ordered-is-more-than-square-zero",
+   "rests_on": [
+    "D² = 0",
+    "ordered world"
+   ],
+   "assumes": [
+    "rule",
+    "order"
+   ],
+   "used_in": [
+    "how-far-a-matrix-is-from-the-rule",
+    "where-the-larger-counts-are"
+   ]
+  },
+  {
+   "name": "attaching a cell",
+   "says": "To add a cell to a world, give it a boundary, which must be a cycle. Every ordered world is built this way, one cell at a time, from the zero matrix.",
+   "introduced_in": "attaching-a-cell",
+   "rests_on": [
+    "cycle",
+    "ordered world"
+   ],
+   "assumes": [
+    "rule",
+    "order"
+   ],
+   "used_in": [
+    "what-comes-next",
+    "what-the-rule-allows-and-refuses",
+    "where-an-expert-can-stop",
+    "two-assumptions-and-what-they-cost",
+    "attaching-keeps-the-rule-and-the-order",
+    "attaching-builds-every-ordered-world",
+    "the-cone",
+    "the-cone-is-poincarés-lemma",
+    "the-cylinder",
+    "the-platonic-solids-built",
+    "a-census-of-small-worlds",
+    "a-hole-only-whole-numbers-see",
+    "torsion-coefficients",
+    "what-a-world-fixes",
+    "moving-frames",
+    "wilson-loops",
+    "ponzano-and-regge",
+    "turaev-and-viro",
+    "what-is-proved-and-what-is-checked",
+    "the-machine-checked-core",
+    "reading-the-lean-code"
+   ]
+  },
+  {
+   "name": "the cone",
+   "says": "Every cell $c$ of a world is joined to one new vertex $a$, by a new cell $\\kappa c$ with boundary $c - \\kappa(\\partial c)$.",
+   "introduced_in": "the-cone",
+   "rests_on": [
+    "the empty cell ∅",
+    "attaching a cell"
+   ],
+   "assumes": [
+    "rule",
+    "empty"
+   ],
+   "used_in": [
+    "the-cone-of-a-map",
+    "depth-and-dimension",
+    "what-survives-without-a-grading",
+    "the-cone-is-poincarés-lemma",
+    "chain-homotopy",
+    "homotopy-invariance",
+    "the-cylinder",
+    "invariance-under-subdivision",
+    "what-makes-a-surface",
+    "pushing-chains-pulling-values",
+    "computation",
+    "what-is-proved-and-what-is-checked",
+    "the-machine-checked-core"
+   ]
+  },
+  {
+   "name": "Poincaré's lemma",
+   "says": "On a cone, $\\partial \\kappa + \\kappa\\partial = 1$. So every cycle is a boundary, and a cone has no holes.",
+   "introduced_in": "the-cone-is-poincarés-lemma",
+   "rests_on": [
+    "homology, holes",
+    "the cone"
+   ],
+   "assumes": [
+    "rule",
+    "empty"
+   ],
+   "used_in": [
+    "what-survives-without-a-grading",
+    "de-rhams-theorem",
+    "the-machine-checked-core"
+   ]
+  },
+  {
+   "name": "homotopy invariance",
+   "says": "Homotopic maps send every hole to the same hole. So worlds that can be deformed into one another have the same holes.",
+   "introduced_in": "homotopy-invariance",
+   "rests_on": [
+    "homology, holes",
+    "chain homotopy"
+   ],
+   "assumes": [
+    "rule"
+   ],
+   "used_in": [
+    "maps-and-homotopy",
+    "the-cone-of-a-map",
+    "what-survives-without-a-grading",
+    "chain-homotopy",
+    "the-cylinder",
+    "a-world-joined-to-itself",
+    "invariance-under-subdivision",
+    "whitney-forms",
+    "pushing-chains-pulling-values",
+    "what-is-proved-and-what-is-checked",
+    "the-machine-checked-core"
+   ]
+  },
+  {
+   "name": "the cylinder of a map",
+   "says": "A map drawn as a world: the cells of $X$, the cells of $Y$, and a new cell $Hc$ that sweeps each cell $c$ of $X$ to its image in $Y$.",
+   "introduced_in": "the-cylinder",
+   "rests_on": [
+    "chain homotopy",
+    "attaching a cell"
+   ],
+   "assumes": [
+    "rule",
+    "empty"
+   ],
+   "used_in": [
+    "what-survives-without-a-grading",
+    "the-cone",
+    "when-nothing-is-built-over-a-fixed-part",
+    "the-cylinder-and-the-torus",
+    "what-makes-a-surface",
+    "classification",
+    "pushing-chains-pulling-values",
+    "absolute-and-relative-invariants",
+    "gromovs-theorem",
+    "order-plus-number",
+    "the-machine-checked-core"
+   ]
+  },
+  {
+   "name": "a world joined to itself (mapping torus)",
+   "says": "The cylinder of a map from a world to itself, with its two ends made one. A circle joined to itself by the identity is a torus, and by a reflection a Klein bottle.",
+   "introduced_in": "a-world-joined-to-itself",
+   "rests_on": [
+    "the cylinder of a map"
+   ],
+   "assumes": [
+    "rule",
+    "empty"
+   ],
+   "used_in": [
+    "what-needs-a-parity",
+    "lattice-monopoles",
+    "solving-a-large-circuit"
+   ]
+  },
+  {
+   "name": "Schlegel diagram",
+   "says": "The surface of a solid drawn flat, by looking in through one face. That face becomes the outline, and all the others lie inside it.",
+   "introduced_in": "drawing-a-solid-flat",
+   "rests_on": [
+    "cell, chain, world"
+   ],
+   "assumes": [
+    "rule",
+    "order",
+    "parity",
+    "grading",
+    "complex"
+   ],
+   "used_in": [
+    "the-platonic-solids-built"
+   ],
+   "timeline": [
+    "1886: Drawing a solid flat"
+   ]
+  },
+  {
+   "name": "Euler's formula",
+   "says": "For the surface of every convex solid, vertices minus edges plus faces is 2.",
+   "introduced_in": "the-platonic-solids-built",
+   "rests_on": [
+    "cell, chain, world"
+   ],
+   "assumes": [
+    "rule",
+    "order",
+    "parity",
+    "grading",
+    "complex"
+   ],
+   "used_in": [
+    "the-euler-count",
+    "euler-count-and-genus",
+    "the-platonic-duals",
+    "combinatorial-stiefelwhitney-classes"
+   ],
+   "timeline": [
+    "1750: Euler stated the rule that, for every convex polyhedron, the number of corners minus the number of edges plus the number of faces is 2",
+    "1886: Drawing a solid flat"
+   ]
+  },
+  {
+   "name": "renaming",
+   "says": "Listing the cells in another order, or reversing some of them, replaces $D$ by $P D P^{-1}$, where $P$ is a permutation matrix with signs. The world is the same.",
+   "introduced_in": "renaming",
+   "rests_on": [
+    "the boundary matrix D"
+   ],
+   "assumes": [
+    "rule"
+   ],
+   "used_in": [
+    "signs-are-orientation",
+    "what-comes-next",
+    "cells",
+    "worlds-that-are-not-graded",
+    "one-cell-two-readings",
+    "what-the-symmetry-gives",
+    "a-census-of-small-worlds",
+    "classification-up-to-change-of-basis",
+    "invariance-under-subdivision",
+    "renaming-is-not-topology",
+    "a-matrix-that-is-mostly-zeros",
+    "a-million-cells-at-once",
+    "stueckelberg-and-feynman",
+    "what-tells-them-apart"
+   ]
+  },
+  {
+   "name": "Betti number βₖ",
+   "name_md": "Betti number $\\beta_k$",
+   "says": "The number of independent holes in depth $k$, counted with fractions: $\\beta_1$ counts loops that bound nothing, $\\beta_2$ closed surfaces that bound nothing.",
+   "introduced_in": "betti-numbers",
+   "rests_on": [
+    "counting holes, N − 2 rank D",
+    "graded world"
+   ],
+   "assumes": [
+    "rule",
+    "empty",
+    "order",
+    "parity",
+    "grading"
+   ],
+   "used_in": [
+    "where-an-expert-can-stop",
+    "two-assumptions-and-what-they-cost",
+    "what-survives-without-a-grading",
+    "the-euler-count",
+    "why-the-empty-cell-matters-for-counting",
+    "torsion-coefficients",
+    "smith-normal-form",
+    "classification-up-to-change-of-basis",
+    "which-numbers-you-count-with",
+    "products-of-worlds",
+    "cohomology",
+    "invariance-under-subdivision",
+    "euler-count-and-genus",
+    "riemann-surfaces",
+    "discrete-flows",
+    "poincaré-duality-of-holes",
+    "only-for-orientable-worlds-over-the-whole-numbers",
+    "zero-modes-count-rational-holes",
+    "hodges-theorem",
+    "the-index-of-d-dtop",
+    "feynman-diagrams",
+    "two-ways-to-count-holes"
+   ],
+   "timeline": [
+    "1857: In his theory of Abelian functions, Riemann cut surfaces along closed curves that bound nothing, and counted the most such cuts a surface allows",
+    "1871: Betti extended Riemann's count of connectivity to shapes of any dimension, with one number for each dimension",
+    "1895: Poincaré's Analysis Situs defined Betti numbers and homology, stated duality, and gave the Euler–Poincaré characteristic; the complements of 1899 and 1900 built shapes from simplices with incidence matrices"
+   ]
+  },
+  {
+   "name": "Euler count χ",
+   "name_md": "Euler count $\\chi$",
+   "says": "The number of cells, counted with alternating signs by depth. The holes counted the same way give the same number, so changing the cells without changing the holes cannot change it.",
+   "introduced_in": "the-euler-count",
+   "rests_on": [
+    "parity",
+    "Euler's formula",
+    "Betti number βₖ"
+   ],
+   "assumes": [
+    "rule",
+    "parity"
+   ],
+   "used_in": [
+    "what-needs-a-parity",
+    "what-survives-without-a-grading",
+    "why-the-empty-cell-matters-for-counting",
+    "euler-count-and-genus",
+    "classification",
+    "normal-forms",
+    "flows-and-the-euler-count",
+    "discrete-flows",
+    "the-index-of-d-dtop",
+    "combinatorial-stiefelwhitney-classes",
+    "regge-calculus",
+    "two-component-spinors",
+    "what-is-proved-and-what-is-checked",
+    "the-machine-checked-core"
+   ],
+   "timeline": [
+    "1750: Euler stated the rule that, for every convex polyhedron, the number of corners minus the number of edges plus the number of faces is 2",
+    "1813: First proof of Euler's formula for convex polyhedra"
+   ]
+  },
+  {
+   "name": "reduced count",
+   "says": "The count with $\\varnothing$ included. A world in one piece then has $\\beta_0 = 0$, and a single vertex has no holes at all.",
+   "introduced_in": "why-the-empty-cell-matters-for-counting",
+   "rests_on": [
+    "the empty cell ∅",
+    "Betti number βₖ"
+   ],
+   "assumes": [
+    "rule",
+    "empty",
+    "order",
+    "parity",
+    "grading"
+   ],
+   "used_in": [
+    "the-empty-cell",
+    "homology",
+    "holes-by-depth",
+    "betti-numbers",
+    "the-euler-count",
+    "exact-sequences",
+    "kirchhoffs-voltage-law-correctly",
+    "discrete-flows",
+    "poincaré-duality-of-holes",
+    "the-index-of-d-dtop",
+    "de-rhams-theorem"
+   ]
+  },
+  {
+   "name": "Smith normal form",
+   "says": "Whole-number row and column operations bring any matrix of whole numbers to a diagonal in which each entry divides the next. The ranks then give the holes, and the entries above 1 give the torsion.",
+   "introduced_in": "smith-normal-form",
+   "rests_on": [
+    "torsion of holes",
+    "blocks Dₖ"
+   ],
+   "assumes": [
+    "rule",
+    "whole",
+    "order",
+    "parity",
+    "grading"
+   ],
+   "used_in": [
+    "homologous-chains",
+    "every-world-is-pairs-and-singles",
+    "values-and-the-transpose",
+    "maps-and-homotopy",
+    "the-cone-of-a-map",
+    "what-survives-without-a-grading",
+    "classification-up-to-change-of-basis",
+    "torsion-from-small-entries",
+    "exact-sequences",
+    "kirchhoffs-voltage-law-correctly",
+    "triangulated-forms",
+    "torsion-shifts-by-one",
+    "flat-means-square-zero",
+    "two-ways-to-count-holes",
+    "the-machine-checked-core"
+   ],
+   "timeline": [
+    "1861: The normal form of an integer matrix",
+    "1899, 1900: Torsion coefficients, from incidence matrices"
+   ]
+  },
+  {
+   "name": "counting with fractions, or modulo 2",
+   "says": "One world has different holes when counted with different numbers. Fractions do not see torsion; modulo 2, signs disappear and torsion of even order shows up as extra holes.",
+   "introduced_in": "which-numbers-you-count-with",
+   "rests_on": [
+    "torsion of holes",
+    "Betti number βₖ"
+   ],
+   "assumes": [
+    "rule",
+    "whole",
+    "order",
+    "parity",
+    "grading"
+   ],
+   "used_in": [
+    "counting-holes",
+    "every-world-is-pairs-and-singles",
+    "the-harmonic-split",
+    "what-needs-a-parity",
+    "betti-numbers",
+    "a-hole-only-whole-numbers-see",
+    "torsion-coefficients",
+    "cohomology",
+    "the-projective-plane",
+    "counting-orientability",
+    "only-for-orientable-worlds-over-the-whole-numbers",
+    "zero-modes-count-rational-holes",
+    "hodges-theorem",
+    "the-index-of-d-dtop",
+    "spin-structures",
+    "counting-spin-structures",
+    "combinatorial-stiefelwhitney-classes",
+    "the-dirac-equation",
+    "quantum-codes"
+   ]
+  },
+  {
+   "name": "exact sequence, Mayer–Vietoris",
+   "says": "A chain of maps in which whatever one map sends to zero came from the map before it. Mayer–Vietoris is one: it ties the holes of a union to those of its two parts and their overlap.",
+   "introduced_in": "exact-sequences",
+   "rests_on": [
+    "homology, holes",
+    "map of worlds (chain map)",
+    "graded world"
+   ],
+   "assumes": [
+    "rule",
+    "order",
+    "parity",
+    "grading"
+   ],
+   "used_in": [
+    "the-cone-of-a-map",
+    "two-assumptions-and-what-they-cost",
+    "what-survives-without-a-grading",
+    "a-way-onward"
+   ],
+   "timeline": [
+    "1929, 1930: The exact sequence of a union",
+    "1945: Eilenberg and Steenrod listed a few properties, now called axioms, that any theory of holes must have"
+   ]
+  },
+  {
+   "name": "product of worlds, Künneth",
+   "says": "The cells of a product are pairs of cells, one from each world, and the boundary is taken in each factor in turn, with a sign. Künneth's theorem gets its holes from those of the factors.",
+   "introduced_in": "products-of-worlds",
+   "rests_on": [
+    "torsion of holes",
+    "parity",
+    "Betti number βₖ"
+   ],
+   "assumes": [
+    "rule",
+    "order",
+    "parity",
+    "grading",
+    "complex"
+   ],
+   "used_in": [],
+   "timeline": [
+    "1923: Holes of a product"
+   ]
+  },
+  {
+   "name": "value on cells (cochain)",
+   "says": "A number on each cell of some depth: a temperature on each vertex, a voltage on each edge, a flux through each face.",
+   "introduced_in": "values-on-cells-1",
+   "rests_on": [
+    "depth, and dimension given as data"
+   ],
+   "assumes": [
+    "rule",
+    "order",
+    "parity",
+    "grading"
+   ],
+   "used_in": [
+    "shape-and-symmetry",
+    "what-comes-next",
+    "reading-a-row",
+    "where-an-expert-can-stop",
+    "two-assumptions-and-what-they-cost",
+    "depth-and-dimension",
+    "two-kinds-of-vector",
+    "the-pairing",
+    "the-coboundary",
+    "stokes-on-a-world",
+    "closed-and-exact-values",
+    "cohomology",
+    "kirchhoffs-voltage-law-correctly",
+    "forms-in-coordinates",
+    "counting-orientability",
+    "its-blocks-are-transposes-in-reverse",
+    "intersection-numbers",
+    "what-duality-says-about-the-transpose",
+    "the-laplacian",
+    "the-laplacian-at-every-depth",
+    "zero-modes-count-rational-holes",
+    "integrating-a-form-over-cells",
+    "it-commutes-with-the-derivative",
+    "whitney-forms",
+    "where-whitney-forms-meet-the-metric",
+    "multiplying-values",
+    "associative-or-commutative-not-both",
+    "pushing-chains-pulling-values",
+    "two-letters",
+    "a-group-on-each-edge",
+    "holonomy",
+    "the-twisted-coboundary",
+    "fields-that-carry-the-group",
+    "the-coframe-and-the-torsion-of-a-connection",
+    "forms-have-whole-number-spin",
+    "spin-structures",
+    "monopoles-and-diracs-quantization",
+    "lattice-monopoles",
+    "forces-in-a-bridge",
+    "two-ways-to-count-holes",
+    "ranking",
+    "voting",
+    "markets",
+    "the-list",
+    "what-is-left-to-explain",
+    "neighboring-fields",
+    "a-way-onward"
+   ]
+  },
+  {
+   "name": "the pairing ⟨φ, c⟩",
+   "name_md": "pairing $\\langle \\varphi, c \\rangle$",
+   "says": "A value measures a chain by adding its numbers over the chain's cells, each times its coefficient. It is the discrete form of an integral.",
+   "introduced_in": "the-pairing",
+   "rests_on": [
+    "value on cells (cochain)"
+   ],
+   "assumes": [
+    "rule"
+   ],
+   "used_in": [
+    "values-and-the-transpose",
+    "the-harmonic-split",
+    "what-survives-without-a-grading",
+    "the-coboundary",
+    "stokes-on-a-world",
+    "closed-and-exact-values",
+    "cohomology",
+    "kirchhoffs-voltage-law-correctly",
+    "what-the-transpose-did-not-need",
+    "torsion-shifts-by-one",
+    "intersection-numbers",
+    "it-commutes-with-the-derivative",
+    "pushing-chains-pulling-values",
+    "the-machine-checked-core"
+   ]
+  },
+  {
+   "name": "coboundary Dᵀ",
+   "name_md": "coboundary $D^{\\top}$",
+   "says": "The coboundary of a value adds the value up around each cell's boundary. In matrix terms it is $D^{\\top}$. In space, it is the gradient on vertices, the curl on edges and the divergence on faces.",
+   "introduced_in": "the-coboundary",
+   "rests_on": [
+    "the boundary matrix D",
+    "the pairing ⟨φ, c⟩"
+   ],
+   "assumes": [
+    "rule",
+    "order",
+    "parity",
+    "grading"
+   ],
+   "used_in": [
+    "reading-a-row",
+    "the-harmonic-split",
+    "stokes-on-a-world",
+    "closed-and-exact-values",
+    "cohomology",
+    "kirchhoffs-voltage-law-correctly",
+    "what-the-transpose-did-not-need",
+    "kirchhoff-complete",
+    "forms-in-coordinates",
+    "discrete-flows",
+    "what-duality-says-about-the-transpose",
+    "the-silent-choice",
+    "the-hodge-star-discrete",
+    "the-laplacian",
+    "the-laplacian-at-every-depth",
+    "zero-modes-count-rational-holes",
+    "hodges-theorem",
+    "the-rest-of-the-spectrum-depends-on-the-metric",
+    "circuits-again",
+    "telling-the-modes-apart",
+    "it-commutes-with-the-derivative",
+    "whitney-forms",
+    "what-is-exact-and-what-is-a-limit",
+    "associative-or-commutative-not-both",
+    "pushing-chains-pulling-values",
+    "two-letters",
+    "the-twisted-coboundary",
+    "its-square-is-curvature",
+    "flat-means-square-zero",
+    "maxwells-equations",
+    "vortex-lines",
+    "lattice-monopoles",
+    "a-million-cells-at-once",
+    "the-machine-checked-core",
+    "neighboring-fields"
+   ],
+   "timeline": [
+    "1899: Cartan introduced the exterior derivative of differential forms"
+   ]
+  },
+  {
+   "name": "Stokes' theorem",
+   "says": "$\\langle D^{\\top}\\varphi ,c\\rangle =\\langle \\varphi ,Dc\\rangle$: adding a coboundary over a chain gives the same as adding the value over the chain's boundary.",
+   "introduced_in": "stokes-on-a-world",
+   "rests_on": [
+    "coboundary Dᵀ"
+   ],
+   "assumes": [
+    "rule"
+   ],
+   "used_in": [
+    "what-comes-next",
+    "values-and-the-transpose",
+    "what-survives-without-a-grading",
+    "closed-and-exact-values",
+    "what-the-transpose-did-not-need",
+    "the-rest-of-the-spectrum-depends-on-the-metric",
+    "it-commutes-with-the-derivative",
+    "whitney-forms",
+    "what-is-exact-and-what-is-a-limit",
+    "absolute-and-relative-invariants",
+    "what-is-left-to-explain",
+    "what-is-proved-and-what-is-checked",
+    "the-machine-checked-core",
+    "neighboring-fields"
+   ],
+   "timeline": [
+    "1813: Gauss proved special cases of what is now called the divergence theorem",
+    "1826: Ostrogradsky presented the divergence theorem in general form to the Paris Academy of Sciences",
+    "1828: Green stated his theorem in a self-published essay on electricity and magnetism",
+    "1850: Thomson first stated what is now called Stokes' theorem, in a letter to Stokes"
+   ]
+  },
+  {
+   "name": "closed and exact values",
+   "says": "A value is closed when its coboundary is zero, and exact when it is itself a coboundary. Since $(D^{\\top})^2 = 0$, every exact value is closed.",
+   "introduced_in": "closed-and-exact-values",
+   "rests_on": [
+    "D² = 0",
+    "coboundary Dᵀ"
+   ],
+   "assumes": [
+    "rule"
+   ],
+   "used_in": [
+    "exact-sequences",
+    "cohomology",
+    "potentials",
+    "what-the-transpose-did-not-need",
+    "it-commutes-with-the-derivative",
+    "de-rhams-theorem",
+    "whitney-forms",
+    "monopoles-and-diracs-quantization",
+    "solving-a-large-circuit",
+    "voting",
+    "the-machine-checked-core"
+   ]
+  },
+  {
+   "name": "cohomology",
+   "says": "The closed values, counted up to exact ones: holes, seen from the side of values. With fractions there are as many as there are holes.",
+   "introduced_in": "cohomology",
+   "rests_on": [
+    "homology, holes",
+    "closed and exact values"
+   ],
+   "assumes": [
+    "rule",
+    "whole",
+    "order",
+    "parity",
+    "grading"
+   ],
+   "used_in": [
+    "no-magnetic-charges",
+    "where-an-expert-can-stop",
+    "values-and-the-transpose",
+    "what-survives-without-a-grading",
+    "what-the-transpose-did-not-need",
+    "poincaré-duality-of-holes",
+    "torsion-shifts-by-one",
+    "the-rest-of-the-spectrum-depends-on-the-metric",
+    "de-rhams-theorem",
+    "associative-or-commutative-not-both",
+    "pushing-chains-pulling-values",
+    "flat-means-square-zero",
+    "monopoles-and-diracs-quantization",
+    "twistors",
+    "a-way-onward"
+   ]
+  },
+  {
+   "name": "potential",
+   "says": "A value on the vertices whose differences are a given field on the edges. With real numbers, one exists exactly when the field adds to zero around every cycle.",
+   "introduced_in": "potentials",
+   "rests_on": [
+    "cycle",
+    "closed and exact values"
+   ],
+   "assumes": [
+    "rule",
+    "empty",
+    "order",
+    "parity",
+    "grading"
+   ],
+   "used_in": [
+    "shape-and-symmetry",
+    "no-magnetic-charges",
+    "the-harmonic-split",
+    "the-pairing",
+    "the-coboundary",
+    "stokes-on-a-world",
+    "closed-and-exact-values",
+    "kirchhoffs-voltage-law-correctly",
+    "kirchhoff-complete",
+    "the-laplacian",
+    "two-laplacians-and-their-sum",
+    "hodges-theorem",
+    "circuits-again",
+    "heat-and-waves",
+    "pure-gauge",
+    "monopoles-and-diracs-quantization",
+    "yangmills-theory-in-summary",
+    "solving-a-large-circuit",
+    "the-machine-checked-core"
+   ]
+  },
+  {
+   "name": "differential form",
+   "says": "The continuum's values on cells: a $k$-form gives a number to each small piece of dimension $k$, and is integrated over shapes. Its derivative $d$ plays the part of the coboundary.",
+   "introduced_in": "forms-in-coordinates",
+   "rests_on": [
+    "coboundary Dᵀ"
+   ],
+   "assumes": [
+    "smooth"
+   ],
+   "used_in": [
+    "no-magnetic-charges",
+    "the-cone-is-poincarés-lemma",
+    "stokes-on-a-world",
+    "closed-and-exact-values",
+    "worked-the-cube-and-the-octahedron",
+    "lorentzian-signature",
+    "integrating-a-form-over-cells",
+    "it-commutes-with-the-derivative",
+    "de-rhams-theorem",
+    "whitney-forms",
+    "where-whitney-forms-meet-the-metric",
+    "what-is-exact-and-what-is-a-limit",
+    "multiplying-values",
+    "associative-or-commutative-not-both",
+    "pushing-chains-pulling-values",
+    "moving-frames",
+    "cartans-structure-equations",
+    "forms-have-whole-number-spin",
+    "the-clifford-algebra-of-forms",
+    "the-dirackähler-field",
+    "maxwells-equations",
+    "vortex-lines",
+    "phase-space",
+    "neighboring-fields",
+    "a-way-onward"
+   ],
+   "timeline": [
+    "1899: Cartan introduced the exterior derivative of differential forms"
+   ]
+  },
+  {
+   "name": "gluing word",
+   "says": "The sides of a polygon, read off in order, with an exponent $-1$ where a side is walked backward. It says how the sides are glued, and so which surface they make.",
+   "introduced_in": "gluing-a-square",
+   "rests_on": [
+    "CW complex"
+   ],
+   "assumes": [
+    "rule",
+    "order",
+    "parity",
+    "grading",
+    "complex"
+   ],
+   "used_in": [
+    "the-cylinder-and-the-torus",
+    "the-projective-plane",
+    "square-forms",
+    "normal-forms",
+    "loops-up-to-deformation",
+    "from-loops-to-holes"
+   ]
+  },
+  {
+   "name": "square form, smallest form",
+   "says": "A surface made from one square by gluing its sides in pairs. It is a small form, and not always the smallest one its surface has.",
+   "introduced_in": "square-forms",
+   "rests_on": [
+    "gluing word"
+   ],
+   "assumes": [
+    "rule",
+    "order",
+    "parity",
+    "grading",
+    "complex"
+   ],
+   "used_in": [
+    "depth-and-dimension",
+    "triangulated-forms",
+    "what-makes-a-surface",
+    "counting-orientability",
+    "euler-count-and-genus",
+    "loops-up-to-deformation",
+    "zero-modes-count-rational-holes",
+    "what-a-world-fixes"
+   ]
+  },
+  {
+   "name": "triangulation",
+   "says": "A world cut into triangles, tetrahedra and so on, each with all its corners different. Every entry of $D$ is then $-1$, 0 or 1.",
+   "introduced_in": "triangulated-forms",
+   "rests_on": [
+    "CW complex"
+   ],
+   "assumes": [
+    "rule",
+    "whole",
+    "order",
+    "parity",
+    "grading",
+    "complex",
+    "manifold"
+   ],
+   "used_in": [
+    "what-comes-next",
+    "the-cone-of-a-map",
+    "torsion-from-small-entries",
+    "invariance-under-subdivision",
+    "one-shape-many-worlds",
+    "what-makes-a-surface",
+    "classification",
+    "hodges-theorem",
+    "lorentzian-signature",
+    "integrating-a-form-over-cells",
+    "whitney-forms",
+    "where-whitney-forms-meet-the-metric",
+    "the-coframe-and-the-torsion-of-a-connection",
+    "spin-structures",
+    "combinatorial-stiefelwhitney-classes",
+    "ponzano-and-regge",
+    "turaev-and-viro",
+    "spin-foams",
+    "causal-dynamical-triangulations",
+    "what-is-left-to-explain",
+    "neighboring-fields"
+   ]
+  },
+  {
+   "name": "subdivision",
+   "says": "Cutting cells into smaller ones changes the cells and the matrix, and leaves the holes as they were.",
+   "introduced_in": "invariance-under-subdivision",
+   "rests_on": [
+    "CW complex",
+    "homology, holes"
+   ],
+   "assumes": [
+    "rule",
+    "whole",
+    "order",
+    "parity",
+    "grading",
+    "complex"
+   ],
+   "used_in": [
+    "depth-and-dimension",
+    "one-shape-many-worlds",
+    "renaming-is-not-topology",
+    "euler-count-and-genus",
+    "poincaré-duality-of-holes",
+    "combinatorial-stiefelwhitney-classes",
+    "the-machine-checked-core",
+    "a-way-onward"
+   ]
+  },
+  {
+   "name": "topological invariance",
+   "says": "Any two ways of cutting one shape into cells give the same holes, even when no further cutting makes the two alike. So holes belong to the shape.",
+   "introduced_in": "one-shape-many-worlds",
+   "rests_on": [
+    "triangulation",
+    "subdivision"
+   ],
+   "assumes": [
+    "rule",
+    "order",
+    "parity",
+    "grading",
+    "complex"
+   ],
+   "used_in": [
+    "which-numbers-you-count-with",
+    "renaming-is-not-topology",
+    "riemann-surfaces",
+    "the-rest-of-the-spectrum-depends-on-the-metric",
+    "where-whitney-forms-meet-the-metric",
+    "multiplying-values",
+    "what-a-world-fixes",
+    "turaev-and-viro",
+    "neighboring-fields"
+   ],
+   "timeline": [
+    "1908: Lens spaces; the Hauptvermutung posed, with Steinitz",
+    "1915: Homology is a topological invariant",
+    "1925: Every surface can be triangulated",
+    "1944: Singular homology",
+    "1952: Every 3-manifold can be triangulated",
+    "1961: The Hauptvermutung fails"
+   ]
+  },
+  {
+   "name": "manifold, closed surface",
+   "says": "A shape that looks like flat space near every point. For a closed surface this is checked cell by cell: two faces at every edge, and one ring of faces around every vertex.",
+   "introduced_in": "what-makes-a-surface",
+   "rests_on": [
+    "CW complex"
+   ],
+   "assumes": [
+    "rule",
+    "order",
+    "parity",
+    "grading",
+    "complex",
+    "manifold"
+   ],
+   "used_in": [
+    "two-assumptions-and-what-they-cost",
+    "triangulated-forms",
+    "one-shape-many-worlds",
+    "renaming-is-not-topology",
+    "orientable",
+    "counting-orientability",
+    "euler-count-and-genus",
+    "classification",
+    "normal-forms",
+    "riemann-surfaces",
+    "flows-and-the-euler-count",
+    "the-dual-world",
+    "its-blocks-are-transposes-in-reverse",
+    "worked-the-cube-and-the-octahedron",
+    "poincaré-duality-of-holes",
+    "torsion-shifts-by-one",
+    "intersection-numbers",
+    "only-for-orientable-worlds-over-the-whole-numbers",
+    "what-duality-says-about-the-transpose",
+    "the-hodge-star-discrete",
+    "zero-modes-count-rational-holes",
+    "the-rest-of-the-spectrum-depends-on-the-metric",
+    "lorentzian-signature",
+    "the-index-of-d-dtop",
+    "de-rhams-theorem",
+    "where-whitney-forms-meet-the-metric",
+    "what-a-world-fixes",
+    "moving-frames",
+    "cartans-structure-equations",
+    "the-coframe-and-the-torsion-of-a-connection",
+    "forms-have-whole-number-spin",
+    "the-dirackähler-field",
+    "where-it-fails",
+    "spin-structures",
+    "counting-spin-structures",
+    "combinatorial-stiefelwhitney-classes",
+    "maxwells-equations",
+    "monopoles-and-diracs-quantization",
+    "yangmills-theory-in-summary",
+    "lattice-monopoles",
+    "gravity-in-summary",
+    "regge-calculus",
+    "the-dirac-equation",
+    "phase-space",
+    "computation",
+    "the-list",
+    "which-equations-need-what",
+    "order-is-not-causality",
+    "causal-order-and-conformal-geometry",
+    "the-metric-from-a-dirac-operator",
+    "order-plus-number",
+    "spin-networks",
+    "ponzano-and-regge",
+    "turaev-and-viro",
+    "spin-foams",
+    "causal-dynamical-triangulations",
+    "what-is-left-to-explain"
+   ]
+  },
+  {
+   "name": "orientable",
+   "says": "A surface is orientable when all its faces can be given a direction of turning so that, at every edge, the two faces run along it in opposite directions.",
+   "introduced_in": "orientable",
+   "rests_on": [
+    "manifold, closed surface"
+   ],
+   "assumes": [
+    "rule",
+    "order",
+    "parity",
+    "grading",
+    "complex",
+    "manifold"
+   ],
+   "used_in": [
+    "signs-are-orientation",
+    "which-numbers-you-count-with",
+    "square-forms",
+    "renaming-is-not-topology",
+    "counting-orientability",
+    "euler-count-and-genus",
+    "classification",
+    "normal-forms",
+    "riemann-surfaces",
+    "its-blocks-are-transposes-in-reverse",
+    "only-for-orientable-worlds-over-the-whole-numbers",
+    "what-duality-says-about-the-transpose",
+    "spin-structures",
+    "combinatorial-stiefelwhitney-classes"
+   ],
+   "timeline": [
+    "1858: Listing and Möbius each found, independently, the strip with one side"
+   ]
+  },
+  {
+   "name": "w₁",
+   "name_md": "$w_1$",
+   "says": "The first Stiefel–Whitney class, a count modulo 2. It is zero exactly when the shape can be oriented.",
+   "introduced_in": "counting-orientability",
+   "rests_on": [
+    "counting with fractions, or modulo 2",
+    "cohomology",
+    "orientable"
+   ],
+   "assumes": [
+    "rule",
+    "whole",
+    "order",
+    "parity",
+    "grading",
+    "complex",
+    "manifold"
+   ],
+   "used_in": [
+    "spin-structures",
+    "combinatorial-stiefelwhitney-classes"
+   ]
+  },
+  {
+   "name": "genus",
+   "says": "The number of handles on an orientable closed surface. With $g$ handles, the Euler count $V-E+F$ is $2-2g$.",
+   "introduced_in": "euler-count-and-genus",
+   "rests_on": [
+    "Euler count χ",
+    "orientable"
+   ],
+   "assumes": [
+    "rule",
+    "order",
+    "parity",
+    "grading",
+    "complex",
+    "manifold"
+   ],
+   "used_in": [
+    "square-forms",
+    "normal-forms",
+    "riemann-surfaces"
+   ]
+  },
+  {
+   "name": "classification of surfaces",
+   "says": "Two facts tell every connected closed surface apart from the others: whether it is orientable, and its Euler count.",
+   "introduced_in": "classification",
+   "rests_on": [
+    "genus"
+   ],
+   "assumes": [
+    "rule",
+    "order",
+    "parity",
+    "grading",
+    "complex",
+    "manifold"
+   ],
+   "used_in": [
+    "gluing-a-square",
+    "square-forms",
+    "one-shape-many-worlds",
+    "what-makes-a-surface",
+    "euler-count-and-genus",
+    "normal-forms",
+    "computation",
+    "what-is-left-to-explain",
+    "what-is-proved-and-what-is-checked",
+    "the-machine-checked-core"
+   ],
+   "timeline": [
+    "1863, 1866: Classification of orientable surfaces",
+    "1888: Non-orientable surfaces classified",
+    "1907: Combinatorial classification of surfaces",
+    "1921: Rigorous classification of surfaces",
+    "1925: Every surface can be triangulated"
+   ]
+  },
+  {
+   "name": "fundamental group",
+   "says": "Loops at one point, up to deformation, with the order in which they are traveled kept. Forgetting the order gives the holes of depth 1.",
+   "introduced_in": "loops-up-to-deformation",
+   "rests_on": [
+    "CW complex",
+    "homology, holes"
+   ],
+   "assumes": [
+    "rule",
+    "order",
+    "parity",
+    "grading",
+    "complex"
+   ],
+   "used_in": [
+    "from-loops-to-holes",
+    "zero-modes-count-rational-holes",
+    "what-a-world-fixes",
+    "flat-means-square-zero",
+    "a-full-turn-is-not-nothing"
+   ]
+  },
+  {
+   "name": "dual world",
+   "says": "A world with a vertex for each face of a surface, an edge across each edge, and a face around each vertex. Suitably oriented, its blocks are the original's, transposed.",
+   "introduced_in": "the-dual-world",
+   "rests_on": [
+    "blocks Dₖ",
+    "manifold, closed surface"
+   ],
+   "assumes": [
+    "rule",
+    "order",
+    "parity",
+    "grading"
+   ],
+   "used_in": [
+    "counting-orientability",
+    "its-blocks-are-transposes-in-reverse",
+    "worked-the-cube-and-the-octahedron",
+    "poincaré-duality-of-holes",
+    "intersection-numbers",
+    "what-duality-says-about-the-transpose",
+    "sizes-on-cells",
+    "the-hodge-star-discrete",
+    "the-coframe-and-the-torsion-of-a-connection",
+    "maxwells-equations",
+    "forces-in-a-bridge"
+   ]
+  },
+  {
+   "name": "Poincaré duality",
+   "says": "In a closed oriented manifold of dimension $n$, holes in depth $k$ match cohomology in depth $n - k$. So $\\beta_k = \\beta_{n-k}$ in the ordinary count, without $\\varnothing$.",
+   "introduced_in": "poincaré-duality-of-holes",
+   "rests_on": [
+    "cohomology",
+    "orientable",
+    "dual world"
+   ],
+   "assumes": [
+    "rule",
+    "order",
+    "parity",
+    "grading",
+    "complex",
+    "manifold"
+   ],
+   "used_in": [
+    "what-this-chapter-assumes",
+    "two-assumptions-and-what-they-cost",
+    "what-survives-without-a-grading",
+    "the-platonic-solids-built",
+    "what-makes-a-surface",
+    "counting-orientability",
+    "torsion-shifts-by-one",
+    "intersection-numbers",
+    "only-for-orientable-worlds-over-the-whole-numbers",
+    "what-duality-says-about-the-transpose",
+    "the-hodge-star-discrete",
+    "lattice-monopoles",
+    "stueckelberg-and-feynman",
+    "what-tells-them-apart",
+    "what-is-left-to-explain",
+    "what-is-proved-and-what-is-checked"
+   ],
+   "timeline": [
+    "1895: Poincaré's Analysis Situs defined Betti numbers and homology, stated duality, and gave the Euler–Poincaré characteristic; the complements of 1899 and 1900 built shapes from simplices with incidence matrices"
+   ]
+  },
+  {
+   "name": "lens space",
+   "says": "A closed three-dimensional shape with a loop that bounds only when it is taken $p$ times: its hole in depth 1 is pure torsion, of order $p$.",
+   "introduced_in": "torsion-shifts-by-one",
+   "rests_on": [
+    "torsion of holes",
+    "Poincaré duality"
+   ],
+   "assumes": [
+    "rule",
+    "whole",
+    "order",
+    "parity",
+    "grading",
+    "complex",
+    "manifold"
+   ],
+   "used_in": [
+    "zero-modes-count-rational-holes",
+    "what-a-world-fixes"
+   ],
+   "timeline": [
+    "1833: In a note dated January 22, 1833, Gauss wrote down the linking integral, a double integral over two closed curves",
+    "1908: Lens spaces; the Hauptvermutung posed, with Steinitz"
+   ]
+  },
+  {
+   "name": "intersection number",
+   "says": "The number of times two loops on a closed oriented surface cross, counted with signs. It depends only on the holes the loops stand for.",
+   "introduced_in": "intersection-numbers",
+   "rests_on": [
+    "Poincaré duality"
+   ],
+   "assumes": [
+    "rule",
+    "order",
+    "parity",
+    "grading",
+    "complex",
+    "manifold"
+   ],
+   "used_in": [],
+   "timeline": [
+    "1833: In a note dated January 22, 1833, Gauss wrote down the linking integral, a double integral over two closed curves",
+    "1926: Intersection numbers"
+   ]
+  },
+  {
+   "name": "sizes on cells, weights, a metric",
+   "says": "A positive size for each cell: a length, an area, a volume. Sizes give each cell a weight, and weights give an inner product, and with it lengths and angles.",
+   "introduced_in": "sizes-on-cells",
+   "rests_on": [
+    "value on cells (cochain)"
+   ],
+   "assumes": [
+    "sizes"
+   ],
+   "used_in": [
+    "wheelers-idea",
+    "where-an-expert-can-stop",
+    "what-this-chapter-assumes",
+    "the-harmonic-split",
+    "how-far-a-matrix-is-from-the-rule",
+    "two-assumptions-and-what-they-cost",
+    "what-survives-without-a-grading",
+    "where-the-larger-counts-are",
+    "two-kinds-of-vector",
+    "the-coboundary",
+    "what-the-transpose-did-not-need",
+    "kirchhoff-complete",
+    "invariance-under-subdivision",
+    "worked-the-cube-and-the-octahedron",
+    "the-silent-choice",
+    "the-hodge-star-discrete",
+    "the-laplacian",
+    "two-laplacians-and-their-sum",
+    "the-laplacian-at-every-depth",
+    "zero-modes-count-rational-holes",
+    "hodges-theorem",
+    "the-rest-of-the-spectrum-depends-on-the-metric",
+    "lorentzian-signature",
+    "circuits-again",
+    "two-resistors-in-parallel",
+    "the-circuit-as-hodge-theory",
+    "heat-and-waves",
+    "d-dtop",
+    "telling-the-modes-apart",
+    "the-index-of-d-dtop",
+    "where-whitney-forms-meet-the-metric",
+    "what-is-exact-and-what-is-a-limit",
+    "what-a-world-fixes",
+    "moving-frames",
+    "cartans-structure-equations",
+    "the-coframe-and-the-torsion-of-a-connection",
+    "forms-have-whole-number-spin",
+    "the-clifford-algebra-of-forms",
+    "the-dirackähler-field",
+    "where-it-fails",
+    "combinatorial-stiefelwhitney-classes",
+    "maxwells-equations",
+    "wilson-loops",
+    "regge-calculus",
+    "feynman-diagrams",
+    "the-dirac-equation",
+    "forces-in-a-bridge",
+    "computation",
+    "a-million-cells-at-once",
+    "two-ways-to-count-holes",
+    "solving-a-large-circuit",
+    "ranking",
+    "the-list",
+    "which-equations-need-what",
+    "causal-order-and-conformal-geometry",
+    "the-metric-from-a-dirac-operator",
+    "order-plus-number",
+    "ponzano-and-regge",
+    "lattices-and-lorentz",
+    "neighboring-fields"
+   ]
+  },
+  {
+   "name": "Hodge star ⋆",
+   "name_md": "Hodge star ${\\star}$",
+   "says": "The map from values on cells to values on the dual cells. Each number is multiplied by the size of the dual cell over the size of the cell.",
+   "introduced_in": "the-hodge-star-discrete",
+   "rests_on": [
+    "dual world",
+    "sizes on cells, weights, a metric"
+   ],
+   "assumes": [
+    "rule",
+    "order",
+    "parity",
+    "grading",
+    "complex",
+    "manifold",
+    "sizes",
+    "smooth"
+   ],
+   "used_in": [
+    "what-the-transpose-did-not-need",
+    "worked-the-cube-and-the-octahedron",
+    "lorentzian-signature",
+    "where-whitney-forms-meet-the-metric",
+    "what-is-exact-and-what-is-a-limit",
+    "the-bianchi-identity-is-associativity",
+    "maxwells-equations",
+    "yangmills-theory-in-summary",
+    "which-equations-need-what",
+    "neighboring-fields"
+   ],
+   "timeline": [
+    "2003: Hirani's thesis developed discrete exterior calculus"
+   ]
+  },
+  {
+   "name": "Laplacian Δ",
+   "name_md": "Laplacian $\\Delta$",
+   "says": "On vertices, $D_1 G D_1^{\\top}$, with $G$ the weights of the edges: take differences along the edges, weigh them, and add up what arrives at each vertex. In other depths a second term of the same kind comes from the cells below.",
+   "introduced_in": "the-laplacian",
+   "rests_on": [
+    "coboundary Dᵀ",
+    "sizes on cells, weights, a metric"
+   ],
+   "assumes": [
+    "rule",
+    "order",
+    "parity",
+    "grading",
+    "sizes"
+   ],
+   "used_in": [
+    "what-comes-next",
+    "what-the-transpose-did-not-need",
+    "the-silent-choice",
+    "two-laplacians-and-their-sum",
+    "the-laplacian-at-every-depth",
+    "zero-modes-count-rational-holes",
+    "hodges-theorem",
+    "the-rest-of-the-spectrum-depends-on-the-metric",
+    "lorentzian-signature",
+    "circuits-again",
+    "heat-and-waves",
+    "d-dtop",
+    "telling-the-modes-apart",
+    "where-whitney-forms-meet-the-metric",
+    "what-is-exact-and-what-is-a-limit",
+    "what-a-world-fixes",
+    "the-clifford-algebra-of-forms",
+    "feynman-diagrams",
+    "the-dirac-equation",
+    "a-matrix-that-is-mostly-zeros",
+    "a-million-cells-at-once",
+    "two-ways-to-count-holes",
+    "solving-a-large-circuit",
+    "ranking",
+    "neighboring-fields"
+   ]
+  },
+  {
+   "name": "zero modes",
+   "says": "The modes on which the Laplacian is zero: chains that are cycles and cocycles at once. There are as many as there are holes counted with fractions.",
+   "introduced_in": "zero-modes-count-rational-holes",
+   "rests_on": [
+    "the harmonic split",
+    "Laplacian Δ"
+   ],
+   "assumes": [
+    "rule",
+    "whole",
+    "order",
+    "parity",
+    "grading",
+    "sizes"
+   ],
+   "used_in": [
+    "the-harmonic-split",
+    "the-laplacian-at-every-depth",
+    "hodges-theorem",
+    "the-rest-of-the-spectrum-depends-on-the-metric",
+    "lorentzian-signature",
+    "d-dtop",
+    "telling-the-modes-apart",
+    "the-index-of-d-dtop",
+    "two-ways-to-count-holes"
+   ],
+   "timeline": [
+    "1935: Torsion invariants",
+    "1971: Analytic torsion",
+    "1983: Torsion in spanning trees"
+   ]
+  },
+  {
+   "name": "Hodge decomposition",
+   "says": "Whatever the sizes, every chain is a boundary plus a coboundary plus a zero mode, and the number of zero modes stays the same.",
+   "introduced_in": "hodges-theorem",
+   "rests_on": [
+    "zero modes"
+   ],
+   "assumes": [
+    "rule",
+    "empty",
+    "order",
+    "parity",
+    "grading",
+    "sizes"
+   ],
+   "used_in": [
+    "the-harmonic-split",
+    "what-survives-without-a-grading",
+    "the-laplacian-at-every-depth",
+    "zero-modes-count-rational-holes",
+    "lorentzian-signature",
+    "the-circuit-as-hodge-theory",
+    "telling-the-modes-apart",
+    "ranking",
+    "voting",
+    "what-is-proved-and-what-is-checked",
+    "neighboring-fields"
+   ],
+   "timeline": [
+    "1941: Harmonic forms count holes",
+    "1944: The combinatorial Hodge theorem",
+    "1976: Combinatorial Laplacians converge"
+   ]
+  },
+  {
+   "name": "Lorentzian signature, light cone",
+   "says": "A metric in which one direction counts with the opposite sign, $s^2=c^2t^2-x^2-y^2-z^2$. It tells timelike from spacelike, with the light cone between them.",
+   "introduced_in": "lorentzian-signature",
+   "rests_on": [
+    "sizes on cells, weights, a metric"
+   ],
+   "assumes": [
+    "rule",
+    "order",
+    "parity",
+    "grading",
+    "complex",
+    "manifold",
+    "smooth",
+    "signature",
+    "quantum"
+   ],
+   "used_in": [
+    "what-comes-next",
+    "forms-have-whole-number-spin",
+    "the-clifford-algebra-of-forms",
+    "combinatorial-stiefelwhitney-classes",
+    "the-dirac-equation",
+    "the-list",
+    "order-is-not-causality",
+    "causal-order-and-conformal-geometry",
+    "two-component-spinors",
+    "twistors",
+    "order-plus-number",
+    "causal-dynamical-triangulations",
+    "what-is-left-to-explain",
+    "a-way-onward"
+   ],
+   "timeline": [
+    "1954: Wick rotation",
+    "1975: Lorentzian Regge calculus"
+   ]
+  },
+  {
+   "name": "D + Dᵀ and its index",
+   "name_md": "$D + D^{\\top}$ and its index",
+   "says": "The operator that takes even cells to odd ones. The size of its kernel minus the size of its cokernel is the Euler count, whatever the sizes of the cells.",
+   "introduced_in": "the-index-of-d-dtop",
+   "rests_on": [
+    "Euler count χ",
+    "zero modes"
+   ],
+   "assumes": [
+    "rule",
+    "empty",
+    "parity",
+    "sizes"
+   ],
+   "used_in": [
+    "depth",
+    "what-survives-without-a-grading",
+    "d-dtop",
+    "the-clifford-algebra-of-forms",
+    "the-dirac-equation",
+    "the-metric-from-a-dirac-operator"
+   ],
+   "timeline": [
+    "c. 1630: The total angular defect of a polyhedron",
+    "1963: The index theorem"
+   ]
+  },
+  {
+   "name": "de Rham map and theorem",
+   "says": "Integrating a form over each cell turns it into a value. No hole is lost: on a smooth shape, closed forms up to exact ones match closed real values up to exact ones.",
+   "introduced_in": "de-rhams-theorem",
+   "rests_on": [
+    "Stokes' theorem",
+    "cohomology",
+    "differential form",
+    "triangulation"
+   ],
+   "assumes": [
+    "rule",
+    "order",
+    "parity",
+    "grading",
+    "complex",
+    "manifold",
+    "smooth"
+   ],
+   "used_in": [
+    "no-magnetic-charges",
+    "what-comes-next",
+    "forms-in-coordinates",
+    "the-index-of-d-dtop",
+    "integrating-a-form-over-cells",
+    "it-commutes-with-the-derivative",
+    "whitney-forms",
+    "what-is-exact-and-what-is-a-limit",
+    "what-is-proved-and-what-is-checked",
+    "a-way-onward"
+   ],
+   "timeline": [
+    "1931: De Rham's thesis proved a conjecture of Cartan's"
+   ]
+  },
+  {
+   "name": "Whitney forms",
+   "says": "For each cell of a triangulated shape, a form that integrates to 1 over that cell and to 0 over the others of its dimension. They turn values back into forms.",
+   "introduced_in": "whitney-forms",
+   "rests_on": [
+    "de Rham map and theorem"
+   ],
+   "assumes": [
+    "rule",
+    "order",
+    "parity",
+    "grading",
+    "complex",
+    "smooth"
+   ],
+   "used_in": [
+    "where-whitney-forms-meet-the-metric",
+    "associative-or-commutative-not-both",
+    "neighboring-fields",
+    "a-way-onward"
+   ],
+   "timeline": [
+    "1957: Whitney's book Geometric Integration Theory introduced what are now called Whitney forms",
+    "1980: Edge elements",
+    "1988: Bossavit brought Whitney forms to electromagnetic computation, as edge elements for finite element methods"
+   ]
+  },
+  {
+   "name": "cotangent weights",
+   "says": "The weight of an edge in a triangulated surface, from the two angles opposite it: $\\tfrac{1}{2}(\\cot \\theta +\\cot \\theta ')$. It is what Whitney's hat functions give for the Laplacian.",
+   "introduced_in": "where-whitney-forms-meet-the-metric",
+   "rests_on": [
+    "Hodge star ⋆",
+    "Laplacian Δ",
+    "Whitney forms"
+   ],
+   "assumes": [
+    "rule",
+    "order",
+    "parity",
+    "grading",
+    "complex",
+    "manifold",
+    "sizes",
+    "smooth"
+   ],
+   "used_in": [
+    "the-hodge-star-discrete",
+    "what-is-exact-and-what-is-a-limit",
+    "phase-space",
+    "neighboring-fields"
+   ],
+   "timeline": [
+    "1949: The cotangent weights, for networks",
+    "1993: The cotangent Laplacian in geometry"
+   ]
+  },
+  {
+   "name": "cup product",
+   "says": "A product of values that obeys the product rule, so it is also a product of cohomology classes. It can tell apart shapes whose holes are the same in number.",
+   "introduced_in": "multiplying-values",
+   "rests_on": [
+    "cohomology",
+    "triangulation"
+   ],
+   "assumes": [
+    "rule",
+    "order",
+    "parity",
+    "grading",
+    "complex"
+   ],
+   "used_in": [
+    "two-assumptions-and-what-they-cost",
+    "intersection-numbers",
+    "same-matrix-different-shape",
+    "associative-or-commutative-not-both",
+    "pushing-chains-pulling-values",
+    "the-list",
+    "a-way-onward"
+   ],
+   "timeline": [
+    "1935 to 1938: The cup product"
+   ]
+  },
+  {
+   "name": "pullback",
+   "says": "A map pushes chains forward and pulls values back. A value on the second world gives one on the first: read it off the image of each cell. In matrix terms, the transpose of the map.",
+   "introduced_in": "pushing-chains-pulling-values",
+   "rests_on": [
+    "map of worlds (chain map)",
+    "the pairing ⟨φ, c⟩"
+   ],
+   "assumes": [
+    "rule",
+    "order",
+    "parity",
+    "grading",
+    "complex"
+   ],
+   "used_in": [
+    "two-kinds-of-vector",
+    "forms-in-coordinates",
+    "pure-gauge"
+   ]
+  },
+  {
+   "name": "connection Uₑ",
+   "name_md": "connection $U_e$",
+   "says": "A group element on each edge, such as a rotation or a phase. It says how to compare a value at one end with a value at the other.",
+   "introduced_in": "a-group-on-each-edge",
+   "rests_on": [
+    "value on cells (cochain)"
+   ],
+   "assumes": [
+    "rule",
+    "empty",
+    "order",
+    "parity",
+    "grading",
+    "group"
+   ],
+   "used_in": [
+    "shape-and-symmetry",
+    "what-survives-without-a-grading",
+    "zero-modes-count-rational-holes",
+    "the-index-of-d-dtop",
+    "what-a-world-fixes",
+    "two-letters",
+    "holonomy",
+    "bundles-in-one-paragraph",
+    "the-twisted-coboundary",
+    "its-square-is-curvature",
+    "flat-means-square-zero",
+    "pure-gauge",
+    "the-bianchi-identity-is-associativity",
+    "moving-frames",
+    "cartans-structure-equations",
+    "the-coframe-and-the-torsion-of-a-connection",
+    "combinatorial-stiefelwhitney-classes",
+    "yangmills-theory-in-summary",
+    "regge-calculus",
+    "markets",
+    "the-list",
+    "which-equations-need-what",
+    "lattices-and-lorentz",
+    "neighboring-fields",
+    "a-way-onward"
+   ]
+  },
+  {
+   "name": "parallel transport",
+   "says": "Carrying a value along a path, edge by edge: multiply the group elements of the edges in order, inverting any that is walked backward.",
+   "introduced_in": "parallel-transport",
+   "rests_on": [
+    "connection Uₑ"
+   ],
+   "assumes": [
+    "rule",
+    "empty",
+    "order",
+    "parity",
+    "grading",
+    "group"
+   ],
+   "used_in": [
+    "what-comes-next",
+    "orientable",
+    "holonomy",
+    "moving-frames",
+    "the-coframe-and-the-torsion-of-a-connection",
+    "forces-in-a-bridge",
+    "the-list"
+   ]
+  },
+  {
+   "name": "holonomy",
+   "says": "How a value has changed when it is carried once around a loop and back to where it started.",
+   "introduced_in": "holonomy",
+   "rests_on": [
+    "parallel transport"
+   ],
+   "assumes": [
+    "rule",
+    "empty",
+    "order",
+    "parity",
+    "grading",
+    "group"
+   ],
+   "used_in": [
+    "changing-frames",
+    "its-square-is-curvature",
+    "flat-means-square-zero",
+    "pure-gauge",
+    "moving-frames",
+    "the-coframe-and-the-torsion-of-a-connection",
+    "yangmills-theory-in-summary",
+    "wilson-loops",
+    "lattice-monopoles",
+    "neighboring-fields"
+   ],
+   "timeline": [
+    "1959: Aharonov and Bohm predicted that an electron passing around a solenoid picks up a phase from a magnetic field that is zero everywhere on its path"
+   ]
+  },
+  {
+   "name": "gauge change",
+   "says": "A change of frame at each vertex. The numbers on vertices and edges change and nothing physical does; the holonomy of a loop is only conjugated.",
+   "introduced_in": "changing-frames",
+   "rests_on": [
+    "holonomy"
+   ],
+   "assumes": [
+    "rule",
+    "empty",
+    "order",
+    "parity",
+    "grading",
+    "group"
+   ],
+   "used_in": [
+    "shape-and-symmetry",
+    "what-comes-next",
+    "lorentzian-signature",
+    "associative-or-commutative-not-both",
+    "a-group-on-each-edge",
+    "bundles-in-one-paragraph",
+    "the-twisted-coboundary",
+    "flat-means-square-zero",
+    "pure-gauge",
+    "the-bianchi-identity-is-associativity",
+    "moving-frames",
+    "yangmills-theory-in-summary",
+    "wilson-loops",
+    "markets",
+    "the-list",
+    "lattices-and-lorentz",
+    "discrete-noether",
+    "neighboring-fields",
+    "a-way-onward"
+   ]
+  },
+  {
+   "name": "covariant derivative ∇",
+   "name_md": "covariant derivative $\\nabla$",
+   "says": "The coboundary with a connection in it: carry the value at the far end of the edge back, then subtract.",
+   "introduced_in": "the-twisted-coboundary",
+   "rests_on": [
+    "coboundary Dᵀ",
+    "parallel transport"
+   ],
+   "assumes": [
+    "rule",
+    "empty",
+    "order",
+    "parity",
+    "grading",
+    "group"
+   ],
+   "used_in": [
+    "two-letters",
+    "its-square-is-curvature",
+    "flat-means-square-zero",
+    "the-bianchi-identity-is-associativity",
+    "fields-that-carry-the-group",
+    "yangmills-theory-in-summary",
+    "neighboring-fields"
+   ]
+  },
+  {
+   "name": "curvature",
+   "says": "What is left when the covariant derivative is applied twice. On a face it is the holonomy around the face, minus one.",
+   "introduced_in": "its-square-is-curvature",
+   "rests_on": [
+    "holonomy",
+    "covariant derivative ∇"
+   ],
+   "assumes": [
+    "rule",
+    "empty",
+    "order",
+    "parity",
+    "grading",
+    "group"
+   ],
+   "used_in": [
+    "what-comes-next",
+    "holes-are-intrinsic",
+    "the-index-of-d-dtop",
+    "multiplying-values",
+    "two-letters",
+    "holonomy",
+    "pure-gauge",
+    "the-bianchi-identity-is-associativity",
+    "fields-that-carry-the-group",
+    "moving-frames",
+    "cartans-structure-equations",
+    "the-coframe-and-the-torsion-of-a-connection",
+    "where-it-fails",
+    "yangmills-theory-in-summary",
+    "gravity-in-summary",
+    "regge-calculus",
+    "markets",
+    "the-list",
+    "twistors"
+   ]
+  },
+  {
+   "name": "flat connection",
+   "says": "A connection with holonomy 1 around every face. Its covariant derivative squares to zero, so holes can be counted with twisted values.",
+   "introduced_in": "flat-means-square-zero",
+   "rests_on": [
+    "cohomology",
+    "curvature"
+   ],
+   "assumes": [
+    "rule",
+    "order",
+    "parity",
+    "grading",
+    "complex",
+    "group"
+   ],
+   "used_in": [
+    "pure-gauge"
+   ],
+   "timeline": [
+    "1959: Aharonov and Bohm predicted that an electron passing around a solenoid picks up a phase from a magnetic field that is zero everywhere on its path"
+   ]
+  },
+  {
+   "name": "Bianchi identity",
+   "says": "$\\nabla \\,\\nabla ^2=\\nabla ^2\\,\\nabla$ holds for every connection, because matrix multiplication is associative. It says that the covariant derivative of the curvature is zero.",
+   "introduced_in": "the-bianchi-identity-is-associativity",
+   "rests_on": [
+    "curvature"
+   ],
+   "assumes": [
+    "rule",
+    "empty",
+    "order",
+    "parity",
+    "grading",
+    "group",
+    "smooth",
+    "dynamics"
+   ],
+   "used_in": [
+    "cartans-structure-equations",
+    "yangmills-theory-in-summary",
+    "gravity-in-summary",
+    "the-machine-checked-core"
+   ]
+  },
+  {
+   "name": "coframe, torsion of a connection",
+   "says": "The coframe gives each edge as an arrow, in the frame of each cell that contains it. The torsion is the mismatch between two neighbors' pictures of the edge they share.",
+   "introduced_in": "the-coframe-and-the-torsion-of-a-connection",
+   "rests_on": [
+    "dual world",
+    "sizes on cells, weights, a metric",
+    "parallel transport"
+   ],
+   "assumes": [
+    "rule",
+    "order",
+    "parity",
+    "grading",
+    "complex",
+    "manifold",
+    "sizes",
+    "group"
+   ],
+   "used_in": [
+    "what-comes-next",
+    "moving-frames",
+    "cartans-structure-equations",
+    "regge-calculus"
+   ],
+   "timeline": [
+    "1922 to 1925: Moment of rotation, torsion of a connection"
+   ]
+  },
+  {
+   "name": "spin, spinors",
+   "says": "A full turn of space brings every form back to itself and changes the sign of a spinor. Two full turns bring the spinor back too.",
+   "introduced_in": "forms-have-whole-number-spin",
+   "rests_on": [
+    "differential form"
+   ],
+   "assumes": [
+    "rule",
+    "order",
+    "parity",
+    "grading",
+    "complex",
+    "manifold",
+    "sizes",
+    "group",
+    "smooth"
+   ],
+   "used_in": [
+    "what-comes-next",
+    "the-projective-plane",
+    "counting-orientability",
+    "torsion-shifts-by-one",
+    "lorentzian-signature",
+    "d-dtop",
+    "cartans-structure-equations",
+    "a-full-turn-is-not-nothing",
+    "the-clifford-algebra-of-forms",
+    "the-dirackähler-field",
+    "where-it-fails",
+    "spin-structures",
+    "counting-spin-structures",
+    "combinatorial-stiefelwhitney-classes",
+    "the-dirac-equation",
+    "the-list",
+    "which-equations-need-what",
+    "two-component-spinors",
+    "twistors",
+    "the-metric-from-a-dirac-operator",
+    "spin-networks",
+    "ponzano-and-regge",
+    "turaev-and-viro",
+    "spin-foams",
+    "lattices-and-lorentz",
+    "what-is-left-to-explain"
+   ]
+  },
+  {
+   "name": "Clifford algebra",
+   "says": "Forms with a product in which $\\gamma^\\mu\\gamma^\\nu + \\gamma^\\nu\\gamma^\\mu = 2\\delta^{\\mu\\nu}$. In it the Laplacian has a square root of first order, as Dirac's equation needs.",
+   "introduced_in": "the-clifford-algebra-of-forms",
+   "rests_on": [
+    "differential form",
+    "D + Dᵀ and its index"
+   ],
+   "assumes": [
+    "rule",
+    "order",
+    "parity",
+    "grading",
+    "sizes",
+    "smooth"
+   ],
+   "used_in": [
+    "the-dirackähler-field",
+    "combinatorial-stiefelwhitney-classes",
+    "the-dirac-equation",
+    "which-equations-need-what",
+    "the-metric-from-a-dirac-operator"
+   ],
+   "timeline": [
+    "1928: A field of forms obeying a first-order equation"
+   ]
+  },
+  {
+   "name": "spin structure, w₂",
+   "name_md": "spin structure, $w_2$",
+   "says": "A choice, for each loop, of whether carrying a frame around it counts as one full turn or as none, so that the signs of spinors agree. An oriented shape has one exactly when $w_2 = 0$.",
+   "introduced_in": "spin-structures",
+   "rests_on": [
+    "w₁",
+    "parallel transport",
+    "spin, spinors"
+   ],
+   "assumes": [
+    "rule",
+    "whole",
+    "order",
+    "parity",
+    "grading",
+    "complex",
+    "manifold",
+    "group",
+    "smooth"
+   ],
+   "used_in": [
+    "counting-orientability",
+    "counting-spin-structures",
+    "combinatorial-stiefelwhitney-classes",
+    "the-dirac-equation",
+    "the-list",
+    "which-equations-need-what"
+   ],
+   "timeline": [
+    "1935 to 1940: Characteristic classes"
+   ]
+  },
+  {
+   "name": "a world stored as lists",
+   "says": "A large world stored as lists: for each cell, the few cells in its boundary, and the few it helps bound. The zeros of $D$ are never written down, and every cell can be computed at once.",
+   "introduced_in": "a-matrix-that-is-mostly-zeros",
+   "rests_on": [
+    "coboundary Dᵀ"
+   ],
+   "assumes": [
+    "rule"
+   ],
+   "used_in": [
+    "reading-a-column",
+    "the-dual-world",
+    "multiplying-values",
+    "a-million-cells-at-once"
+   ]
+  },
+  {
+   "name": "holes by cooling",
+   "says": "Random values that spread by $\\Delta$ fade, except for their zero modes. The number of independent values that survive is the number of holes, counted with fractions.",
+   "introduced_in": "two-ways-to-count-holes",
+   "rests_on": [
+    "zero modes"
+   ],
+   "assumes": [
+    "rule",
+    "whole",
+    "order",
+    "parity",
+    "grading",
+    "sizes"
+   ],
+   "used_in": [
+    "zero-modes-count-rational-holes"
+   ],
+   "timeline": [
+    "1952: The conjugate gradient method"
+   ]
+  },
+  {
+   "name": "solving with the Laplacian",
+   "says": "Circuits, heat, and rankings come down to one equation in the graph Laplacian. It is solved by applying the matrix again and again, never by changing it.",
+   "introduced_in": "solving-a-large-circuit",
+   "rests_on": [
+    "Laplacian Δ",
+    "a world stored as lists"
+   ],
+   "assumes": [
+    "rule",
+    "order",
+    "parity",
+    "grading",
+    "sizes"
+   ],
+   "used_in": [
+    "two-ways-to-count-holes"
+   ],
+   "timeline": [
+    "1949: Effective resistances add up to N − 1",
+    "1952: The conjugate gradient method",
+    "1977: Multigrid, solving on many scales at once",
+    "2004: Graph Laplacians solved in nearly linear time",
+    "2022: One depth up, Laplacians are as hard as any sparse system"
+   ]
+  }
+ ],
+ "figures": {
+  "The boundary of a boundary on a tetrahedron": [
+   "boundary, and signs as orientation",
+   "D² = 0",
+   "cycle"
+  ],
+  "What the rule allows and refuses": [
+   "the empty cell ∅",
+   "antivertex",
+   "attaching a cell"
+  ],
+  "Building the filled triangle": [
+   "attaching a cell",
+   "D² = 0"
+  ],
+  "The cone and the cylinder": [
+   "the cone",
+   "the cylinder of a map"
+  ],
+  "Two maps of the filled triangle that are homotopic": [
+   "chain homotopy",
+   "map of worlds (chain map)",
+   "homotopy invariance"
+  ],
+  "The circle joined to itself by a map": [
+   "a world joined to itself (mapping torus)"
+  ],
+  "The five Platonic solids, turning and drawn flat": [
+   "Schlegel diagram",
+   "Euler's formula"
+  ],
+  "The five Platonic solids and their boundary matrices": [
+   "the boundary matrix D",
+   "blocks Dₖ",
+   "Euler's formula"
+  ],
+  "One cell, two readings": [
+   "renaming",
+   "antivertex"
+  ],
+  "Every world of up to four cells": [
+   "renaming",
+   "cell, chain, world"
+  ],
+  "The graded worlds of up to six cells in which every cell has a boundary": [
+   "graded world",
+   "renaming"
+  ],
+  "Torsion": [
+   "torsion of holes",
+   "counting with fractions, or modulo 2"
+  ],
+  "Mayer–Vietoris on the hollow triangle": [
+   "exact sequence, Mayer–Vietoris"
+  ],
+  "Surfaces as small worlds": [
+   "gluing word",
+   "square form, smallest form",
+   "orientable",
+   "classification of surfaces"
+  ],
+  "A loop and a dual loop cross once": [
+   "intersection number",
+   "dual world"
+  ],
+  "The triangle's spanning trees, read as a circuit and as a Feynman graph": [
+   "Laplacian Δ",
+   "sizes on cells, weights, a metric"
+  ],
+  "Two resistors in parallel, and their matrices": [
+   "Laplacian Δ",
+   "sizes on cells, weights, a metric"
+  ],
+  "A truss and its force polygon": [
+   "dual world",
+   "cycle"
+  ],
+  "A Whitney form and the cotangent weights": [
+   "Whitney forms",
+   "cotangent weights"
+  ],
+  "The cup product on the torus": [
+   "cup product"
+  ],
+  "The coframe and the deficit angle": [
+   "coframe, torsion of a connection",
+   "curvature"
+  ],
+  "One Feynman diagram, its graph, and its eight spanning trees": [
+   "Laplacian Δ"
+  ],
+  "A pendulum's states, carried by the motion": [
+   "pullback",
+   "Stokes' theorem"
+  ],
+  "Yee's grid": [
+   "coboundary Dᵀ",
+   "Hodge star ⋆"
+  ],
+  "One world, in order and renamed": [
+   "a world stored as lists",
+   "renaming"
+  ],
+  "What elimination does to a sparse matrix": [
+   "solving with the Laplacian",
+   "counting holes, N − 2 rank D"
+  ],
+  "A loop's product, one after another and in pairs": [
+   "holonomy",
+   "parallel transport"
+  ],
+  "One flow, and the four ways to slice it": [
+   "Stokes' theorem",
+   "cycle"
+  ]
+ },
+ "demonstrations": {
+  "ungraded": [
+   "differential module, a world with no depth",
+   "homology, holes",
+   "counting holes, N − 2 rank D"
+  ],
+  "world": [
+   "the boundary matrix D",
+   "homology, holes",
+   "torsion of holes",
+   "Betti number βₖ"
+  ],
+  "cobound": [
+   "coboundary Dᵀ",
+   "potential",
+   "closed and exact values"
+  ],
+  "circuit": [
+   "sizes on cells, weights, a metric",
+   "Laplacian Δ"
+  ],
+  "holonomy": [
+   "parallel transport",
+   "holonomy",
+   "curvature",
+   "gauge change"
+  ],
+  "pendulum": [
+   "pullback"
+  ],
+  "ranking": [
+   "Hodge decomposition",
+   "the harmonic split",
+   "potential"
+  ],
+  "glue": [
+   "gluing word",
+   "square form, smallest form",
+   "orientable",
+   "classification of surfaces"
+  ],
+  "cut": [
+   "subdivision",
+   "Euler count χ",
+   "topological invariance"
+  ],
+  "heat": [
+   "Laplacian Δ",
+   "zero modes",
+   "Hodge decomposition"
+  ],
+  "snf": [
+   "Smith normal form",
+   "torsion of holes",
+   "counting with fractions, or modulo 2"
+  ],
+  "cool": [
+   "holes by cooling",
+   "zero modes",
+   "Hodge decomposition"
+  ],
+  "solve": [
+   "solving with the Laplacian",
+   "Laplacian Δ",
+   "sizes on cells, weights, a metric"
+  ],
+  "proof": [
+   "attaching a cell",
+   "chain homotopy",
+   "homology, holes"
+  ],
+  "laws": [
+   "cells with many ends",
+   "closed and exact values"
+  ]
+ }
+}

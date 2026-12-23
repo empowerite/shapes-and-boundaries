@@ -1,0 +1,14 @@
+Fluids, plasmas, and phase space.
+
+A table on the page. 7 laws follow.
+Strength of a vortex tube, the same all along it. By symmetry: none. By the identity: alone. Vorticity is the derivative of velocity, omega equals {d} {v}, so {d} omega equals 0: vortex lines have no ends (Helmholtz, 1858). How far it holds: always, viscosity or not.
+Circulation around a loop that moves with the fluid. By symmetry: relabeling the fluid's particles (Salmon, 1988). By the identity: with a field equation. Euler's equation makes the acceleration a gradient, and a gradient adds to zero around a loop (Kelvin, 1869). How far it holds: no viscosity, forces that have a potential, and pressure that depends only on density.
+Potential vorticity. By symmetry: disputed: relabeling the particles (Padhye and Morrison, 1996), or none needed (Charron and Zadra, 2018). By the identity: alone. Its amount per volume is a divergence, the divergence of theta omega, so its total in a region changes only by what crosses the surface (Haynes and McIntyre, 1987). How far it holds: the total, always. That each piece of fluid keeps its own value (Ertel, 1942) needs a flow with no friction and no heating.
+Helicity: how much vortex lines wind around one another. By symmetry: relabeling the particles. By the identity: with a field equation. Its density is {v} wedge {d} {v}, and its rate of change is a derivative. How far it holds: as for circulation (Moffatt, 1969).
+Magnetic flux through a loop that moves with a perfect conductor. By symmetry: none needed. By the identity: with a field equation. With no resistance, {d} {F} equals 0 alone carries the flux along with the fluid (Alfven, 1942). How far it holds: no electrical resistance.
+Magnetic helicity. By symmetry: none needed. By the identity: with a field equation. Its density is {A} wedge {d} {A}, and its rate of change is a derivative (Woltjer, 1958). How far it holds: no resistance, and field lines that do not cross the boundary.
+Area and volume in phase space. By symmetry: none: it holds for every Hamiltonian. By the identity: with a field equation. Hamilton's equations are {i} sub {X} omega equals {d} {H}, so the area form changes at the rate {d} {i} sub {X} omega equals {d} {d} {H} equals 0 (Absolute and relative invariants). How far it holds: exact for every Hamiltonian system.
+
+Fluids show best how the two accounts divide the work.
+That vortex lines have no ends is the identity, and it holds in honey as well as in an ideal fluid.
+That they move with the fluid is dynamics, and viscosity destroys it.

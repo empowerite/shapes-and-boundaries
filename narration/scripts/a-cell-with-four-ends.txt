@@ -1,0 +1,21 @@
+A cell with four ends.
+
+The rule allows more than shapes.
+
+Take four vertices {v} zero, {v} one, {v} two, {v} three, and one cell {x} whose boundary is
+
+the boundary of {x} equals {v} zero plus {v} one minus {v} two minus {v} three.
+
+Its boundary's boundary is the empty cell plus the empty cell minus the empty cell minus the empty cell equals 0, so the rule allows it.
+But no edge has four ends.
+No shape built by gluing intervals, triangles, and solids together has such a cell.
+
+This is the first place where worlds leave geometry.
+The rule D squared equals zero counts ends with signs.
+It does not insist that a cell look like a ball whose boundary is a sphere.
+
+A cell like {x} can be read in other ways: as a reaction that turns two molecules into two others, or as a vertex where two particles meet and two leave.
+Those readings matter in Chapter 2's reactions and in Part V.
+For the shapes of Parts II to IV, it is a warning: a world is more general than a space.
+
+In standard terms: not every based chain complex is the cellular chain complex of a CW complex in its given basis, and this is the smallest example in this book's terms. A change of cells that whole numbers can undo, {v} zero plus {v} one minus {v} two in place of {v} zero, makes {x} an ordinary edge; Chapter 4 gives a world that no change of cells makes geometric.

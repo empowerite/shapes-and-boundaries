@@ -1,0 +1,24 @@
+Which numbers you count with.
+
+The same world gives different holes depending on which numbers the chains are allowed to use.
+
+A table on the page.
+counting with, whole numbers; what the face wrapped twice shows in depth 1, one hole, of order 2; in depth 2, none.
+counting with, fractions; what the face wrapped twice shows in depth 1, none; in depth 2, none.
+counting with, whole numbers modulo 2; what the face wrapped twice shows in depth 1, one hole; in depth 2, one hole.
+
+With fractions, the circle is half the boundary of the face, so it bounds: no hole.
+Every torsion hole disappears, and only the Betti numbers remain.
+
+Modulo 2, where 2 equals 0, the face's boundary 2 {e} zero-one plus 2 {e} one-zero is zero.
+So the circle is a cycle that is not a boundary: one hole in depth 1.
+And the face itself is now a cycle, since its boundary vanishes, and nothing bounds it: one hole in depth 2.
+
+The two extra holes are not an error.
+Chapter 10 uses the one in depth 2 to tell whether a surface can be oriented.
+
+Whole numbers carry the most information.
+The universal coefficient theorem says that the holes counted with any other numbers can be computed from the holes counted with whole numbers, so nothing is lost by computing over the integers first.
+Oswald Veblen and James Alexander introduced counting modulo 2 in 1913, and Veblen's Analysis Situs (1922) was the first textbook built on incidence matrices.
+
+In standard terms: homology with coefficients in the integers, the rationals, and the integers modulo two.

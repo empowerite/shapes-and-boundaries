@@ -1,0 +1,27 @@
+Smith normal form.
+
+One algorithm finds every hole, torsion included.
+Chapter 4 ran it on the whole of {D}: whole-number row and column operations, until the matrix is diagonal and each entry divides the next.
+With a grading, the same algorithm runs on one block at a time, and it finds the holes of each depth.
+Row and column operations are changes of basis, so they do not change the holes.
+
+A small world that shows it.
+For the face wrapped twice, {D} two is the column 2, 2.
+Subtract the first row from the second: 2, 0.
+That is the Smith normal form, with one invariant factor, 2.
+
+How to compute it.
+To find the holes of depth {k}:
+
+1. Bring {D} sub {k} to Smith normal form. Its number of nonzero entries is its rank {r} sub {k}.
+2. Bring {D} sub {k} plus one to Smith normal form. Its nonzero entries are {d} one, {d} two, and so on, {d} sub {r} {k} plus one.
+3. The Betti number is beta sub {k} equals {n} sub {k} minus {r} sub {k} minus {r} sub {k} plus one, where {n} sub {k} is the number of cells of depth {k}.
+4. The torsion coefficients are the {d} sub {i} greater than 1.
+
+For the face wrapped twice, at depth 1: {n} one equals 2, {r} one equals 1, {r} two equals 1, so beta one equals 0; and the one invariant factor of {D} two is 2, so there is torsion of order 2.
+
+This is how every hole in this book was computed.
+
+Georg Frobenius found the same form independently in 1879, and Poincare used the reduction to compute torsion in his second complement to Analysis situs (1900).
+
+In standard terms: the invariant factors of partial sub {k} plus one give the torsion of {H} sub {k}.

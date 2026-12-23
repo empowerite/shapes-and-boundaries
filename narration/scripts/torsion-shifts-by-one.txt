@@ -1,0 +1,29 @@
+Torsion shifts by one.
+
+Over the whole numbers, Poincare duality pairs holes with cohomology classes, and Chapter 9 showed that cohomology carries torsion one depth higher than homology.
+
+So in a closed oriented manifold of dimension {n}, torsion in depth {k} is matched by torsion in depth {n} minus {k} minus 1.
+
+What it means.
+In a closed oriented surface, there is no torsion at all: depth 0 has none, so depth 1 has none.
+In a closed oriented three-dimensional manifold, torsion can appear only in depth 1, matched by itself: 1 equals 3 minus 1 minus 1.
+
+A small world that shows it.
+The lens space {L} of {p}, 1, found by Heinrich Tietze in 1908, has one cell in each dimension from 0 to 3: a vertex {v} zero, an edge {e} zero-zero, a face {f}, and a solid {s}, with dimensions given.
+Its face wraps the loop {e} zero-zero a total of {p} times, and its solid's boundary meets the face once each way:
+
+{D} one equals 0, {D} two equals {p}, {D} three equals 0.
+
+Its holes, by Smith normal form: torsion of order {p} in depth 1, nothing in depth 2, and one hole in depth 3, the whole space.
+Depth 1 is matched with depth 3 minus 1 minus 1 equals 1, itself, as the count requires.
+For {p} equals 2 this is the space of rotations of Chapter 15.
+
+Every lens space {L} of {p}, {q} has this same chain complex; only the way the solid is glued tells {q} apart, and the matrix does not record it.
+
+How to compute it.
+Compute torsion from the invariant factors of {D} two for homology in depth 1.
+On the cohomology side, the torsion in depth {k} comes from the invariant factors of {D} sub {k} transpose: here {D} two transpose equals {p} gives torsion of order {p} in cohomology of depth 2 equals {n} minus 1, which duality matches with homology in depth 1.
+{D} three transpose equals 0 contributes nothing.
+The pairing that duality makes between the two, the linking form, takes the value 1 over {p} (modulo whole numbers, up to sign) on a generator of {L} of {p}, 1.
+
+In standard terms: the torsion linking form; Tors {H} sub {k} is the same as Tors {H} sub {n} minus {k} minus one.

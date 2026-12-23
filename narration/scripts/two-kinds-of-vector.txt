@@ -1,0 +1,30 @@
+Two kinds of vector.
+
+The difference between chains and values is the difference between vectors and covectors.
+
+A displacement in space is a vector: an arrow you can draw.
+A gradient is a covector: it eats a displacement and returns the change in height along it.
+Under a change of units, the two scale oppositely.
+Double the unit of length, and a displacement's numbers halve while a gradient's numbers double.
+That is why physics books write one with upper indices, {x} mu, and the other with lower ones, partial mu {f}.
+
+Chains are the vectors of a world, and values are its covectors.
+A chain's coefficients say how much of each cell it holds.
+A value's numbers say what each cell is worth.
+
+In this book, both are written as columns of numbers indexed by cells.
+That is a convenience, and it hides the difference.
+The difference matters once, in Chapter 12: converting one kind into the other needs extra information, as raising or lowering an index needs a metric.
+
+A small world that shows it.
+Climb from {v} zero to {v} two by way of {v} one, along the path {e} zero-one plus {e} one-two.
+Measure the rise along each edge in meters: 3 and 2.
+Now measure in tenths of a meter.
+The path does not change: it is still {e} zero-one plus {e} one-two, each edge taken once.
+The value does: its numbers are now 30 and 20.
+Adding the value along the path gives the total rise in the unit in use, 5 and then 50, as it should.
+But a rule that turned the value into a chain by copying its numbers would give 3 {e} zero-one plus 2 {e} one-two before the change and 30 {e} zero-one plus 20 {e} one-two after it.
+Copying is not a rule about the world, only about the unit, and making it one is what sizes do in Chapter 12.
+
+In standard terms: chains transform covariantly with maps of worlds, pushing forward; cochains transform contravariantly, pulling back.
+Physics often uses the opposite names for the components, contravariant for vectors and covariant for covectors.

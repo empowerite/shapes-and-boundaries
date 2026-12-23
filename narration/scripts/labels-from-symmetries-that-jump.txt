@@ -1,0 +1,18 @@
+Labels from symmetries that jump.
+
+A mirror image, or a step from one site of a crystal to the next, is a symmetry with nothing between doing it and not doing it.
+Noether's theorem needs a continuous symmetry, so it says nothing here.
+Quantum mechanics still gives a conserved label: the factor by which a state is multiplied.
+Labels multiply where charges add.
+The identity gives none of these.
+
+A table on the page.
+label, parity; symmetry, reflection in space; how far it holds, kept by the strong and electromagnetic forces and by gravity as Einstein wrote it; broken by the weak force (Lee and Yang, 1956; Wu and collaborators, 1957).
+label, charge conjugation; symmetry, exchange of particles and antiparticles; how far it holds, the same.
+label, the two together, CP; symmetry, both at once; how far it holds, broken slightly by the weak force (Christenson, Cronin, Fitch, and Turlay, 1964).
+label, lattice momentum; symmetry, steps from site to site of a crystal; how far it holds, exact in a perfect crystal, up to a step of the reciprocal lattice.
+label, angular momentum up to a multiple of {n}; symmetry, an {n}-fold rotation of a crystal or a molecule; how far it holds, exact while the shape is.
+
+Two more are often listed with these.
+All three operations together, CPT, are a symmetry of every local quantum field theory that obeys special relativity, which is a theorem (Lüders, 1957, and others).
+Reversal of time by itself is a symmetry of a different kind: it takes amplitudes to their complex conjugates, and so it gives no label at all.

@@ -1,0 +1,28 @@
+Potentials.
+
+When is a field the gradient of a potential?
+
+What it means.
+A value omega on the edges is a gradient, omega equals {D} one transpose phi, exactly when it sums to zero around every cycle, in every cell complex; the last section showed the one condition, no torsion in depth 0, that whole numbers need beyond that.
+If it is closed but some cycle gives a nonzero sum, the world has a hole of depth 1 there, and no potential exists.
+
+A small world that shows it.
+The differences 3, 2, 5 on the triangle sum to zero around the loop, so they are a gradient: of 0, 3, 5, or of 7, 10, 12, or of any potential that differs by a constant.
+The constant is invisible: adding the same number to every vertex's potential changes no difference.
+
+How to compute it.
+In a world whose depth-1 cells are ordinary edges, with two ends, pick a starting vertex and give it potential 0.
+Walk out along edges; each new vertex gets the previous potential plus the difference along the edge walked.
+If every cycle sums to zero, every route gives the same answer.
+If one does not, the walk returns to a vertex with a different value.
+
+Try it on the differences 1, 0, 0.
+Start with 0 at {v} zero; then {v} one must be 1, and {v} two must be 1, and then {e} zero-two should carry 1, not 0.
+The walk fails because the loop sums to 1.
+In the hollow triangle the value is closed, and the loop is a hole.
+Fill the triangle, and the value is no longer closed: the face carries {D} two transpose omega equals 1 plus 0 minus 0 equals 1, the discrete curl, which records how far omega is from being a gradient.
+
+The constant that drops out has a source in the world: the empty cell.
+{D} zero transpose sends the value 1 on the empty cell to the value 1 on every vertex, the constant potential, and its gradient is zero because {D} one transpose {D} zero transpose equals 0.
+
+In physics these are conservative fields; in the Aharonov Bohm effect, a closed field that is not exact has measurable consequences.

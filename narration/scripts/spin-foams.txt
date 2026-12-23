@@ -1,0 +1,13 @@
+Spin foams.
+
+A spin foam is the history of a spin network: a world of dimension 2, its faces labeled by representations of a group and its edges by the recoupling maps between them, and an amplitude assigned to the whole.
+Ponzano and Regge's sum is the first example, in three dimensions.
+
+Who built them.
+Hirosi Ooguri gave a four-dimensional topological model in 1992, and in the same year Dmitri Boulatov wrote the three-dimensional sum as a field theory on a group, the start of group field theory.
+John Barrett and Louis Crane proposed a model for four-dimensional gravity in 1998, and the models now most studied are those of Jonathan Engle, Roberto Pereira, Carlo Rovelli, and Etera Livine, and of Laurent Freidel and Kirill Krasnov, both of 2007 to 08.
+
+What they assume.
+A group, {S} {U} two, Spin four, or {S} {L} two {C}; constraints that turn a topological theory into gravity; the Barbero Immirzi parameter; and a triangulation, or a sum over triangulations whose control is still open.
+
+In standard terms: spin foam models of quantum gravity, and group field theory.

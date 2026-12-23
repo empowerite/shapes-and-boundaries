@@ -1,0 +1,48 @@
+Every world is pairs and singles.
+
+Over the whole numbers, every world comes apart into pieces of two kinds, once its cells are replaced by a suitable new set of chains:
+
+- a single: one chain with boundary 0 that is not a boundary, which is a hole;
+- a pair: two chains {c} and {b} with the boundary of {c} equals {d} {b} for a whole number {d} is at least 1, and the boundary of {b} equals 0.
+
+The change of cells must be one that whole numbers can undo: a matrix of whole numbers whose inverse is also a matrix of whole numbers.
+
+A pair with {d} equals 1 contributes nothing: {b} is a cycle and also a boundary.
+A pair with {d} is greater than 1 leaves {b} a cycle that is not a boundary, although {d} {b} is.
+That is a torsion hole of order {d}: a hole that fractions cannot see, since with fractions {b} equals the boundary of {c} over {d}.
+So the holes of any world are one free hole for each single, and one torsion hole of order {d} for each pair with {d} is greater than 1.
+
+The numbers {d} are the invariant factors of {D} itself.
+Whole-number row and column operations bring any matrix of whole numbers to a diagonal, whose entries can be chosen so that each divides the next.
+That diagonal is the Smith normal form, found by Henry Smith in 1861, and its nonzero entries are the invariant factors.
+
+Why.
+If some multiple of a chain is a cycle, the chain is a cycle too, so the cycles can be completed to a new set of cells with chains {c} one, {c} two, and so on outside them.
+{D} carries those chains into the cycles, one to one.
+Smith normal form of that part of {D} chooses both sets so that {D} {c} sub {i} equals {d} sub {i} {b} sub {i}.
+
+A small world that shows it.
+Take two cells {x} and {y} with the boundary of {x} equals the boundary of {y} equals {x} minus {y}; the book calls them the self-referent pair.
+Each lies in its own boundary, and Chapter 5 sets such worlds aside.
+But replace the cells by {b} equals {x} minus {y} and {c} equals {x}.
+Then the boundary of {c} equals {x} minus {y} equals {b} and the boundary of {b} equals 0: one pair with {d} equals 1, and no holes.
+In the new cells the matrix is with rows 0, 1 and 0, 0, a vertex over its empty cell, in miniature: {b} has boundary zero, as the empty cell does, and the boundary of {c} equals {b}, as the boundary of {v} equals the empty cell.
+The self-reference was in the choice of cells, not in the world, and holes cannot see it.
+
+How to compute it.
+Bring the whole of {D} to its Smith normal form, by whole-number row and column operations: swap two rows or two columns, add a whole multiple of one to another, change a sign.
+The nonzero diagonal entries are the invariant factors {d} sub {i}, one for each pair; the number of singles is {N} minus 2 times the rank of {D}.
+Chapter 8 runs the same algorithm block by block, once there are blocks.
+
+The square of two cells in the next section has invariant factors 1, 1, and 2.
+In cells, its singles and pairs are:
+
+- one single, {v} one minus {v} zero, a free hole;
+- the pair {v} zero, the empty cell with {d} equals 1, and the pair {x}, the boundary of {x} with {d} equals 1;
+- the pair {y} minus {x}, {v} zero minus {v} three with {d} equals 2, since the boundary of {y} minus {x} equals 2 {v} zero minus {v} three: a torsion hole of order 2.
+
+These seven chains are a set of cells that whole numbers can undo: the matrix of their coefficients has determinant plus or minus 1.
+The more obvious choice {v} one minus {v} two in place of {v} one minus {v} zero is not: its determinant is plus or minus 2, and with it the count would come out wrong.
+
+In standard terms: the structure theorem for finitely generated modules over a principal ideal domain, applied to the boundary map on a complement of its kernel, which H. J. S. Smith's normal form (1861) computes.
+Over a field it is the Jordan form of a square-zero matrix, with every block of size 1 or 2, after Camille Jordan (1870).

@@ -1,0 +1,61 @@
+The coframe and the torsion of a connection.
+
+The structure equations have two letters, and so far only one has a discrete object.
+The connection omega is a rotation {U} between neighboring frames, and the curvature Omega is holonomy minus one around a loop.
+The coframe theta is just as short to state, once it is clear where the frames sit.
+
+Where the frames live.
+A frame is a set of perpendicular arrows, and it has to sit where the space is flat.
+In a surface glued from flat triangles, as in the Regge calculus of Chapter 16, every triangle is flat and the curvature sits at the vertices, so the frames go on the triangles, one each.
+The connection then lives between neighboring triangles: one rotation {U} sub {f} {f} prime for each inside edge, the edge that {f} and {f} prime share.
+That is an edge of the dual world of Chapter 11, and the holonomy around a vertex is the product of the rotations on the dual face of that vertex.
+Frames at the vertices work only where the geometry around each vertex is flat.
+
+What it means.
+For an edge {e} from {v} sub {s} to {v} sub {t} and a triangle {f} that contains it, let theta sub {f} of {e} be the edge's own arrow, from {v} sub {s} to {v} sub {t}, written in the frame of {f}: a list of numbers, one per arrow of the frame.
+That is the discrete coframe: a value on edges whose entries are vectors, not numbers.
+It records the lengths of the edges and the angles between them, as each triangle sees them.
+
+Inside one flat triangle the three arrows close:
+
+theta sub {f} of {e} zero-one plus theta sub {f} of {e} one-two minus theta sub {f} of {e} zero-two equals 0.
+
+The torsion of the connection sits on the shared edges.
+Two triangles see the same edge, each in its own frame, and the rotation between them should carry one picture onto the other:
+
+{T} of {e} equals {U} sub {f} {f} prime theta sub {f} of {e} minus theta sub {f} of {e}.
+
+If the pictures agree, the torsion is zero.
+If they do not, the two triangles, carried by this connection, do not meet along their common side.
+
+Why torsion zero fixes the connection.
+Two triangles in the plane that share an edge see one arrow along it, of the same length in both.
+Exactly one rotation of the plane carries that arrow as one triangle sees it onto the arrow as the other sees it, so {T} of {e} equals 0 fixes {U} sub {f} {f} prime.
+In {n} dimensions the same holds for two {n}-simplices that share a face of dimension {n} minus 1: that face's edges span it, and exactly one orientation-preserving rotation carries them from one simplex's frame to the other's.
+These rotations are the discrete Levi-Civita connection, the one general relativity uses, and {T} equals 0 is what selects it.
+In the continuum, the matching statement is the fundamental theorem of Riemannian geometry: a connection that keeps lengths and has no torsion is unique.
+Keenan Crane, Mathieu Desbrun, and Peter Schröder used exactly this connection on the dual edges of a triangulated surface in 2010.
+
+A small world that shows it.
+A flat triangle in the plane, with corners 0, 0, 1, 0, and 0, 1, and its frame lined up with the axes.
+Then theta of {e} zero-one, equals 1, 0, theta of {e} one-two, equals minus 1, 1, theta of {e} zero-two, equals 0, 1, and
+
+1, 0, plus minus 1, 1, minus 0, 1, equals 0, 0.
+
+The triangle closes.
+Now glue a second copy along {e} one-two and give it a frame turned by a small angle.
+Only the rotation that undoes that turn makes the two pictures of {e} one-two agree; any other {U} has torsion on that edge.
+
+A second small world.
+Five equilateral triangles meeting at a vertex {v} zero, like a corner of an icosahedron.
+Each triangle is flat and carries its own frame, and across each of the five edges at {v} zero the Levi-Civita rotation is the one that lays the next triangle flat beside the last.
+Carry a frame from triangle to triangle, once around {v} zero: the five triangles fill only 5 by 60 equals 300 degrees, not 360.
+The frame comes back turned by 60 degrees, the holonomy around the dual face of {v} zero.
+That is the deficit angle: a full turn minus the sum of the angles that meet there.
+The curvature sits at the vertex.
+Two dimensions below the top is where it always sits when flat pieces are glued, and a cell there is called a hinge.
+The torsion is zero on every edge.
+
+Figure 21. Left: a flat triangle and its frame; the three edge arrows theta, written in that frame, close.
+
+In standard terms: the first structure equation {T} equals {d} theta plus omega wedge theta in its lattice form; the discrete coframe of Regge calculus and of lattice gravity in first-order form.

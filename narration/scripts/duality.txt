@@ -1,0 +1,4 @@
+Chapter eleven. Duality.
+
+Turn a closed surface inside out: faces become vertices, vertices become faces, and every edge crosses its dual edge.
+The matrix of the new world is the transpose of the old one, read backward.

@@ -1,0 +1,27 @@
+Reading a row.
+
+The same matrix read across a row gives a different view.
+
+Row {i} of {D} lists the cells whose boundaries contain cell {i}, and with which sign.
+Where a column looks down, from a cell to its boundary, a row looks up, from a cell to the cells it helps bound.
+
+A small world that shows it.
+In the filled triangle, the row of {v} one has plus 1 under {e} zero-one and minus 1 under {e} one-two.
+So {v} one is the arriving end of {e} zero-one and the leaving end of {e} one-two.
+The row of {e} zero-two has minus 1 under {f} zero-one-two: the face runs along {e} zero-two against its direction.
+The row of the empty cell has plus 1 under every vertex.
+
+Rows are where conservation is read.
+Kirchhoff's current law at junction {v} one is the row of {v} one applied to the currents: the current on {e} zero-one minus the current on {e} one-two must be zero.
+
+How to compute it.
+The rows come free once the columns are known.
+Go through the columns once.
+Whenever the column of cell {j} has the number {a} in the row of cell {i}, write the pair {j}, {a} on a list kept for cell {i}.
+At the end, each cell's list is its row.
+Every entry is touched once, and no arithmetic is done.
+
+Reading rows is reading the transpose {D} transpose, whose columns are the rows of {D}.
+Chapter 9 shows that the transpose acts on a different kind of object, values on cells, and that it needs nothing beyond {D} to do so.
+
+In standard terms: the transpose of the boundary matrix is the matrix of the coboundary operator.

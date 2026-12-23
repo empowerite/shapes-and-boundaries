@@ -1,0 +1,30 @@
+Double-entry books.
+
+A ledger records each transaction twice: as a debit to one account and a credit to another.
+Make each account a vertex and each transaction an edge from the account it leaves to the account it enters, carrying the amount.
+Then each transaction is a cell whose two ends carry minus 1 and plus 1.
+
+A small world that shows it.
+Three accounts, cash {v} zero, inventory {v} one, and sales {v} two.
+Buy goods for 100: an edge from cash to inventory, carrying 100.
+Sell them for 150: an edge from sales to cash, carrying 150, and an edge from inventory to sales, carrying 100.
+Each account's balance is what entered it minus what left it.
+Cash: 150 minus 100 equals 50.
+Inventory: 100 minus 100 equals 0.
+Sales: 100 minus 150 equals minus 50.
+The balances add to zero.
+
+They always do.
+Each transaction adds its amount to one account and subtracts it from another, so it contributes zero to the total.
+The trial balance of a whole ledger is the identity, read with amounts.
+David Ellerman gave the mathematical treatment in 1985.
+
+How to compute it.
+Write the transactions as columns of a matrix with one row per account, as for the circuit.
+Put the amounts in a vector {a}.
+The balances are the product of the matrix with {a}, and adding the rows of the matrix gives zero in every column.
+
+Markets add a second reading.
+Put the logarithm of each exchange rate on the edge between two currencies.
+There is no arbitrage, no loop of trades that returns more than it started with, exactly when these numbers add to zero around every loop.
+That is Kirchhoff's voltage law, which Chapter 9 derives.

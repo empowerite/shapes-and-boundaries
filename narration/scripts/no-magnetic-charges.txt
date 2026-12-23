@@ -1,0 +1,27 @@
+No magnetic charges.
+
+The magnetic field has no sources.
+Field lines never begin or end: they close on themselves or run off to infinity.
+In the language of vector calculus, the divergence of the magnetic field is zero.
+
+The reason is the identity.
+The magnetic field is the curl of a potential, and the divergence of a curl is always zero.
+In the language of forms, the electromagnetic field is {F} equals {d} {A}, and {d} {F} equals {d} of {d} {A} equals 0; the part of this equation that involves space alone says the magnetic field has no divergence.
+Read on a closed surface: as much magnetic field enters as leaves.
+
+Charge conservation comes the same way.
+Maxwell's equation for the magnetic field says its curl equals the current plus the rate of change of the electric field.
+Take the divergence of both sides.
+The divergence of the curl vanishes, and what remains is that the current flowing out of any region equals the rate at which the charge inside it falls.
+Charge conservation is forced by the form of the equation.
+
+When there is a hole.
+In 1931 Paul Dirac asked what happens if the magnetic field is the curl of a potential only piece by piece, and not everywhere at once.
+Then there could be a point, a magnetic monopole, with a net flux out of every surface around it.
+With the monopole's point included, a sphere around it bounds a ball, and the identity forces the flux to be zero.
+Remove the point, and the sphere bounds nothing that is left: it surrounds a hole.
+The flux through it is then free, and Dirac showed that quantum mechanics forces it to be a whole number of quanta.
+No monopole has been found.
+The idea that a hole can hold a whole-number charge returns throughout the book.
+
+Chapter 16 returns to Maxwell's equations in the language of forms; the holes are counted by de Rham cohomology.

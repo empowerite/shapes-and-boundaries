@@ -1,0 +1,28 @@
+Its blocks are transposes in reverse.
+
+This theorem gives the transpose its geometric meaning.
+
+The blocks of the dual world are the transposes of the original blocks, in reverse order.
+
+For a closed orientable surface, with the faces oriented coherently and one solid cell {s} added whose boundary is the sum of all faces:
+
+A table on the page.
+block of the dual, {D} zero star, dual vertices to the empty cell; equals, {D} three transpose, the solid's column transposed.
+block of the dual, {D} one star, dual edges to dual vertices; equals, {D} two transpose.
+block of the dual, {D} two star, dual faces to dual edges; equals, {D} one transpose.
+block of the dual, {D} three star, the dual solid; equals, {D} zero transpose.
+
+In general, for a closed oriented manifold of dimension {n}, built as a world (Chapter 10 says what a manifold is):
+
+{D} sub {k} star equals {D} sub {n} plus one minus {k} transpose.
+
+Why.
+The column of an edge in {D} one lists its two ends.
+The row of an edge in {D} two lists its two faces, with opposite signs because the faces are coherently oriented.
+In the dual, that row becomes the column of the dual edge, and its two entries are the dual edge's two ends.
+So the dual edge's boundary is the row of {D} two, which is a column of {D} two transpose.
+The same reasoning applies one depth up and one depth down.
+
+The rule D squared equals zero for the dual follows at once: {D} sub {k} star {D} sub {k} plus one star equals {D} sub {n} plus one minus {k} transpose {D} sub {n} minus {k} transpose equals {D} sub {n} minus {k} {D} sub {n} plus one minus {k} transpose equals 0.
+
+In standard terms: the chain complex of the dual cell structure is isomorphic to the cochain complex of the original, with degrees reversed.

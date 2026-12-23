@@ -1,0 +1,35 @@
+Wheeler's idea.
+
+Physics is full of conservation laws; Appendix A lists them.
+Electric charge is never created or destroyed.
+The current flowing into a junction of wires equals the current flowing out.
+Magnetic field lines never begin or end.
+The energy and momentum of matter obey a local, covariant conservation law, even in curved spacetime.
+
+Each law is usually derived on its own, from its own equations.
+Yet they all say the same thing.
+Elie Cartan's papers of 1922 to 1925 on the "moment of rotation", and his lectures of 1928 on the geometry of curved spaces, already held the geometric reading for gravity, but physicists largely overlooked it.
+Charles Misner and John Archibald Wheeler brought it out in a paper for the memorial volume to Aleksei Petrov (Kiev, 1972), and in Gravitation (1973), written with Kip Thorne, they showed that the identities that make energy and momentum conserved in general relativity are a single geometric fact: the boundary of a boundary is zero.
+The same fact gives conservation of charge in electromagnetism and of current in a circuit.
+
+In a working paper of 1982, Physics and Austerity: Law Without Law, Wheeler went further.
+He proposed the boundary of a boundary as the root of field theory, and asked how much physics could be deduced from it alone.
+His phrase was "law without law": the laws of physics might be consequences of something too simple to be called a law.
+
+In a paper of 1989, Information, Physics, Quantum: The Search for Links, he laid the program out as a list.
+
+- Three questions. Why there is existence at all; why there is the quantum; and how many observers, each asking their own questions, come to share one world.
+- Four things to do without. An endless stack of explanations, each resting on another; laws fixed in advance; the continuum; and space and time as things given.
+- Five clues. That the boundary of a boundary is zero; that a question never asked has no answer; that no moment in time is privileged, just as Copernicus found no place to be; "consciousness", in his quotation marks; and that large numbers of simple things do what none of them does alone.
+
+The first clue is the subject of this book, and doing without the continuum is where it starts.
+The other clues, and the questions, it leaves alone.
+
+The identity does not need smooth space and time.
+It holds in discrete form, with no approximation, on the grids that computers use to simulate electromagnetism, on the lattices of particle physics, and in the networks of electrical circuits.
+In each, it is a matter of counting ends.
+
+If one identity sits under so many conservation laws, it makes sense to understand it completely, on its own terms, with nothing else added: without space, without time, without a metric, and without continuity.
+That is what the following chapters do.
+They write the identity with whole numbers, build the smallest object that carries it exactly, and follow how much of the language of smooth shapes grows out of it.
+They also mark where the identity runs out, and what has to be added by hand.

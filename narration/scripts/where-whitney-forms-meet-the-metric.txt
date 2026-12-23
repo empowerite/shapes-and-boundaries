@@ -1,0 +1,40 @@
+Where Whitney forms meet the metric.
+
+The Whitney forms of vertices are the hat functions.
+They give the standard way to put a metric on a triangulated surface, and it turns out to be a Hodge star of Chapter 12.
+
+What it means.
+For the hat functions lambda sub {i}, the stiffness matrix of the finite element method is {S} sub {i} {j} equals the integral of nabla lambda sub {i} times nabla lambda sub {j}, the mixed energy of the two hat functions lambda sub {i} and lambda sub {j}.
+Work it out on one triangle, and the off-diagonal entry for an edge is minus one half cot theta, where theta is the angle opposite the edge.
+Add over the two triangles at an edge, and the edge's weight is
+
+{w} sub {i} {j} equals one half times of cot theta plus cot theta prime.
+
+This is the cotangent formula, found by Richard MacNeal in 1949 and by Richard Duffin in 1959 for electrical networks, and made standard in geometry processing by Ulrich Pinkall and Konrad Polthier in 1993.
+The same weight is the ratio of the dual edge's length to the edge's length, when the dual vertices sit at the centers of the triangles' circumscribed circles.
+So the finite element Laplacian of hat functions is {D} one star 1 {D} one transpose, the graph Laplacian with the diagonal star of discrete exterior calculus as its weights; star 1 is the matrix of edge weights that Chapter 12 calls {W} one, written here as a star so as not to be confused with the Whitney map {W}.
+
+A small world that shows it.
+On the triangle of the last section, the angle at {v} zero is a right angle and the other two are half right angles.
+The gradients are nabla lambda zero equals minus 1, minus 1, nabla lambda one equals 1, 0, and nabla lambda two equals 0, 1, and the triangle's area is one half.
+So {S} zero-one equals minus one half, {S} zero-two equals minus one half, and {S} one-two equals 0.
+The cotangent formula gives the same: the edge {e} one-two is opposite the right angle, whose cotangent is 0, and the edges {e} zero-one and {e} zero-two are opposite half right angles, whose cotangent is 1, so their weights are one half.
+With star 1 equals diag of one half, 0, one half on {e} zero-one, {e} one-two, {e} zero-two, the matrix {D} one star 1 {D} one transpose is the stiffness matrix {S}, entry for entry.
+
+What it needs.
+The angles of the triangles.
+A weight can be zero, as here, or negative: on an inside edge, when the two angles opposite it add to more than pi, and then the star is no longer positive. A Delaunay triangulation, or the intrinsic Delaunay triangulation of a surface, avoids that (Alexander Bobenko and Boris Springborn, 2007).
+Counting supplies none of this.
+
+The star for edges is not diagonal.
+For values on edges, the same construction gives the Whitney mass matrix, {M} sub {a} {b} equals the integral of {W} sub {a} times {W} sub {b}, the Hodge star of finite element exterior calculus.
+On this triangle, with rows and columns {e} zero-one, {e} one-two, {e} zero-two,
+
+The matrix is shown on the page.
+
+The diagonal star of discrete exterior calculus is a cheaper stand-in for it: here it is one half, 0, one half, which matches the row sums of {M} on {e} zero-one and {e} zero-two and not on {e} one-two.
+Alain Bossavit (Computational Electromagnetism, 1998) and Ralf Hiptmair ("Discrete Hodge operators", 2001) set out how the two are related.
+
+Figure 18. Left: the Whitney form {W} zero-one equals 1 minus {y} {d} {x} plus {x} {d} {y} on the triangle with corners 0,0, 1,0, 0,1; it integrates to 1 along {e} zero-one and to 0 along the other two edges.
+
+In standard terms: the cotangent Laplacian, equal to the {P} one finite element stiffness matrix and to the circumcentric diagonal Hodge star of discrete exterior calculus.

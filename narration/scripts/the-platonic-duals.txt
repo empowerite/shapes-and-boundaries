@@ -1,0 +1,17 @@
+The Platonic duals.
+
+Put a vertex at the center of each face of a cube.
+Join two of these vertices whenever their faces share an edge.
+The new vertices and edges outline an octahedron: 6 vertices, one per face of the cube, and 12 edges, one per edge of the cube.
+Each of the octahedron's 8 triangles sits over one corner of the cube.
+
+The same construction on an octahedron gives back a cube.
+On a dodecahedron it gives an icosahedron, and back.
+On a tetrahedron it gives another tetrahedron.
+
+The table in Chapter 6 already shows the pairs.
+The cube has 8 vertices and 6 faces, and the octahedron 6 and 8; the dodecahedron has 20 and 12, and the icosahedron 12 and 20; the tetrahedron has 4 and 4, and is its own dual.
+Vertices and faces trade places; edges stay edges.
+Euler's count is unchanged, since {V} minus {E} plus {F} equals {F} minus {E} plus {V}.
+
+In standard terms: the dual polyhedron, or polar polytope.

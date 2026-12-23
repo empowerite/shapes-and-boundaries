@@ -1,0 +1,2519 @@
+{
+ "events": [
+  {
+   "y": 1630,
+   "ys": "c. 1630",
+   "k": "mathematics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Ren%C3%A9_Descartes\" target=\"_blank\" rel=\"noopener\">René Descartes</a> (1596–1650)",
+   "wp": "René Descartes",
+   "what": "In notes known only from a copy Leibniz made, Descartes found that the angular defects at the corners of a convex polyhedron always add up to four right angles. The defect at a corner is how far its face angles fall short of a full turn, and the fixed total is equivalent to Euler's V − E + F = 2.",
+   "short": "The total angular defect of a polyhedron",
+   "life": [
+    1596,
+    1650
+   ],
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "the-index-of-d-dtop"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1750,
+   "ys": "1750",
+   "k": "mathematics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Leonhard_Euler\" target=\"_blank\" rel=\"noopener\">Leonhard Euler</a> (1707–1783)",
+   "wp": "Leonhard Euler",
+   "what": "Euler stated the rule that, for every convex polyhedron, the number of corners minus the number of edges plus the number of faces is 2, in a letter to Christian Goldbach of 1750. The paper appeared in the St Petersburg Academy's volume for 1752–53, printed in 1758.",
+   "short": "Euler stated the rule that, for every convex polyhedron, the number of corners minus the number of edges plus the number of faces is 2.",
+   "life": [
+    1707,
+    1783
+   ],
+   "links": "<a href=\"https://en.wikipedia.org/wiki/Euler_characteristic\" target=\"_blank\" rel=\"noopener\">Euler characteristic</a>",
+   "in": [
+    "the-euler-count",
+    "the-platonic-solids-built"
+   ],
+   "formula": "$V - E + F = 2$"
+  },
+  {
+   "y": 1785,
+   "ys": "1785",
+   "k": "other fields",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Marquis_de_Condorcet\" target=\"_blank\" rel=\"noopener\">Nicolas de Condorcet</a> (1743–1794)",
+   "wp": "Nicolas de Condorcet",
+   "what": "Condorcet showed that majority preferences can cycle: three voters can make a majority prefer A to B, B to C, and C to A. No ranking then agrees with every majority, the voting form of a loop with a nonzero circulation.",
+   "short": "Majority preferences can cycle",
+   "life": [
+    1743,
+    1794
+   ],
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "voting"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1813,
+   "ys": "1813",
+   "k": "mathematics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Carl_Friedrich_Gauss\" target=\"_blank\" rel=\"noopener\">Carl Friedrich Gauss</a> (1777–1855)",
+   "wp": "Carl Friedrich Gauss",
+   "what": "Gauss proved special cases of what is now called the divergence theorem. It says that what flows out through a closed surface equals what is produced inside it. It is the oldest form of the statement that a region and its boundary keep the same books.",
+   "short": "Gauss proved special cases of what is now called the divergence theorem.",
+   "life": [
+    1777,
+    1855
+   ],
+   "links": "<a href=\"https://en.wikipedia.org/wiki/Divergence_theorem\" target=\"_blank\" rel=\"noopener\">Divergence theorem</a>",
+   "in": [
+    "stokes-on-a-world"
+   ],
+   "formula": "$$\\oint_{\\partial V}\\mathbf{F}\\cdot d\\mathbf{S}=\\int_V\\nabla\\cdot\\mathbf{F}\\,dV$$"
+  },
+  {
+   "y": 1813,
+   "ys": "1813",
+   "k": "mathematics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Augustin-Louis_Cauchy\" target=\"_blank\" rel=\"noopener\">Augustin-Louis Cauchy</a> (1789–1857)",
+   "wp": "Augustin-Louis Cauchy",
+   "what": "Cauchy proved Euler's formula V − E + F = 2 for convex polyhedra by counting alone. He flattened the solid onto a plane and removed faces and edges one at a time, keeping the count unchanged.",
+   "short": "First proof of Euler's formula for convex polyhedra",
+   "life": [
+    1789,
+    1857
+   ],
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "the-euler-count"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1826,
+   "ys": "1826",
+   "k": "mathematics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Mikhail_Ostrogradsky\" target=\"_blank\" rel=\"noopener\">Mikhail Ostrogradsky</a> (1801–1862)",
+   "wp": "Mikhail Ostrogradsky",
+   "what": "Ostrogradsky presented the divergence theorem in general form to the Paris Academy of Sciences. With it, the total outflow through any closed surface could be computed from what happens inside.",
+   "short": "Ostrogradsky presented the divergence theorem in general form to the Paris Academy of Sciences.",
+   "life": [
+    1801,
+    1862
+   ],
+   "links": "<a href=\"https://en.wikipedia.org/wiki/Divergence_theorem\" target=\"_blank\" rel=\"noopener\">Divergence theorem</a>",
+   "in": [
+    "stokes-on-a-world"
+   ],
+   "formula": "$$\\oint_{\\partial V}\\mathbf{F}\\cdot d\\mathbf{S}=\\int_V\\nabla\\cdot\\mathbf{F}\\,dV$$"
+  },
+  {
+   "y": 1828,
+   "ys": "1828",
+   "k": "mathematics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/George_Green_%28mathematician%29\" target=\"_blank\" rel=\"noopener\">George Green</a> (1793–1841)",
+   "wp": "George Green",
+   "what": "Green stated his theorem in a self-published essay on electricity and magnetism. It says that a sum taken around the edge of a flat region equals a related sum taken over its inside. It is the two-dimensional case of the later general Stokes' theorem.",
+   "short": "Green stated his theorem in a self-published essay on electricity and magnetism.",
+   "life": [
+    1793,
+    1841
+   ],
+   "links": "<a href=\"https://en.wikipedia.org/wiki/Green%27s_theorem\" target=\"_blank\" rel=\"noopener\">Green&#x27;s theorem</a>",
+   "in": [
+    "stokes-on-a-world"
+   ],
+   "formula": "$$\\oint_{\\partial R}(L\\,dx+M\\,dy)=\\int_R\\Big(\\frac{\\partial M}{\\partial x}-\\frac{\\partial L}{\\partial y}\\Big)\\,dx\\,dy$$"
+  },
+  {
+   "y": 1833,
+   "ys": "1833",
+   "k": "mathematics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Carl_Friedrich_Gauss\" target=\"_blank\" rel=\"noopener\">Carl Friedrich Gauss</a> (1777–1855)",
+   "wp": "Carl Friedrich Gauss",
+   "what": "In a note dated January 22, 1833, Gauss wrote down the linking integral, a double integral over two closed curves. However the curves are drawn, it always comes out a whole number: the number of times one curve winds around the other. It is an early example of a count that a continuous calculation cannot change.",
+   "short": "In a note dated January 22, 1833, Gauss wrote down the linking integral, a double integral over two closed curves.",
+   "life": [
+    1777,
+    1855
+   ],
+   "links": "<a href=\"https://en.wikipedia.org/wiki/Linking_number\" target=\"_blank\" rel=\"noopener\">Linking number</a>",
+   "in": [
+    "intersection-numbers",
+    "torsion-shifts-by-one"
+   ],
+   "formula": "$$\\mathrm{lk}(C_1,C_2)=\\frac{1}{4\\pi}\\oint_{C_1}\\oint_{C_2}\\frac{(\\mathbf{r}_1-\\mathbf{r}_2)\\cdot(d\\mathbf{r}_1\\times d\\mathbf{r}_2)}{|\\mathbf{r}_1-\\mathbf{r}_2|^3}$$"
+  },
+  {
+   "y": 1845,
+   "ys": "1845",
+   "k": "physics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Gustav_Kirchhoff\" target=\"_blank\" rel=\"noopener\">Gustav Kirchhoff</a> (1824–1887)",
+   "wp": "Gustav Kirchhoff",
+   "what": "Kirchhoff stated the two circuit laws. The currents that meet at a junction add to zero, and the voltage drops around any closed loop add to zero. Both are the boundary identity at work, as Chapter 2 shows.",
+   "short": "Kirchhoff stated the two circuit laws.",
+   "life": [
+    1824,
+    1887
+   ],
+   "links": "<a href=\"https://en.wikipedia.org/wiki/Kirchhoff%27s_circuit_laws\" target=\"_blank\" rel=\"noopener\">Kirchhoff&#x27;s circuit laws</a>",
+   "in": [
+    "currents-in-a-circuit",
+    "kirchhoff-complete"
+   ],
+   "formula": "$$\\textstyle\\sum_{\\text{junction}}I=0,\\quad\\sum_{\\text{loop}}V=0$$"
+  },
+  {
+   "y": 1847,
+   "ys": "1847",
+   "k": "mathematics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Gustav_Kirchhoff\" target=\"_blank\" rel=\"noopener\">Gustav Kirchhoff</a> (1824–1887)",
+   "wp": "Gustav Kirchhoff",
+   "what": "Kirchhoff showed that a circuit can be solved by summing over its spanning trees, the sets of wires that reach every junction and close no loop. The result is now called the matrix-tree theorem. The same sums over trees reappear as the Symanzik polynomials of Feynman integrals of Chapter 16.",
+   "short": "Kirchhoff showed that a circuit can be solved by summing over its spanning trees, the sets of wires that reach every junction and close no loop.",
+   "life": [
+    1824,
+    1887
+   ],
+   "links": "<a href=\"https://en.wikipedia.org/wiki/Kirchhoff%27s_theorem\" target=\"_blank\" rel=\"noopener\">Kirchhoff&#x27;s theorem</a>",
+   "in": [
+    "circuits-again",
+    "feynman-diagrams"
+   ],
+   "formula": "$$\\#\\{\\text{spanning trees}\\}=\\det L_{\\text{reduced}}$$"
+  },
+  {
+   "y": 1847,
+   "ys": "1847",
+   "k": "mathematics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Johann_Benedict_Listing\" target=\"_blank\" rel=\"noopener\">Johann Benedict Listing</a> (1808–1882)",
+   "wp": "Johann Benedict Listing",
+   "what": "Listing published Vorstudien zur Topologie, the first published use of the word topology. He used it for the study of how shapes are connected, regardless of their size or exact form.",
+   "short": "Listing published Vorstudien zur Topologie, the first published use of the word topology.",
+   "life": [
+    1808,
+    1882
+   ],
+   "links": "<a href=\"https://en.wikipedia.org/wiki/Topology\" target=\"_blank\" rel=\"noopener\">Topology</a>",
+   "in": [],
+   "formula": ""
+  },
+  {
+   "y": 1850,
+   "ys": "1850",
+   "k": "mathematics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Lord_Kelvin\" target=\"_blank\" rel=\"noopener\">William Thomson (Kelvin)</a> (1824–1907) and <a href=\"https://en.wikipedia.org/wiki/Sir_George_Stokes%2C_1st_Baronet\" target=\"_blank\" rel=\"noopener\">George Stokes</a> (1819–1903)",
+   "wp": "William Thomson (Kelvin) and George Stokes",
+   "what": "Thomson first stated what is now called Stokes' theorem, in a letter to Stokes. It says that the circulation of a field around a closed curve equals the curl of the field through any surface the curve bounds. Every surface with that edge gives the same answer, because the curve is the boundary of each of them.",
+   "short": "Thomson first stated what is now called Stokes' theorem, in a letter to Stokes.",
+   "life": null,
+   "links": "<a href=\"https://en.wikipedia.org/wiki/Stokes%27_theorem\" target=\"_blank\" rel=\"noopener\">Stokes&#x27; theorem</a>",
+   "in": [
+    "stokes-on-a-world"
+   ],
+   "formula": "$$\\oint_{\\partial S}\\mathbf{F}\\cdot d\\mathbf{r}=\\int_S(\\nabla\\times\\mathbf{F})\\cdot d\\mathbf{S}$$"
+  },
+  {
+   "y": 1857,
+   "ys": "1857",
+   "k": "mathematics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Bernhard_Riemann\" target=\"_blank\" rel=\"noopener\">Bernhard Riemann</a> (1826–1866)",
+   "wp": "Bernhard Riemann",
+   "what": "In his theory of Abelian functions, Riemann cut surfaces along closed curves that bound nothing, and counted the most such cuts a surface allows. That count is always even, 2p. Today 2p is called the first Betti number of a surface of genus p: the number of independent holes of dimension 1.",
+   "short": "In his theory of Abelian functions, Riemann cut surfaces along closed curves that bound nothing, and counted the most such cuts a surface allows.",
+   "life": [
+    1826,
+    1866
+   ],
+   "links": "<a href=\"https://en.wikipedia.org/wiki/Riemann_surface\" target=\"_blank\" rel=\"noopener\">Riemann surface</a>",
+   "in": [
+    "riemann-surfaces",
+    "betti-numbers"
+   ],
+   "formula": "$$b_1=2p$$"
+  },
+  {
+   "y": 1858,
+   "ys": "1858",
+   "k": "physics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Hermann_von_Helmholtz\" target=\"_blank\" rel=\"noopener\">Hermann von Helmholtz</a> (1821–1894)",
+   "wp": "Hermann von Helmholtz",
+   "what": "Helmholtz proved his vortex theorems. A vortex line in an ideal fluid cannot end inside the fluid: it either closes on itself or runs to the boundary. Smoke rings are the visible case.",
+   "short": "Helmholtz proved his vortex theorems.",
+   "life": [
+    1821,
+    1894
+   ],
+   "links": "<a href=\"https://en.wikipedia.org/wiki/Helmholtz%27s_theorems\" target=\"_blank\" rel=\"noopener\">Helmholtz&#x27;s theorems</a>",
+   "in": [
+    "vortex-lines"
+   ],
+   "formula": "$$\\nabla\\cdot\\boldsymbol{\\omega}=\\nabla\\cdot(\\nabla\\times\\mathbf{v})=0$$"
+  },
+  {
+   "y": 1858,
+   "ys": "1858",
+   "k": "mathematics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Johann_Benedict_Listing\" target=\"_blank\" rel=\"noopener\">Johann Benedict Listing</a> (1808–1882) and <a href=\"https://en.wikipedia.org/wiki/August_Ferdinand_M%C3%B6bius\" target=\"_blank\" rel=\"noopener\">August Ferdinand Möbius</a> (1790–1868)",
+   "wp": "Johann Benedict Listing and August Ferdinand Möbius",
+   "what": "Listing and Möbius each found, independently, the strip with one side. It cannot be given a consistent orientation: it is the first surface known not to be orientable. Chapter 10 builds it as a small world.",
+   "short": "Listing and Möbius each found, independently, the strip with one side.",
+   "life": null,
+   "links": "<a href=\"https://en.wikipedia.org/wiki/M%C3%B6bius_strip\" target=\"_blank\" rel=\"noopener\">Möbius strip</a>",
+   "in": [
+    "the-möbius-strip-and-the-klein-bottle",
+    "orientable"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1861,
+   "ys": "1861",
+   "k": "mathematics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Henry_John_Stephen_Smith\" target=\"_blank\" rel=\"noopener\">Henry John Stephen Smith</a> (1826–1883)",
+   "wp": "Henry John Stephen Smith",
+   "what": "Smith showed that every integer matrix can be brought, by invertible integer row and column operations, to a diagonal form in which each entry divides the next. Read from a boundary matrix, those entries give the holes and their torsion.",
+   "short": "The normal form of an integer matrix",
+   "life": [
+    1826,
+    1883
+   ],
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "every-world-is-pairs-and-singles",
+    "smith-normal-form"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1863,
+   "ys": "1863, 1866",
+   "k": "mathematics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/August_Ferdinand_M%C3%B6bius\" target=\"_blank\" rel=\"noopener\">August Ferdinand Möbius</a> (1790–1868) and <a href=\"https://en.wikipedia.org/wiki/Camille_Jordan\" target=\"_blank\" rel=\"noopener\">Camille Jordan</a> (1838–1922)",
+   "wp": "August Ferdinand Möbius and Camille Jordan",
+   "what": "Möbius and Jordan classified the closed orientable surfaces: each is a sphere with some number of handles, and that number, the genus, decides which surface it is.",
+   "short": "Classification of orientable surfaces",
+   "life": null,
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "classification"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1870,
+   "ys": "1870",
+   "k": "mathematics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Camille_Jordan\" target=\"_blank\" rel=\"noopener\">Camille Jordan</a> (1838–1922)",
+   "wp": "Camille Jordan",
+   "what": "Jordan showed that every square matrix can be brought, by a change of basis, to a normal form made of blocks. For a matrix whose square is zero, every block has size 1 or 2, so the matrix is a set of pairs and singles.",
+   "short": "The normal form of a matrix, with square-zero blocks of size 1 or 2",
+   "life": [
+    1838,
+    1922
+   ],
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "every-world-is-pairs-and-singles"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1871,
+   "ys": "1871",
+   "k": "mathematics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Enrico_Betti\" target=\"_blank\" rel=\"noopener\">Enrico Betti</a> (1823–1892)",
+   "wp": "Enrico Betti",
+   "what": "Betti extended Riemann's count of connectivity to shapes of any dimension, with one number for each dimension. Poincaré later named these the Betti numbers. They count the independent holes of each dimension, which Chapter 8 computes with whole numbers.",
+   "short": "Betti extended Riemann's count of connectivity to shapes of any dimension, with one number for each dimension.",
+   "life": [
+    1823,
+    1892
+   ],
+   "links": "<a href=\"https://en.wikipedia.org/wiki/Betti_number\" target=\"_blank\" rel=\"noopener\">Betti number</a>",
+   "in": [
+    "betti-numbers"
+   ],
+   "formula": "$$b_0,\\ b_1,\\ b_2,\\ \\dots$$"
+  },
+  {
+   "y": 1882,
+   "ys": "1882",
+   "k": "mathematics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Felix_Klein\" target=\"_blank\" rel=\"noopener\">Felix Klein</a> (1849–1925)",
+   "wp": "Felix Klein",
+   "what": "Klein described a closed surface that cannot be oriented, now called the Klein bottle. It can be made from a square by gluing one pair of opposite sides straight and the other pair with a flip. In Chapter 10 it differs from a torus by a single sign.",
+   "short": "Klein described a closed surface that cannot be oriented, now called the Klein bottle.",
+   "life": [
+    1849,
+    1925
+   ],
+   "links": "<a href=\"https://en.wikipedia.org/wiki/Klein_bottle\" target=\"_blank\" rel=\"noopener\">Klein bottle</a>",
+   "in": [
+    "the-möbius-strip-and-the-klein-bottle"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1886,
+   "ys": "1886",
+   "k": "mathematics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Victor_Schlegel\" target=\"_blank\" rel=\"noopener\">Victor Schlegel</a> (1843–1905)",
+   "wp": "Victor Schlegel",
+   "what": "Schlegel showed how to draw a polyhedron, or a solid in four dimensions, without overlaps: project it from a point just outside one face, so the rest is seen through that face as through a window. Every cell and how it meets the others is kept.",
+   "short": "Drawing a solid flat",
+   "life": [
+    1843,
+    1905
+   ],
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "drawing-a-solid-flat",
+    "the-platonic-solids-built"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1888,
+   "ys": "1888",
+   "k": "mathematics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Walther_von_Dyck\" target=\"_blank\" rel=\"noopener\">Walther von Dyck</a> (1856–1934)",
+   "wp": "Walther von Dyck",
+   "what": "Dyck classified the closed surfaces that cannot be oriented: each is a sphere with some number of crosscaps. He also showed that a handle added to a surface that already has a crosscap is the same as two more crosscaps.",
+   "short": "Non-orientable surfaces classified",
+   "life": [
+    1856,
+    1934
+   ],
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "classification"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1895,
+   "ys": "1895",
+   "k": "mathematics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Henri_Poincar%C3%A9\" target=\"_blank\" rel=\"noopener\">Henri Poincaré</a> (1854–1912)",
+   "wp": "Henri Poincaré",
+   "what": "Poincaré's Analysis Situs defined the Betti numbers of a shape, stated duality, and defined homology and the Euler–Poincaré characteristic. Its central identity is that the boundary of a boundary is zero. Algebraic topology begins here.",
+   "short": "Poincaré's Analysis Situs defined Betti numbers and homology, stated duality, and gave the Euler–Poincaré characteristic; the complements of 1899 and 1900 built shapes from simplices with incidence matrices.",
+   "life": [
+    1854,
+    1912
+   ],
+   "links": "<a href=\"https://en.wikipedia.org/wiki/Analysis_Situs_(paper)\" target=\"_blank\" rel=\"noopener\">Analysis Situs</a>",
+   "in": [
+    "betti-numbers",
+    "poincaré-duality-of-holes"
+   ],
+   "formula": "$$\\partial \\partial =0$$"
+  },
+  {
+   "y": 1899,
+   "ys": "1899",
+   "k": "mathematics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/%C3%89lie_Cartan\" target=\"_blank\" rel=\"noopener\">Élie Cartan</a> (1869–1951)",
+   "wp": "Élie Cartan",
+   "what": "Cartan introduced the exterior derivative of differential forms. It is one operation that acts as the gradient, the curl, and the divergence, depending on what it is applied to. Applied twice it gives zero, which is the boundary identity read on fields.",
+   "short": "Cartan introduced the exterior derivative of differential forms.",
+   "life": [
+    1869,
+    1951
+   ],
+   "links": "<a href=\"https://en.wikipedia.org/wiki/Exterior_derivative\" target=\"_blank\" rel=\"noopener\">Exterior derivative</a>",
+   "in": [
+    "forms-in-coordinates",
+    "the-coboundary"
+   ],
+   "formula": "$$d\\,d=0$$"
+  },
+  {
+   "y": 1899,
+   "ys": "1899, 1900",
+   "k": "mathematics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Henri_Poincar%C3%A9\" target=\"_blank\" rel=\"noopener\">Henri Poincaré</a> (1854–1912)",
+   "wp": "Henri Poincaré",
+   "what": "In his first two supplements to Analysis Situs, Poincaré computed Betti numbers from the incidence matrices of a shape cut into cells. He found that these matrices also carry torsion coefficients: holes that whole numbers see and fractions do not.",
+   "short": "Torsion coefficients, from incidence matrices",
+   "life": [
+    1854,
+    1912
+   ],
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "torsion-coefficients",
+    "smith-normal-form"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1904,
+   "ys": "1904",
+   "k": "mathematics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Henri_Poincar%C3%A9\" target=\"_blank\" rel=\"noopener\">Henri Poincaré</a> (1854–1912)",
+   "wp": "Henri Poincaré",
+   "what": "Poincaré built a three-dimensional shape with the same Betti numbers as the 3-sphere but with loops that cannot be shrunk to a point, now called the Poincaré homology sphere. It showed that counting holes cannot tell every pair of shapes apart, and led him to ask whether loops alone can: the Poincaré conjecture.",
+   "short": "A homology sphere with nontrivial loops",
+   "life": [
+    1854,
+    1912
+   ],
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "from-loops-to-holes"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1907,
+   "ys": "1907",
+   "k": "mathematics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Max_Dehn\" target=\"_blank\" rel=\"noopener\">Max Dehn</a> (1878–1952) and <a href=\"https://en.wikipedia.org/wiki/Poul_Heegaard\" target=\"_blank\" rel=\"noopener\">Poul Heegaard</a> (1871–1948)",
+   "wp": "Max Dehn and Poul Heegaard",
+   "what": "In their article on analysis situs for the Encyclopädie der mathematischen Wissenschaften, Dehn and Heegaard gave the first combinatorial classification of closed surfaces, starting from polygons whose edges are glued in pairs.",
+   "short": "Combinatorial classification of surfaces",
+   "life": null,
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "classification"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1908,
+   "ys": "1908",
+   "k": "mathematics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Heinrich_Tietze\" target=\"_blank\" rel=\"noopener\">Heinrich Tietze</a> (1880–1964)",
+   "wp": "Heinrich Tietze",
+   "what": "Tietze introduced the lens spaces, three-dimensional shapes made by gluing the two faces of a lens with a twist. With Steinitz he posed the Hauptvermutung: that any two triangulations of the same shape have a common subdivision.",
+   "short": "Lens spaces; the Hauptvermutung posed, with Steinitz",
+   "life": [
+    1880,
+    1964
+   ],
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "torsion-shifts-by-one",
+    "one-shape-many-worlds"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1913,
+   "ys": "1913",
+   "k": "physics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Niels_Bohr\" target=\"_blank\" rel=\"noopener\">Niels Bohr</a> (1885–1962)",
+   "wp": "Niels Bohr",
+   "what": "Bohr's model of the hydrogen atom allowed only orbits whose angular momentum is a whole multiple of ħ. It explained the atom's spectral lines and made a whole-number count a law of physics.",
+   "short": "The quantized atom",
+   "life": [
+    1885,
+    1962
+   ],
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "bohr-and-sommerfeld"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1915,
+   "ys": "1915",
+   "k": "mathematics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/James_Waddell_Alexander_II\" target=\"_blank\" rel=\"noopener\">James Waddell Alexander II</a> (1888–1971)",
+   "wp": "James Waddell Alexander II",
+   "what": "Alexander proved that homology is a topological invariant: the Betti numbers and torsion of a shape do not depend on how it is cut into cells.",
+   "short": "Homology is a topological invariant",
+   "life": [
+    1888,
+    1971
+   ],
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "one-shape-many-worlds"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1915,
+   "ys": "1915, 1916",
+   "k": "physics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/William_Wilson_(English_academic)\" target=\"_blank\" rel=\"noopener\">William Wilson</a> (1875–1965), <a href=\"https://en.wikipedia.org/wiki/Jun_Ishiwara\" target=\"_blank\" rel=\"noopener\">Jun Ishiwara</a> (1881–1947) and <a href=\"https://en.wikipedia.org/wiki/Arnold_Sommerfeld\" target=\"_blank\" rel=\"noopener\">Arnold Sommerfeld</a> (1868–1951)",
+   "wp": "William Wilson, Jun Ishiwara and Arnold Sommerfeld",
+   "what": "Wilson, Ishiwara and Sommerfeld each generalized Bohr's rule: around any closed orbit, the integral ∮p dq of momentum over position is a whole multiple of Planck's constant.",
+   "short": "Quantizing \\oint p\\,dq",
+   "life": null,
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "bohr-and-sommerfeld"
+   ],
+   "formula": "",
+   "short_md": "Quantizing $\\oint p\\,dq$"
+  },
+  {
+   "y": 1918,
+   "ys": "1918",
+   "k": "physics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Emmy_Noether\" target=\"_blank\" rel=\"noopener\">Emmy Noether</a> (1882–1935)",
+   "wp": "Emmy Noether",
+   "what": "Noether proved her two theorems. The first says that a continuous symmetry of an action gives a conserved current. The second says that a local symmetry makes the field equations obey identities, and conservation of charge is one of them.",
+   "short": "Noether proved her two theorems.",
+   "life": [
+    1882,
+    1935
+   ],
+   "links": "<a href=\"https://arxiv.org/abs/physics/0503066\" target=\"_blank\" rel=\"noopener\">English translation</a> · <a href=\"https://en.wikipedia.org/wiki/Noether%27s_theorem\" target=\"_blank\" rel=\"noopener\">Noether&#x27;s theorem</a>",
+   "in": [
+    "shape-and-symmetry",
+    "discrete-noether"
+   ],
+   "formula": "$$\\partial_\\mu j^\\mu=0$$"
+  },
+  {
+   "y": 1921,
+   "ys": "1921",
+   "k": "mathematics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Henry_Roy_Brahana\" target=\"_blank\" rel=\"noopener\">Henry Roy Brahana</a> (1895–1972)",
+   "wp": "Henry Roy Brahana",
+   "what": "Brahana gave the first fully rigorous proof of the classification of surfaces, reducing a polygon with edges glued in pairs to a normal form.",
+   "short": "Rigorous classification of surfaces",
+   "life": [
+    1895,
+    1972
+   ],
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "classification"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1922,
+   "ys": "1922 to 1925",
+   "k": "physics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/%C3%89lie_Cartan\" target=\"_blank\" rel=\"noopener\">Élie Cartan</a> (1869–1951)",
+   "wp": "Élie Cartan",
+   "what": "Cartan gave a connection a torsion as well as a curvature, and recast gravity in terms of a quantity he called the moment of rotation. Misner, Thorne and Wheeler later read its conservation as the boundary of a boundary being zero.",
+   "short": "Moment of rotation, torsion of a connection",
+   "life": [
+    1869,
+    1951
+   ],
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "the-coframe-and-the-torsion-of-a-connection",
+    "cartans-structure-equations"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1922,
+   "ys": "1922, 1923",
+   "k": "physics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Friedrich_Kottler\" target=\"_blank\" rel=\"noopener\">Friedrich Kottler</a> (1886–1965) and <a href=\"https://en.wikipedia.org/wiki/%C3%89lie_Cartan\" target=\"_blank\" rel=\"noopener\">Élie Cartan</a> (1869–1951)",
+   "wp": "Friedrich Kottler and Élie Cartan",
+   "what": "Kottler and Cartan wrote Maxwell's equations as dF = 0 and dG = J, which need no metric. The metric enters only in the rule that links G to F.",
+   "short": "Maxwell's equations without a metric",
+   "life": null,
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "maxwells-equations"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1923,
+   "ys": "1923",
+   "k": "mathematics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Hermann_K%C3%BCnneth\" target=\"_blank\" rel=\"noopener\">Hermann Künneth</a> (1892–1975)",
+   "wp": "Hermann Künneth",
+   "what": "Künneth showed how to compute the holes of a product of two shapes from the holes of each. With field coefficients, the Betti numbers of the product are sums of products of theirs.",
+   "short": "Holes of a product",
+   "life": [
+    1892,
+    1975
+   ],
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "products-of-worlds"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1925,
+   "ys": "1925",
+   "k": "mathematics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Emmy_Noether\" target=\"_blank\" rel=\"noopener\">Emmy Noether</a> (1882–1935)",
+   "wp": "Emmy Noether",
+   "what": "Noether recast Betti numbers and torsion coefficients as groups: the closed chains of each dimension, with the boundaries set to zero. With that change, homology moved from counting to algebra.",
+   "short": "Noether recast Betti numbers and torsion coefficients as groups: the closed chains of each dimension, with the boundaries set to zero.",
+   "life": [
+    1882,
+    1935
+   ],
+   "links": "<a href=\"https://en.wikipedia.org/wiki/Homology_(mathematics)\" target=\"_blank\" rel=\"noopener\">Homology</a>",
+   "in": [
+    "homology"
+   ],
+   "formula": "$$H_k=\\ker\\partial_k/\\operatorname{im}\\partial_{k+1}$$"
+  },
+  {
+   "y": 1925,
+   "ys": "1925",
+   "k": "mathematics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Tibor_Rad%C3%B3\" target=\"_blank\" rel=\"noopener\">Tibor Radó</a> (1895–1965)",
+   "wp": "Tibor Radó",
+   "what": "Radó proved that every surface can be cut into triangles, so the combinatorial classification of surfaces covers all of them.",
+   "short": "Every surface can be triangulated",
+   "life": [
+    1895,
+    1965
+   ],
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "one-shape-many-worlds",
+    "classification"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1926,
+   "ys": "1926",
+   "k": "mathematics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Solomon_Lefschetz\" target=\"_blank\" rel=\"noopener\">Solomon Lefschetz</a> (1884–1972)",
+   "wp": "Solomon Lefschetz",
+   "what": "Lefschetz defined the intersection number of two cycles of complementary dimension in a manifold, a signed count of where they cross. With it he extended Poincaré duality and proved his fixed-point theorem.",
+   "short": "Intersection numbers",
+   "life": [
+    1884,
+    1972
+   ],
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "intersection-numbers"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1928,
+   "ys": "1928",
+   "k": "mathematics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/%C3%89lie_Cartan\" target=\"_blank\" rel=\"noopener\">Élie Cartan</a> (1869–1951)",
+   "wp": "Élie Cartan",
+   "what": "Cartan's lectures on the geometry of Riemann spaces set out the method of moving frames: a geometry is described by frames attached at each point and by the forms that say how they turn from place to place.",
+   "short": "Lectures on Riemannian geometry",
+   "life": [
+    1869,
+    1951
+   ],
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "moving-frames"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1928,
+   "ys": "1928",
+   "k": "physics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Paul_Dirac\" target=\"_blank\" rel=\"noopener\">Paul Dirac</a> (1902–1984)",
+   "wp": "Paul Dirac",
+   "what": "Dirac wrote a first-order wave equation for the electron whose square is the relativistic wave equation. It accounted for the electron's spin and, as Dirac saw by 1931, predicted its antiparticle.",
+   "short": "The Dirac equation",
+   "life": [
+    1902,
+    1984
+   ],
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "the-dirac-equation"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1928,
+   "ys": "1928",
+   "k": "physics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Dmitri_Ivanenko\" target=\"_blank\" rel=\"noopener\">Dmitri Ivanenko</a> (1904–1994) and <a href=\"https://en.wikipedia.org/wiki/Lev_Landau\" target=\"_blank\" rel=\"noopener\">Lev Landau</a> (1908–1968)",
+   "wp": "Dmitri Ivanenko and Lev Landau",
+   "what": "Ivanenko and Landau described the electron with a field made of antisymmetric tensors of every rank, obeying a first-order equation, as an alternative to Dirac's spinors. It is the field Kähler later wrote with differential forms.",
+   "short": "A field of forms obeying a first-order equation",
+   "life": null,
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "the-clifford-algebra-of-forms"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1929,
+   "ys": "1929, 1930",
+   "k": "mathematics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Walther_Mayer\" target=\"_blank\" rel=\"noopener\">Walther Mayer</a> (1887–1948) and <a href=\"https://en.wikipedia.org/wiki/Leopold_Vietoris\" target=\"_blank\" rel=\"noopener\">Leopold Vietoris</a> (1891–2002)",
+   "wp": "Walther Mayer and Leopold Vietoris",
+   "what": "Mayer and Vietoris related the holes of a union of two shapes to the holes of each and of their overlap, in what is now called the Mayer–Vietoris exact sequence.",
+   "short": "The exact sequence of a union",
+   "life": null,
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "exact-sequences"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1931,
+   "ys": "1931",
+   "k": "mathematics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Georges_de_Rham\" target=\"_blank\" rel=\"noopener\">Georges de Rham</a> (1903–1990)",
+   "wp": "Georges de Rham",
+   "what": "De Rham's thesis proved a conjecture of Cartan's. The holes of a smooth shape can be counted with differential forms, by finding the forms whose derivative is zero and that are not themselves derivatives.",
+   "short": "De Rham's thesis proved a conjecture of Cartan's.",
+   "life": [
+    1903,
+    1990
+   ],
+   "links": "<a href=\"https://en.wikipedia.org/wiki/De_Rham_cohomology\" target=\"_blank\" rel=\"noopener\">de Rham cohomology</a>",
+   "in": [
+    "de-rhams-theorem"
+   ],
+   "formula": "$$H_{\\mathrm{dR}}^k(M)≅H^k(M;\\mathbb{R})$$"
+  },
+  {
+   "y": 1931,
+   "ys": "1931",
+   "k": "physics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Paul_Dirac\" target=\"_blank\" rel=\"noopener\">Paul Dirac</a> (1902–1984)",
+   "wp": "Paul Dirac",
+   "what": "Dirac showed that a single magnetic monopole anywhere would force electric charge to come in whole multiples. Around the monopole, the magnetic field is the curl of a potential only piece by piece, never everywhere at once. In this book's language, removing the monopole's point leaves a hole around it.",
+   "short": "Dirac showed that a single magnetic monopole anywhere would force electric charge to come in whole multiples.",
+   "life": [
+    1902,
+    1984
+   ],
+   "links": "<a href=\"https://doi.org/10.1098/rspa.1931.0130\" target=\"_blank\" rel=\"noopener\">Paper</a> · <a href=\"https://en.wikipedia.org/wiki/Magnetic_monopole\" target=\"_blank\" rel=\"noopener\">Magnetic monopole</a>",
+   "in": [
+    "monopoles-and-diracs-quantization"
+   ],
+   "formula": "$$e\\,g=\\frac{n}{2}\\,\\hbar c$$"
+  },
+  {
+   "y": 1935,
+   "ys": "1935",
+   "k": "mathematics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Kurt_Reidemeister\" target=\"_blank\" rel=\"noopener\">Kurt Reidemeister</a> (1893–1971) and <a href=\"https://en.wikipedia.org/wiki/Wolfgang_Franz\" target=\"_blank\" rel=\"noopener\">Wolfgang Franz</a> (1905–1996)",
+   "wp": "Kurt Reidemeister and Wolfgang Franz",
+   "what": "Reidemeister and Franz defined torsion invariants that tell apart lens spaces with the same holes and the same homotopy type. They were the first invariants able to separate shapes that homotopy cannot.",
+   "short": "Torsion invariants",
+   "life": null,
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "zero-modes-count-rational-holes"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1935,
+   "ys": "1935 to 1938",
+   "k": "mathematics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/James_Waddell_Alexander_II\" target=\"_blank\" rel=\"noopener\">James Waddell Alexander II</a> (1888–1971), <a href=\"https://en.wikipedia.org/wiki/Eduard_%C4%8Cech\" target=\"_blank\" rel=\"noopener\">Eduard Čech</a> (1893–1960) and <a href=\"https://en.wikipedia.org/wiki/Hassler_Whitney\" target=\"_blank\" rel=\"noopener\">Hassler Whitney</a> (1907–1989)",
+   "wp": "James Waddell Alexander II, Eduard Čech and Hassler Whitney",
+   "what": "Alexander, Čech and Whitney defined the cup product, which multiplies values on cells of two depths into a value on cells of their combined depth. With it, cohomology becomes a ring.",
+   "short": "The cup product",
+   "life": null,
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "multiplying-values"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1935,
+   "ys": "1935 to 1940",
+   "k": "mathematics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Eduard_Stiefel\" target=\"_blank\" rel=\"noopener\">Eduard Stiefel</a> (1909–1978) and <a href=\"https://en.wikipedia.org/wiki/Hassler_Whitney\" target=\"_blank\" rel=\"noopener\">Hassler Whitney</a> (1907–1989)",
+   "wp": "Eduard Stiefel and Hassler Whitney",
+   "what": "Stiefel and Whitney defined characteristic classes, which measure how far the bundle of directions over a shape is from a product. The first says whether the shape is orientable, the second whether it has a spin structure.",
+   "short": "Characteristic classes",
+   "life": null,
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "combinatorial-stiefelwhitney-classes",
+    "spin-structures"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1941,
+   "ys": "1941",
+   "k": "physics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Ernst_Stueckelberg\" target=\"_blank\" rel=\"noopener\">Ernst Stueckelberg</a> (1905–1984)",
+   "wp": "Ernst Stueckelberg",
+   "what": "Stueckelberg described antiparticles as particles whose paths run backward in time. In this picture, the creation of a particle and its antiparticle is a single line that turns around. Chapter 19 finds the same reading for one cell and its antivertex.",
+   "short": "Stueckelberg described antiparticles as particles whose paths run backward in time.",
+   "life": [
+    1905,
+    1984
+   ],
+   "links": "<a href=\"https://en.wikipedia.org/wiki/One-electron_universe\" target=\"_blank\" rel=\"noopener\">One-electron universe</a>",
+   "in": [
+    "stueckelberg-and-feynman"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1941,
+   "ys": "1941",
+   "k": "mathematics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/W._V._D._Hodge\" target=\"_blank\" rel=\"noopener\">W. V. D. Hodge</a> (1903–1975)",
+   "wp": "W. V. D. Hodge",
+   "what": "Hodge showed that on a closed manifold with a metric, each hole has exactly one harmonic form, so counting harmonic forms counts holes.",
+   "short": "Harmonic forms count holes",
+   "life": [
+    1903,
+    1975
+   ],
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "hodges-theorem"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1942,
+   "ys": "1942",
+   "k": "mathematics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Solomon_Lefschetz\" target=\"_blank\" rel=\"noopener\">Solomon Lefschetz</a> (1884–1972)",
+   "wp": "Solomon Lefschetz",
+   "what": "Lefschetz's book Algebraic Topology described a complex as a set of cells with integer incidence numbers and a boundary that squares to zero. With the empty cell added, these are exactly the graded worlds of this book.",
+   "short": "Lefschetz's book Algebraic Topology described a complex as a set of cells with integer incidence numbers and a boundary that squares to zero.",
+   "life": [
+    1884,
+    1972
+   ],
+   "links": "<a href=\"https://doi.org/10.1090/coll/027\" target=\"_blank\" rel=\"noopener\">the book at the American Mathematical Society</a>",
+   "in": [
+    "a-census-of-small-worlds"
+   ],
+   "formula": "$$\\partial \\partial =0$$"
+  },
+  {
+   "y": 1944,
+   "ys": "1944",
+   "k": "mathematics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Beno_Eckmann\" target=\"_blank\" rel=\"noopener\">Beno Eckmann</a> (1917–2008)",
+   "wp": "Beno Eckmann",
+   "what": "Eckmann proved the discrete form of Hodge's theorem: on a finite complex, the null space of the combinatorial Laplacian D Dᵀ + Dᵀ D at each depth has the dimension of the holes there.",
+   "short": "The combinatorial Hodge theorem",
+   "life": [
+    1917,
+    2008
+   ],
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "the-harmonic-split",
+    "hodges-theorem"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1944,
+   "ys": "1944",
+   "k": "mathematics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Samuel_Eilenberg\" target=\"_blank\" rel=\"noopener\">Samuel Eilenberg</a> (1913–1998)",
+   "wp": "Samuel Eilenberg",
+   "what": "Eilenberg defined singular homology rigorously, from maps of simplices into a space, so that holes are defined for any space without first cutting it into cells.",
+   "short": "Singular homology",
+   "life": [
+    1913,
+    1998
+   ],
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "one-shape-many-worlds"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1945,
+   "ys": "1945",
+   "k": "mathematics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Samuel_Eilenberg\" target=\"_blank\" rel=\"noopener\">Samuel Eilenberg</a> (1913–1998) and <a href=\"https://en.wikipedia.org/wiki/Norman_Steenrod\" target=\"_blank\" rel=\"noopener\">Norman Steenrod</a> (1910–1971)",
+   "wp": "Samuel Eilenberg and Norman Steenrod",
+   "what": "Eilenberg and Steenrod listed a few properties, now called axioms, that any theory of holes must have. They showed that every theory with those properties gives the same holes on finite complexes.",
+   "short": "Eilenberg and Steenrod listed a few properties, now called axioms, that any theory of holes must have.",
+   "life": null,
+   "links": "<a href=\"https://en.wikipedia.org/wiki/Eilenberg%E2%80%93Steenrod_axioms\" target=\"_blank\" rel=\"noopener\">Eilenberg–Steenrod axioms</a>",
+   "in": [
+    "exact-sequences"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1946,
+   "ys": "1946",
+   "k": "mathematics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Shiing-Shen_Chern\" target=\"_blank\" rel=\"noopener\">Shiing-Shen Chern</a> (1911–2004)",
+   "wp": "Shiing-Shen Chern",
+   "what": "Chern defined characteristic classes for complex vector bundles, now called Chern classes, and expressed them through curvature forms.",
+   "short": "Chern classes",
+   "life": [
+    1911,
+    2004
+   ],
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "monopoles-and-diracs-quantization"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1947,
+   "ys": "1947",
+   "k": "mathematics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Norman_Steenrod\" target=\"_blank\" rel=\"noopener\">Norman Steenrod</a> (1910–1971)",
+   "wp": "Norman Steenrod",
+   "what": "Steenrod defined the squaring operations on cohomology mod 2, which refine the cup square and are now called Steenrod squares.",
+   "short": "Steenrod squares",
+   "life": [
+    1910,
+    1971
+   ],
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "associative-or-commutative-not-both"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1949,
+   "ys": "1949",
+   "k": "physics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Richard_Feynman\" target=\"_blank\" rel=\"noopener\">Richard Feynman</a> (1918–1988)",
+   "wp": "Richard Feynman",
+   "what": "Feynman built his theory of positrons on the same picture as Stueckelberg's: a positron is an electron running backward in time. Wheeler had suggested the idea to him in 1940.",
+   "short": "Feynman built his theory of positrons on the same picture as Stueckelberg's: a positron is an electron running backward in time.",
+   "life": [
+    1918,
+    1988
+   ],
+   "links": "<a href=\"https://doi.org/10.1103/PhysRev.76.749\" target=\"_blank\" rel=\"noopener\">Paper</a>",
+   "in": [
+    "stueckelberg-and-feynman",
+    "feynman-diagrams"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1949,
+   "ys": "1949",
+   "k": "mathematics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/J._H._C._Whitehead\" target=\"_blank\" rel=\"noopener\">J. H. C. Whitehead</a> (1904–1960)",
+   "wp": "J. H. C. Whitehead",
+   "what": "Whitehead introduced CW complexes. These are spaces built by attaching cells of each dimension along their boundaries, one at a time. It is the topologist's version of the attaching move of Chapter 6.",
+   "short": "Whitehead introduced CW complexes.",
+   "life": [
+    1904,
+    1960
+   ],
+   "links": "<a href=\"https://en.wikipedia.org/wiki/CW_complex\" target=\"_blank\" rel=\"noopener\">CW complex</a>",
+   "in": [
+    "cell-complexes"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1949,
+   "ys": "1949",
+   "k": "computation",
+   "who": "<a href=\"https://nap.nationalacademies.org/read/26229/chapter/35\" target=\"_blank\" rel=\"noopener\">Richard MacNeal</a> (1923–2018)",
+   "wp": "Richard MacNeal",
+   "what": "MacNeal solved partial differential equations on irregular meshes as electrical networks, with conductances on the edges given by what are now called cotangent weights.",
+   "short": "The cotangent weights, for networks",
+   "life": [
+    1923,
+    2018
+   ],
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "where-whitney-forms-meet-the-metric"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1949,
+   "ys": "1949",
+   "k": "physics",
+   "who": "Ronald Foster (1896–1998)",
+   "wp": "Ronald Foster",
+   "what": "Foster proved that in a connected circuit of unit resistors with N junctions, the effective resistances across the wires add up to N − 1. It is Kirchhoff’s theorem on spanning trees in another form.",
+   "short": "Effective resistances add up to N − 1",
+   "life": [
+    1896,
+    1998
+   ],
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "solving-a-large-circuit"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1952,
+   "ys": "1952",
+   "k": "mathematics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Edwin_E._Moise\" target=\"_blank\" rel=\"noopener\">Edwin E. Moise</a> (1918–1998)",
+   "wp": "Edwin E. Moise",
+   "what": "Moise proved that every three-dimensional manifold can be triangulated, and that any two triangulations of it have a common subdivision.",
+   "short": "Every 3-manifold can be triangulated",
+   "life": [
+    1918,
+    1998
+   ],
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "one-shape-many-worlds"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1952,
+   "ys": "1952",
+   "k": "computation",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Magnus_Hestenes\" target=\"_blank\" rel=\"noopener\">Magnus Hestenes</a> (1906–1991) and <a href=\"https://en.wikipedia.org/wiki/Eduard_Stiefel\" target=\"_blank\" rel=\"noopener\">Eduard Stiefel</a> (1909–1978)",
+   "wp": "Magnus Hestenes and Eduard Stiefel",
+   "what": "The conjugate gradient method solves a large sparse system by repeated products with its matrix, which it never changes. Each step gives the best answer that so many products can give.",
+   "short": "The conjugate gradient method",
+   "life": null,
+   "links": "<a href=\"https://doi.org/10.6028/jres.049.044\" target=\"_blank\" rel=\"noopener\">Paper</a> · <a href=\"#sources\">Sources</a>",
+   "in": [
+    "solving-a-large-circuit",
+    "two-ways-to-count-holes"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1953,
+   "ys": "1953",
+   "k": "computation",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Nicholas_Metropolis\" target=\"_blank\" rel=\"noopener\">Nicholas Metropolis</a> (1915–1999), Arianna Rosenbluth, Marshall Rosenbluth, Augusta Teller and Edward Teller",
+   "wp": "Nicholas Metropolis and coauthors",
+   "what": "A rule for sampling: propose a small random change, always accept it if the energy falls, and sometimes if it rises. Lattice computations of gauge fields still rest on it.",
+   "short": "Sampling by accepting and rejecting small changes",
+   "life": null,
+   "links": "<a href=\"https://doi.org/10.1063/1.1699114\" target=\"_blank\" rel=\"noopener\">Paper</a> · <a href=\"#sources\">Sources</a>",
+   "in": [
+    "wilson-loops"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1954,
+   "ys": "1954",
+   "k": "physics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Yang_Chen-Ning\" target=\"_blank\" rel=\"noopener\">Chen-Ning Yang</a> (1922–2025) and <a href=\"https://en.wikipedia.org/wiki/Robert_Mills_%28physicist%29\" target=\"_blank\" rel=\"noopener\">Robert Mills</a> (1927–1999)",
+   "wp": "Chen-Ning Yang and Robert Mills",
+   "what": "Yang and Mills built a gauge theory whose symmetry group does not commute, so the field acts on itself. Its field strength is the curvature of a connection, and theories of this kind now describe the strong and weak forces.",
+   "short": "Non-abelian gauge theory",
+   "life": null,
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "yangmills-theory-in-summary"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1954,
+   "ys": "1954",
+   "k": "physics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Gian-Carlo_Wick\" target=\"_blank\" rel=\"noopener\">Gian-Carlo Wick</a> (1909–1992)",
+   "wp": "Gian-Carlo Wick",
+   "what": "Wick rotated time to imaginary values, turning the equations of relativistic quantum theory into Euclidean ones.",
+   "short": "Wick rotation",
+   "life": [
+    1909,
+    1992
+   ],
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "lorentzian-signature"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1954,
+   "ys": "1954 to 1957",
+   "k": "physics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Gerhart_L%C3%BCders\" target=\"_blank\" rel=\"noopener\">Gerhart Lüders</a> (1920–1995) and <a href=\"https://en.wikipedia.org/wiki/Wolfgang_Pauli\" target=\"_blank\" rel=\"noopener\">Wolfgang Pauli</a> (1900–1958)",
+   "wp": "Gerhart Lüders and Wolfgang Pauli",
+   "what": "Lüders and Pauli proved that any local, Lorentz-invariant quantum field theory is unchanged when charge, parity and time are reversed together.",
+   "short": "The CPT theorem",
+   "life": null,
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "what-tells-them-apart"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1955,
+   "ys": "1955",
+   "k": "physics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Ronald_Shaw_(physicist)\" target=\"_blank\" rel=\"noopener\">Ronald Shaw</a> (1929–2016)",
+   "wp": "Ronald Shaw",
+   "what": "Shaw found non-abelian gauge theory independently, in his Cambridge thesis.",
+   "short": "Non-abelian gauge theory, independently",
+   "life": [
+    1929,
+    2016
+   ],
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "yangmills-theory-in-summary"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1956,
+   "ys": "1956",
+   "k": "mathematics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Henri_Cartan\" target=\"_blank\" rel=\"noopener\">Henri Cartan</a> (1904–2008) and <a href=\"https://en.wikipedia.org/wiki/Samuel_Eilenberg\" target=\"_blank\" rel=\"noopener\">Samuel Eilenberg</a> (1913–1998)",
+   "wp": "Henri Cartan and Samuel Eilenberg",
+   "what": "Cartan and Eilenberg's Homological Algebra set the subject on modules with a differential of square zero, turning the methods of topology into algebra.",
+   "short": "<i>Homological Algebra</i>, with modules that have a square-zero differential",
+   "life": null,
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "what-this-chapter-assumes"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1957,
+   "ys": "1957",
+   "k": "mathematics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Hassler_Whitney\" target=\"_blank\" rel=\"noopener\">Hassler Whitney</a> (1907–1989)",
+   "wp": "Hassler Whitney",
+   "what": "Whitney's book Geometric Integration Theory introduced what are now called Whitney forms. They give a discrete version of differential forms on simplices, in which the derivative becomes the transpose of the boundary.",
+   "short": "Whitney's book Geometric Integration Theory introduced what are now called Whitney forms.",
+   "life": [
+    1907,
+    1989
+   ],
+   "links": "",
+   "in": [
+    "whitney-forms"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1957,
+   "ys": "1957",
+   "k": "physics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Chien-Shiung_Wu\" target=\"_blank\" rel=\"noopener\">Chien-Shiung Wu</a> (1912–1997) and collaborators",
+   "wp": "Chien-Shiung Wu",
+   "what": "Wu and her collaborators found that the beta decay of cobalt-60 prefers one direction relative to the nuclear spin. The weak interaction violates parity, and with it charge conjugation.",
+   "short": "Parity and charge conjugation violated",
+   "life": [
+    1912,
+    1997
+   ],
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "what-tells-them-apart"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1958,
+   "ys": "1958",
+   "k": "physics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Joseph_Keller\" target=\"_blank\" rel=\"noopener\">Joseph Keller</a> (1923–2016)",
+   "wp": "Joseph Keller",
+   "what": "Keller corrected the Bohr–Sommerfeld rule with phase shifts at turning points and caustics, so that for an oscillator ∮p dq is (n + ½)h rather than nh. The correction counts how the orbit turns, now called the Maslov index.",
+   "short": "The corrected quantization rule",
+   "life": [
+    1923,
+    2016
+   ],
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "bohr-and-sommerfeld"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1958,
+   "ys": "1958",
+   "k": "physics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Kurt_Symanzik\" target=\"_blank\" rel=\"noopener\">Kurt Symanzik</a> (1923–1983)",
+   "wp": "Kurt Symanzik",
+   "what": "Symanzik wrote Feynman integrals in terms of polynomials of the diagram's graph, built from its spanning trees, as Kirchhoff had done for circuits.",
+   "short": "Graph polynomials of Feynman integrals",
+   "life": [
+    1923,
+    1983
+   ],
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "feynman-diagrams"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1958,
+   "ys": "1958",
+   "k": "mathematics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Dieter_Puppe\" target=\"_blank\" rel=\"noopener\">Dieter Puppe</a> (1930–2005)",
+   "wp": "Dieter Puppe",
+   "what": "Puppe found the exact sequence of a map: the cone of a map fits into a long sequence that relates the holes of its source, its target and the cone.",
+   "short": "The exact sequence of a map",
+   "life": [
+    1930,
+    2005
+   ],
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "the-cone-of-a-map"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1959,
+   "ys": "1959",
+   "k": "physics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Yakir_Aharonov\" target=\"_blank\" rel=\"noopener\">Yakir Aharonov</a> (born 1932) and <a href=\"https://en.wikipedia.org/wiki/David_Bohm\" target=\"_blank\" rel=\"noopener\">David Bohm</a> (1917–1992)",
+   "wp": "Yakir Aharonov and David Bohm",
+   "what": "Aharonov and Bohm predicted that an electron passing around a solenoid picks up a phase from a magnetic field that is zero everywhere on its path. The phase depends only on the loop around the solenoid. It made holonomy something that can be measured.",
+   "short": "Aharonov and Bohm predicted that an electron passing around a solenoid picks up a phase from a magnetic field that is zero everywhere on its path.",
+   "life": null,
+   "links": "<a href=\"https://doi.org/10.1103/PhysRev.115.485\" target=\"_blank\" rel=\"noopener\">Paper</a> · <a href=\"https://en.wikipedia.org/wiki/Aharonov%E2%80%93Bohm_effect\" target=\"_blank\" rel=\"noopener\">Aharonov–Bohm effect</a>",
+   "in": [
+    "holonomy",
+    "flat-means-square-zero"
+   ],
+   "formula": "$$\\Delta\\varphi=\\frac{e}{\\hbar}\\oint\\mathbf{A}\\cdot d\\mathbf{l}$$"
+  },
+  {
+   "y": 1961,
+   "ys": "1961",
+   "k": "physics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Tullio_Regge\" target=\"_blank\" rel=\"noopener\">Tullio Regge</a> (1931–2014)",
+   "wp": "Tullio Regge",
+   "what": "Regge rewrote general relativity without coordinates, on a geometry made of flat simplices glued together, with the lengths of their edges given. Curvature sits on the hinges where the simplices meet.",
+   "short": "Regge rewrote general relativity without coordinates, on a geometry made of flat simplices glued together, with the lengths of their edges given.",
+   "life": [
+    1931,
+    2014
+   ],
+   "links": "<a href=\"https://doi.org/10.1007/BF02733251\" target=\"_blank\" rel=\"noopener\">Paper</a> · <a href=\"https://en.wikipedia.org/wiki/Regge_calculus\" target=\"_blank\" rel=\"noopener\">Regge calculus</a>",
+   "in": [
+    "regge-calculus"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1961,
+   "ys": "1961",
+   "k": "mathematics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/John_Milnor\" target=\"_blank\" rel=\"noopener\">John Milnor</a> (born 1931)",
+   "wp": "John Milnor",
+   "what": "Milnor found two triangulations of the same space with no common subdivision, disproving the Hauptvermutung for complexes of dimension 6 and higher.",
+   "short": "The Hauptvermutung fails",
+   "life": [
+    1931
+   ],
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "one-shape-many-worlds"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1962,
+   "ys": "1962",
+   "k": "physics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Erich_K%C3%A4hler\" target=\"_blank\" rel=\"noopener\">Erich Kähler</a> (1906–2000)",
+   "wp": "Erich Kähler",
+   "what": "Kähler wrote a Dirac equation for fields that are sums of differential forms of every degree. Its operator squares to the Laplacian because the derivative squares to zero, so no matrices are needed to take the square root.",
+   "short": "Kähler wrote a Dirac equation for fields that are sums of differential forms of every degree.",
+   "life": [
+    1906,
+    2000
+   ],
+   "links": "<a href=\"https://en.wikipedia.org/wiki/Dirac%E2%80%93K%C3%A4hler_equation\" target=\"_blank\" rel=\"noopener\">Dirac–Kähler equation</a>",
+   "in": [
+    "the-dirackähler-field"
+   ],
+   "formula": "$$(d-\\delta +m)\\,\\Phi =0$$"
+  },
+  {
+   "y": 1963,
+   "ys": "1963",
+   "k": "mathematics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Michael_Atiyah\" target=\"_blank\" rel=\"noopener\">Michael Atiyah</a> (1929–2019) and <a href=\"https://en.wikipedia.org/wiki/Isadore_Singer\" target=\"_blank\" rel=\"noopener\">Isadore Singer</a> (1924–2021)",
+   "wp": "Michael Atiyah and Isadore Singer",
+   "what": "Atiyah and Singer proved that the index of an elliptic operator, the number of its solutions minus the number for its adjoint, is fixed by topology. For D + Dᵀ on forms of even and odd degree, the index is the Euler count.",
+   "short": "The index theorem",
+   "life": null,
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "the-index-of-d-dtop"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1963,
+   "ys": "1963",
+   "k": "mathematics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Saunders_Mac_Lane\" target=\"_blank\" rel=\"noopener\">Saunders Mac Lane</a> (1909–2005)",
+   "wp": "Saunders Mac Lane",
+   "what": "Mac Lane's Homology begins with differential groups, a group with a map whose square is zero, before any grading is introduced.",
+   "short": "<i>Homology</i>, which begins complexes with differential groups",
+   "life": [
+    1909,
+    2005
+   ],
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "what-this-chapter-assumes"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1964,
+   "ys": "1964",
+   "k": "physics",
+   "who": "James Christenson, <a href=\"https://en.wikipedia.org/wiki/James_Cronin\" target=\"_blank\" rel=\"noopener\">James Cronin</a> (1931–2016), <a href=\"https://en.wikipedia.org/wiki/Val_Logsdon_Fitch\" target=\"_blank\" rel=\"noopener\">Val Logsdon Fitch</a> (1923–2015) and <a href=\"https://en.wikipedia.org/wiki/Ren%C3%A9_Turlay\" target=\"_blank\" rel=\"noopener\">René Turlay</a> (1932–2002)",
+   "wp": "James Christenson, James Cronin, Val Logsdon Fitch and René Turlay",
+   "what": "Christenson, Cronin, Fitch and Turlay found that the long-lived neutral kaon sometimes decays into two pions, which CP symmetry forbids. Nature is not quite unchanged when charge and parity are reversed together.",
+   "short": "CP violation",
+   "life": null,
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "what-tells-them-apart"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1964,
+   "ys": "1964",
+   "k": "physics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Christopher_Zeeman\" target=\"_blank\" rel=\"noopener\">Christopher Zeeman</a> (1925–2016)",
+   "wp": "Christopher Zeeman",
+   "what": "Zeeman showed that any one-to-one map of four-dimensional Minkowski space onto itself that keeps which events can affect which is a Lorentz transformation, combined with a translation and a scaling. Causal order alone fixes the geometry up to scale.",
+   "short": "Causality implies the Lorentz group",
+   "life": [
+    1925,
+    2016
+   ],
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "causal-order-and-conformal-geometry"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1966,
+   "ys": "1966",
+   "k": "computation",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Kane_S._Yee\" target=\"_blank\" rel=\"noopener\">Kane Yee</a> (born 1934)",
+   "wp": "Kane Yee",
+   "what": "Yee placed the electric field of a simulation on the edges of a grid of cells and the magnetic field on the faces. With that placement, the divergence of the curl is exactly zero on the grid, so the computed magnetic field has no sources to rounding error.",
+   "short": "Yee placed the electric field of a simulation on the edges of a grid of cells and the magnetic field on the faces.",
+   "life": [
+    1934
+   ],
+   "links": "<a href=\"https://doi.org/10.1109/TAP.1966.1138693\" target=\"_blank\" rel=\"noopener\">Paper</a> · <a href=\"https://en.wikipedia.org/wiki/Finite-difference_time-domain_method\" target=\"_blank\" rel=\"noopener\">FDTD method</a>",
+   "in": [
+    "computation"
+   ],
+   "formula": "$$\\nabla\\cdot(\\nabla\\times\\mathbf{E})=0$$"
+  },
+  {
+   "y": 1966,
+   "ys": "1966",
+   "k": "mathematics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Mark_Kac\" target=\"_blank\" rel=\"noopener\">Mark Kac</a> (1914–1984)",
+   "wp": "Mark Kac",
+   "what": "Kac asked whether one can hear the shape of a drum: whether the spectrum of its Laplacian determines its shape. The answer, found in 1992, is no.",
+   "short": "Hearing the shape of a drum",
+   "life": [
+    1914,
+    1984
+   ],
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "heat-and-waves"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1967,
+   "ys": "1967",
+   "k": "mathematics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Jean-Louis_Verdier\" target=\"_blank\" rel=\"noopener\">Jean-Louis Verdier</a> (1935–1989)",
+   "wp": "Jean-Louis Verdier",
+   "what": "Verdier introduced triangulated categories, in which a map and its cone form exact triangles, to organize homological algebra up to homotopy.",
+   "short": "Exact triangles and triangulated categories",
+   "life": [
+    1935,
+    1989
+   ],
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "the-cone-of-a-map"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1967,
+   "ys": "1967",
+   "k": "computation",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Nicolaas_Govert_de_Bruijn\" target=\"_blank\" rel=\"noopener\">N. G. de Bruijn</a> (1918–2012)",
+   "wp": "N. G. de Bruijn",
+   "what": "De Bruijn began Automath, the first language in which a whole mathematical proof could be written down and checked by a machine.",
+   "short": "Automath, the first proof checker",
+   "life": [
+    1918,
+    2012
+   ],
+   "links": "<a href=\"https://en.wikipedia.org/wiki/Automath\" target=\"_blank\" rel=\"noopener\">Automath</a> · <a href=\"#sources\">Sources</a>",
+   "in": [
+    "the-machine-checked-core",
+    "what-a-machine-check-is-worth"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1968,
+   "ys": "1968",
+   "k": "physics",
+   "who": "Giorgio Ponzano and <a href=\"https://en.wikipedia.org/wiki/Tullio_Regge\" target=\"_blank\" rel=\"noopener\">Tullio Regge</a> (1931–2014)",
+   "wp": "Giorgio Ponzano and Tullio Regge",
+   "what": "Ponzano and Regge found that for large spins, the 6j symbols of quantum angular momentum behave like the cosine of Regge's action for a tetrahedron. They proposed a sum over triangulations as quantum gravity in three dimensions.",
+   "short": "6j symbols and Regge's action",
+   "life": [
+    1931,
+    2014
+   ],
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "ponzano-and-regge"
+   ],
+   "formula": "",
+   "short_md": "$6j$ symbols and Regge's action"
+  },
+  {
+   "y": 1971,
+   "ys": "1971",
+   "k": "physics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Roger_Penrose\" target=\"_blank\" rel=\"noopener\">Roger Penrose</a> (born 1931)",
+   "wp": "Roger Penrose",
+   "what": "Penrose built space from networks whose edges carry spins and whose nodes join them. He showed that angles between directions emerge from counting alone when the spins are large.",
+   "short": "Spin networks",
+   "life": [
+    1931
+   ],
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "spin-networks"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1971,
+   "ys": "1971",
+   "k": "mathematics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Daniel_Burrill_Ray\" target=\"_blank\" rel=\"noopener\">Daniel B. Ray</a> (1928–1979) and <a href=\"https://en.wikipedia.org/wiki/Isadore_Singer\" target=\"_blank\" rel=\"noopener\">Isadore Singer</a> (1924–2021)",
+   "wp": "Daniel B. Ray and Isadore Singer",
+   "what": "Ray and Singer defined analytic torsion from the spectra of Laplacians and conjectured that it equals Reidemeister's torsion. Cheeger and Müller proved it in the late 1970s.",
+   "short": "Analytic torsion",
+   "life": null,
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "zero-modes-count-rational-holes"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1972,
+   "ys": "1972",
+   "k": "other fields",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Martin_Feinberg\" target=\"_blank\" rel=\"noopener\">Martin Feinberg</a> (born 1942), <a href=\"https://mathshistory.st-andrews.ac.uk/Biographies/Horn\" target=\"_blank\" rel=\"noopener\">Fritz Horn</a> (1927–1978) and <a href=\"https://en.wikipedia.org/wiki/Roy_Jackson_%28chemical_engineer%29\" target=\"_blank\" rel=\"noopener\">Roy Jackson</a> (1931–2026)",
+   "wp": "Martin Feinberg, Fritz Horn and Roy Jackson",
+   "what": "Horn and Jackson, and Feinberg, founded chemical reaction network theory. Its deficiency is an alternating count of complexes, connected pieces of the reaction graph, and the rank of the stoichiometric matrix. When the deficiency is zero, it fixes much about the steady states of reacting chemicals.",
+   "short": "Horn and Jackson, and Feinberg, founded chemical reaction network theory.",
+   "life": null,
+   "links": "<a href=\"https://en.wikipedia.org/wiki/Chemical_reaction_network_theory\" target=\"_blank\" rel=\"noopener\">Deficiency zero theorem</a>",
+   "in": [
+    "reactions"
+   ],
+   "formula": "$$\\delta =n-\\ell -s$$"
+  },
+  {
+   "y": 1972,
+   "ys": "1972",
+   "k": "physics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Charles_W._Misner\" target=\"_blank\" rel=\"noopener\">Charles W. Misner</a> (1932–2023) and <a href=\"https://en.wikipedia.org/wiki/John_Archibald_Wheeler\" target=\"_blank\" rel=\"noopener\">John Archibald Wheeler</a> (1911–2008)",
+   "wp": "Charles W. Misner and John Archibald Wheeler",
+   "what": "Misner and Wheeler proposed that the conservation laws of physics follow from the identity that the boundary of a boundary is zero.",
+   "short": "Conservation laws and the boundary of a boundary",
+   "life": null,
+   "links": "<a href=\"https://jawarchive.wordpress.com/wp-content/uploads/2012/03/bibliography.pdf\" target=\"_blank\" rel=\"noopener\">Wheeler bibliography, entry 199</a> · <a href=\"#sources\">Sources</a>",
+   "in": [
+    "wheelers-idea"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1972,
+   "ys": "1972",
+   "k": "mathematics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Stephen_Halperin\" target=\"_blank\" rel=\"noopener\">Stephen Halperin</a> (born 1942) and <a href=\"https://www.math.utah.edu/about/news/remembering-domingo-toledo.php\" target=\"_blank\" rel=\"noopener\">Domingo Toledo</a> (1945–2025)",
+   "wp": "Stephen Halperin and Domingo Toledo",
+   "what": "Halperin and Toledo gave the Stiefel–Whitney classes of a triangulated manifold as explicit sums of simplices of its barycentric subdivision, proving a formula Whitney had stated.",
+   "short": "Stiefel–Whitney classes from a triangulation",
+   "life": [
+    1942,
+    null
+   ],
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "combinatorial-stiefelwhitney-classes"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1973,
+   "ys": "1973",
+   "k": "physics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Charles_W._Misner\" target=\"_blank\" rel=\"noopener\">Charles Misner</a> (1932–2023), <a href=\"https://en.wikipedia.org/wiki/Kip_Thorne\" target=\"_blank\" rel=\"noopener\">Kip Thorne</a> (born 1940) and <a href=\"https://en.wikipedia.org/wiki/John_Archibald_Wheeler\" target=\"_blank\" rel=\"noopener\">John Wheeler</a> (1911–2008)",
+   "wp": "Charles Misner, Kip Thorne and John Wheeler",
+   "what": "Misner, Thorne, and Wheeler published Gravitation. One of its chapters reads the Bianchi identities of general relativity as the statement that the boundary of a boundary is zero.",
+   "short": "Misner, Thorne, and Wheeler published Gravitation.",
+   "life": null,
+   "links": "<a href=\"https://en.wikipedia.org/wiki/Gravitation_(book)\" target=\"_blank\" rel=\"noopener\">Gravitation</a>",
+   "in": [
+    "wheelers-idea",
+    "gravity-in-summary"
+   ],
+   "formula": "$$\\partial \\partial =0$$"
+  },
+  {
+   "y": 1974,
+   "ys": "1974",
+   "k": "physics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Kenneth_G._Wilson\" target=\"_blank\" rel=\"noopener\">Kenneth Wilson</a> (1936–2013)",
+   "wp": "Kenneth Wilson",
+   "what": "Wilson invented lattice gauge theory. He put an element of the symmetry group on each edge of a lattice, and took the product around each square face as the field strength there. In his expansion for strong coupling, quark paths are joined by surfaces whose boundaries are those paths.",
+   "short": "Wilson invented lattice gauge theory.",
+   "life": [
+    1936,
+    2013
+   ],
+   "links": "<a href=\"https://doi.org/10.1103/PhysRevD.10.2445\" target=\"_blank\" rel=\"noopener\">Paper</a> · <a href=\"https://en.wikipedia.org/wiki/Lattice_gauge_theory\" target=\"_blank\" rel=\"noopener\">Lattice gauge theory</a>",
+   "in": [
+    "wilson-loops"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1975,
+   "ys": "1975",
+   "k": "computation",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/John_Kogut\" target=\"_blank\" rel=\"noopener\">John Kogut</a> (born 1945) and <a href=\"https://en.wikipedia.org/wiki/Leonard_Susskind\" target=\"_blank\" rel=\"noopener\">Leonard Susskind</a> (born 1940)",
+   "wp": "John Kogut and Leonard Susskind",
+   "what": "Kogut and Susskind introduced staggered fermions on the lattice, spreading the components of a fermion over neighboring sites. They were later shown to be the lattice form of Kähler's equation.",
+   "short": "Kogut and Susskind introduced staggered fermions on the lattice, spreading the components of a fermion over neighboring sites.",
+   "life": null,
+   "links": "<a href=\"https://en.wikipedia.org/wiki/Staggered_fermion\" target=\"_blank\" rel=\"noopener\">Staggered fermion</a>",
+   "in": [
+    "the-dirackähler-field"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1975,
+   "ys": "1975",
+   "k": "physics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Rafael_Sorkin\" target=\"_blank\" rel=\"noopener\">Rafael Sorkin</a> (1945–2026)",
+   "wp": "Rafael Sorkin",
+   "what": "Sorkin extended Regge calculus to Lorentzian signature, with time-like edges and light cones inside the simplices.",
+   "short": "Lorentzian Regge calculus",
+   "life": [
+    1945,
+    2026
+   ],
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "lorentzian-signature"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1975,
+   "ys": "1975",
+   "k": "physics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Tai_Tsun_Wu\" target=\"_blank\" rel=\"noopener\">Tai Tsun Wu</a> (1933–2024) and <a href=\"https://en.wikipedia.org/wiki/Chen-Ning_Yang\" target=\"_blank\" rel=\"noopener\">Chen-Ning Yang</a> (1922–2025)",
+   "wp": "Tai Tsun Wu and Chen-Ning Yang",
+   "what": "Wu and Yang described the magnetic monopole with two overlapping patches of potential, joined by a gauge change: the bundle picture of Dirac's quantization.",
+   "short": "The Wu–Yang monopole",
+   "life": null,
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "monopoles-and-diracs-quantization"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1976,
+   "ys": "1976",
+   "k": "physics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Stephen_Hawking\" target=\"_blank\" rel=\"noopener\">Stephen Hawking</a> (1942–2018), A. R. King and P. J. McCarthy",
+   "wp": "Stephen Hawking, A. R. King and P. J. McCarthy",
+   "what": "Hawking, King and McCarthy showed that the causal order of a spacetime, which events can affect which, determines its conformal geometry: the metric up to a scale at each point.",
+   "short": "Causal structure fixes conformal structure",
+   "life": [
+    1942,
+    2018
+   ],
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "causal-order-and-conformal-geometry"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1976,
+   "ys": "1976",
+   "k": "mathematics",
+   "who": "<a href=\"https://qcpages.qc.cuny.edu/~jdodziuk/dodziuk.html\" target=\"_blank\" rel=\"noopener\">Józef Dodziuk</a> (born 1947) and <a href=\"https://en.wikipedia.org/wiki/Vijay_Kumar_Patodi\" target=\"_blank\" rel=\"noopener\">Vijay Kumar Patodi</a> (1945–1976)",
+   "wp": "Józef Dodziuk and Vijay Kumar Patodi",
+   "what": "Dodziuk and Patodi showed that the combinatorial Laplacians of finer and finer triangulations, built with Whitney forms, converge to the Laplacian of the smooth manifold.",
+   "short": "Combinatorial Laplacians converge",
+   "life": [
+    1945,
+    1976
+   ],
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "hodges-theorem"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1977,
+   "ys": "1977",
+   "k": "physics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/David_Malament\" target=\"_blank\" rel=\"noopener\">David Malament</a> (born 1947)",
+   "wp": "David Malament",
+   "what": "Malament proved that the causal order determines the conformal geometry under weaker conditions than Hawking, King and McCarthy had needed.",
+   "short": "The same, under weaker hypotheses",
+   "life": [
+    1947
+   ],
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "causal-order-and-conformal-geometry"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1977,
+   "ys": "1977",
+   "k": "mathematics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Dennis_Sullivan\" target=\"_blank\" rel=\"noopener\">Dennis Sullivan</a> (born 1941)",
+   "wp": "Dennis Sullivan",
+   "what": "Sullivan built differential forms that are polynomials on each simplex, so that the rational homotopy of a space can be computed from a triangulation.",
+   "short": "Rational piecewise polynomial forms",
+   "life": [
+    1941
+   ],
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "associative-or-commutative-not-both"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1977,
+   "ys": "1977",
+   "k": "computation",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Achi_Brandt\" target=\"_blank\" rel=\"noopener\">Achi Brandt</a> (born 1938)",
+   "wp": "Achi Brandt",
+   "what": "Brandt showed that multigrid, which R. P. Fedorenko had described in the early 1960s, solves equations on a grid in an amount of work that grows only as fast as the grid does.",
+   "short": "Multigrid, solving on many scales at once",
+   "life": [
+    1938,
+    null
+   ],
+   "links": "<a href=\"https://doi.org/10.1090/S0025-5718-1977-0431719-X\" target=\"_blank\" rel=\"noopener\">Paper</a> · <a href=\"#sources\">Sources</a>",
+   "in": [
+    "solving-a-large-circuit"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1977,
+   "ys": "1977",
+   "k": "computation",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/R%C5%ABsi%C5%86%C5%A1_M%C4%81rti%C5%86%C5%A1_Freivalds\" target=\"_blank\" rel=\"noopener\">Rūsiņš Freivalds</a> (1942–2016)",
+   "wp": "Rūsiņš Freivalds",
+   "what": "A product of matrices can be checked by applying both sides to one random column, with no need to multiply the matrices. The same test checks that the boundary of a boundary is zero in a world of millions of cells.",
+   "short": "Checking a matrix product with random numbers",
+   "life": [
+    1942,
+    2016
+   ],
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "the-rule-as-a-matrix"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1980,
+   "ys": "1980",
+   "k": "physics",
+   "who": "<a href=\"https://www.colorado.edu/physics/thomas-degrand\" target=\"_blank\" rel=\"noopener\">Thomas DeGrand</a> and <a href=\"https://physics.arizona.edu/people/doug-toussaint\" target=\"_blank\" rel=\"noopener\">Doug Toussaint</a>",
+   "wp": "Thomas DeGrand and Doug Toussaint",
+   "what": "DeGrand and Toussaint counted the magnetic monopoles of lattice electromagnetism. They found them as cubes whose six face angles add up to a nonzero multiple of 2π, Each such cube marks the end of a Dirac string: the cube itself bounds, so it is a loose end of a whole-number count of flux, not a hole.",
+   "short": "DeGrand and Toussaint counted the magnetic monopoles of lattice electromagnetism.",
+   "life": null,
+   "links": "<a href=\"https://doi.org/10.1103/PhysRevD.22.2478\" target=\"_blank\" rel=\"noopener\">Paper</a>",
+   "in": [
+    "lattice-monopoles"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1980,
+   "ys": "1980",
+   "k": "computation",
+   "who": "<a href=\"https://mathgenealogy.org/id.php?id=64272\" target=\"_blank\" rel=\"noopener\">Jean-Claude Nédélec</a>",
+   "wp": "Jean-Claude Nédélec",
+   "what": "Nédélec introduced finite elements whose unknowns sit on edges and faces rather than points. Computed fields then keep the continuity across faces that Maxwell's equations require.",
+   "short": "Edge elements",
+   "life": null,
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "whitney-forms",
+    "computation"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1981,
+   "ys": "1981",
+   "k": "physics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Holger_Bech_Nielsen\" target=\"_blank\" rel=\"noopener\">Holger Bech Nielsen</a> (born 1941) and <a href=\"https://nrid.nii.ac.jp/nrid/1000040198536\" target=\"_blank\" rel=\"noopener\">Masao Ninomiya</a>",
+   "wp": "Holger Bech Nielsen and Masao Ninomiya",
+   "what": "Nielsen and Ninomiya proved that a local lattice fermion with ordinary chiral symmetry comes with equal numbers of left- and right-handed copies.",
+   "short": "No net handedness on a lattice",
+   "life": [
+    1941,
+    null
+   ],
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "lattices-and-lorentz"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1982,
+   "ys": "1982",
+   "k": "physics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/John_Archibald_Wheeler\" target=\"_blank\" rel=\"noopener\">John Wheeler</a> (1911–2008)",
+   "wp": "John Wheeler",
+   "what": "Wheeler's working paper Physics and Austerity: Law Without Law, from the University of Texas, proposed the boundary of a boundary as the austere root of field theory. The aim was to deduce as much physics as possible from as little as possible.",
+   "short": "Wheeler's working paper Physics and Austerity: Law Without Law, from the University of Texas, proposed the boundary of a boundary as the austere root of field theory.",
+   "life": [
+    1911,
+    2008
+   ],
+   "links": "<a href=\"https://openlibrary.org/books/OL43722958M\" target=\"_blank\" rel=\"noopener\">Physics and Austerity (Open Library)</a> · ",
+   "in": [
+    "wheelers-idea"
+   ],
+   "formula": "$$\\partial \\partial =0$$"
+  },
+  {
+   "y": 1982,
+   "ys": "1982",
+   "k": "physics",
+   "who": "Peter Becher, <a href=\"https://en.wikipedia.org/wiki/Hans_Joos\" target=\"_blank\" rel=\"noopener\">Hans Joos</a> (1926–2010) and <a href=\"https://math.ucsd.edu/people/profiles/jeffrey-rabin\" target=\"_blank\" rel=\"noopener\">Jeffrey M. Rabin</a>",
+   "wp": "Peter Becher, Hans Joos and Jeffrey M. Rabin",
+   "what": "Becher and Joos, and Rabin, put the Dirac–Kähler equation on a lattice, with the field on cells of every dimension and the derivative given by the boundary matrix.",
+   "short": "Lattice Dirac–Kähler fermions",
+   "life": [
+    1926,
+    2010
+   ],
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "the-dirackähler-field"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1982,
+   "ys": "1982",
+   "k": "physics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Edward_Witten\" target=\"_blank\" rel=\"noopener\">Edward Witten</a> (born 1951)",
+   "wp": "Edward Witten",
+   "what": "Witten read Morse theory and Hodge theory through supersymmetric quantum mechanics. The zero modes of a deformed Laplacian count holes, and the deformation pins them to critical points.",
+   "short": "Supersymmetry and topology",
+   "life": [
+    1951
+   ],
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "telling-the-modes-apart"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1982,
+   "ys": "1982",
+   "k": "physics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Paul_Ginsparg\" target=\"_blank\" rel=\"noopener\">Paul Ginsparg</a> (born 1955) and <a href=\"https://en.wikipedia.org/wiki/Kenneth_G._Wilson\" target=\"_blank\" rel=\"noopener\">Kenneth Wilson</a> (1936–2013)",
+   "wp": "Paul Ginsparg and Kenneth Wilson",
+   "what": "Ginsparg and Wilson found the relation a lattice Dirac operator must obey to keep a modified chiral symmetry.",
+   "short": "The Ginsparg–Wilson relation",
+   "life": null,
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "lattices-and-lorentz"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1983,
+   "ys": "1983",
+   "k": "mathematics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Gil_Kalai\" target=\"_blank\" rel=\"noopener\">Gil Kalai</a> (born 1955)",
+   "wp": "Gil Kalai",
+   "what": "Kalai counted the spanning trees of a simplicial complex and found that the torsion of their holes enters the count, extending Cayley's formula to higher dimensions.",
+   "short": "Torsion in spanning trees",
+   "life": [
+    1955
+   ],
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "zero-modes-count-rational-holes"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1983,
+   "ys": "1983",
+   "k": "physics",
+   "who": "<a href=\"https://www.stx.ox.ac.uk/node/747991\" target=\"_blank\" rel=\"noopener\">John Moussouris</a>",
+   "wp": "John Moussouris",
+   "what": "Moussouris proved Penrose's spin-geometry theorem: angles in large spin networks approach the angles of three-dimensional space.",
+   "short": "The spin-geometry theorem",
+   "life": null,
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "spin-networks"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1984,
+   "ys": "1984",
+   "k": "physics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Roger_Penrose\" target=\"_blank\" rel=\"noopener\">Roger Penrose</a> (born 1931) and <a href=\"https://en.wikipedia.org/wiki/Wolfgang_Rindler\" target=\"_blank\" rel=\"noopener\">Wolfgang Rindler</a> (1924–2019)",
+   "wp": "Roger Penrose and Wolfgang Rindler",
+   "what": "Penrose and Rindler's Spinors and Space-Time set out the two-spinor calculus of general relativity.",
+   "short": "Spinors and Space-Time",
+   "life": null,
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "two-component-spinors"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1985,
+   "ys": "1985",
+   "k": "other fields",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/David_Ellerman\" target=\"_blank\" rel=\"noopener\">David Ellerman</a> (born 1943)",
+   "wp": "David Ellerman",
+   "what": "Ellerman gave a mathematical account of double-entry bookkeeping. Each transaction is recorded once as a debit and once as a credit, so the books of a whole ledger always balance.",
+   "short": "Ellerman gave a mathematical account of double-entry bookkeeping.",
+   "life": [
+    1943
+   ],
+   "links": "<a href=\"https://www.ellerman.org/mathematics-of-double-entry/\" target=\"_blank\" rel=\"noopener\">Paper (scan)</a>",
+   "in": [
+    "double-entry-books"
+   ],
+   "formula": "$$\\textstyle\\sum\\text{debits}=\\sum\\text{credits}$$"
+  },
+  {
+   "y": 1985,
+   "ys": "1985",
+   "k": "mathematics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Mikhael_Gromov_%28mathematician%29\" target=\"_blank\" rel=\"noopener\">Mikhael Gromov</a> (born 1943)",
+   "wp": "Mikhael Gromov",
+   "what": "Gromov proved that no map preserving the symplectic form can squeeze a ball into a cylinder of smaller radius, however long the cylinder. It is a classical shadow of the uncertainty principle.",
+   "short": "Symplectic non-squeezing",
+   "life": [
+    1943
+   ],
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "gromovs-theorem"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1986,
+   "ys": "1986",
+   "k": "physics",
+   "who": "<a href=\"https://www.fau.edu/science/directory/miller/\" target=\"_blank\" rel=\"noopener\">Warner A. Miller</a>",
+   "wp": "Warner A. Miller",
+   "what": "Miller applied the boundary of a boundary principle to Regge's skeleton geometry, where spacetime is built from flat simplices.",
+   "short": "Miller applied the boundary of a boundary principle to Regge's skeleton geometry, where spacetime is built from flat simplices.",
+   "life": null,
+   "links": "<a href=\"https://doi.org/10.1007/BF01889378\" target=\"_blank\" rel=\"noopener\">Paper</a>",
+   "in": [
+    "gravity-in-summary"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1987,
+   "ys": "1987",
+   "k": "physics",
+   "who": "<a href=\"https://relativity.phy.olemiss.edu/~luca/\" target=\"_blank\" rel=\"noopener\">Luca Bombelli</a>, Joohan Lee, <a href=\"https://math.ucsd.edu/~dmeyer\" target=\"_blank\" rel=\"noopener\">David Meyer</a> and <a href=\"https://en.wikipedia.org/wiki/Rafael_Sorkin\" target=\"_blank\" rel=\"noopener\">Rafael Sorkin</a> (1945–2026)",
+   "wp": "Luca Bombelli, Joohan Lee, David Meyer and Rafael Sorkin",
+   "what": "Bombelli, Lee, Meyer and Sorkin proposed that spacetime is a causal set: a set of events ordered by which can affect which, with volume given by counting.",
+   "short": "Causal sets",
+   "life": [
+    1945,
+    2026
+   ],
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "order-plus-number"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1988,
+   "ys": "1988",
+   "k": "computation",
+   "who": "<a href=\"https://data.bnf.fr/12017118/alain_bossavit/\" target=\"_blank\" rel=\"noopener\">Alain Bossavit</a>",
+   "wp": "Alain Bossavit",
+   "what": "Bossavit brought Whitney forms to electromagnetic computation, as edge elements for finite element methods. Fields placed on edges and faces keep the structure of Maxwell's equations exactly.",
+   "short": "Bossavit brought Whitney forms to electromagnetic computation, as edge elements for finite element methods.",
+   "life": null,
+   "links": "",
+   "in": [
+    "whitney-forms",
+    "computation"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1988,
+   "ys": "1988",
+   "k": "physics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Michael_Atiyah\" target=\"_blank\" rel=\"noopener\">Michael Atiyah</a> (1929–2019)",
+   "wp": "Michael Atiyah",
+   "what": "Atiyah gave axioms for topological quantum field theory. Each closed shape gets a vector space, and each cobordism gets a linear map between them. A cobordism is a shape whose boundary is the incoming shape and the outgoing one.",
+   "short": "Atiyah gave axioms for topological quantum field theory.",
+   "life": [
+    1929,
+    2019
+   ],
+   "links": "<a href=\"https://en.wikipedia.org/wiki/Topological_quantum_field_theory\" target=\"_blank\" rel=\"noopener\">Topological quantum field theory</a>",
+   "in": [
+    "turaev-and-viro"
+   ],
+   "formula": "$$\\partial W=M_1-M_0$$"
+  },
+  {
+   "y": 1991,
+   "ys": "1991",
+   "k": "physics",
+   "who": "<a href=\"https://mathgenealogy.com/id.php?id=98778\" target=\"_blank\" rel=\"noopener\">Arkady Kheyfets</a> and <a href=\"https://www.fau.edu/science/directory/miller/\" target=\"_blank\" rel=\"noopener\">Warner A. Miller</a>",
+   "wp": "Arkady Kheyfets and Warner A. Miller",
+   "what": "Kheyfets and Miller carried the boundary of a boundary principle through electromagnetism, Yang–Mills theory, and general relativity. In each, it gives the field equations without sources and the conservation of the sources.",
+   "short": "Kheyfets and Miller carried the boundary of a boundary principle through electromagnetism, Yang–Mills theory, and general relativity.",
+   "life": null,
+   "links": "<a href=\"https://doi.org/10.1063/1.529519\" target=\"_blank\" rel=\"noopener\">Paper</a>",
+   "in": [
+    "gravity-in-summary"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1991,
+   "ys": "1991",
+   "k": "mathematics",
+   "who": "<a href=\"https://arxiv.org/abs/1802.09357\" target=\"_blank\" rel=\"noopener\">Udo Pachner</a> (1947–2002)",
+   "wp": "Udo Pachner",
+   "what": "Pachner showed that any two triangulations of the same piecewise-linear manifold are related by a finite sequence of local moves, now called Pachner moves.",
+   "short": "Moves between triangulations",
+   "life": [
+    1947,
+    2002
+   ],
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "turaev-and-viro"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1992,
+   "ys": "1992",
+   "k": "mathematics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Vladimir_Turaev\" target=\"_blank\" rel=\"noopener\">Vladimir Turaev</a> (born 1954) and <a href=\"https://en.wikipedia.org/wiki/Oleg_Viro\" target=\"_blank\" rel=\"noopener\">Oleg Viro</a> (born 1948)",
+   "wp": "Vladimir Turaev and Oleg Viro",
+   "what": "Turaev and Viro built a state sum on a triangulated 3-manifold, from quantum 6j symbols, whose value does not depend on the triangulation.",
+   "short": "A triangulation-independent state sum",
+   "life": null,
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "turaev-and-viro"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1993,
+   "ys": "1993",
+   "k": "computation",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Ulrich_Pinkall\" target=\"_blank\" rel=\"noopener\">Ulrich Pinkall</a> (born 1955) and <a href=\"https://www.mi.fu-berlin.de/en/math/groups/ag-geom/people/members/polthier.html\" target=\"_blank\" rel=\"noopener\">Konrad Polthier</a> (born 1961)",
+   "wp": "Ulrich Pinkall and Konrad Polthier",
+   "what": "Pinkall and Polthier derived the cotangent Laplacian for computing minimal surfaces on triangle meshes, the same weights MacNeal had found for networks.",
+   "short": "The cotangent Laplacian in geometry",
+   "life": [
+    1955,
+    null
+   ],
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "where-whitney-forms-meet-the-metric"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1995,
+   "ys": "1995",
+   "k": "physics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Carlo_Rovelli\" target=\"_blank\" rel=\"noopener\">Carlo Rovelli</a> (born 1956) and <a href=\"https://en.wikipedia.org/wiki/Lee_Smolin\" target=\"_blank\" rel=\"noopener\">Lee Smolin</a> (born 1955)",
+   "wp": "Carlo Rovelli and Lee Smolin",
+   "what": "Rovelli and Smolin showed that Penrose's spin networks are the states of loop quantum gravity, and computed the spectra of area and volume.",
+   "short": "Spin network states",
+   "life": null,
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "spin-networks"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1996,
+   "ys": "1996",
+   "k": "other fields",
+   "who": "<a href=\"https://ineteconomics.org/research/experts/pmalaney\" target=\"_blank\" rel=\"noopener\">Pia Malaney</a>",
+   "wp": "Pia Malaney",
+   "what": "Malaney gave a gauge-theoretic treatment of index numbers in economics. It began the geometric view of markets in which arbitrage is curvature.",
+   "short": "Malaney gave a gauge-theoretic treatment of index numbers in economics.",
+   "life": null,
+   "links": "",
+   "in": [
+    "markets"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1997,
+   "ys": "1997",
+   "k": "other fields",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Kirill_Ilinski\" target=\"_blank\" rel=\"noopener\">Kirill Ilinski</a>",
+   "wp": "Kirill Ilinski",
+   "what": "Ilinski developed a gauge theory of arbitrage. Exchange rates and interest rates form a connection, and an arbitrage is its curvature: a loop of trades that does not come back to where it started.",
+   "short": "Ilinski developed a gauge theory of arbitrage.",
+   "life": null,
+   "links": "<a href=\"https://arxiv.org/abs/hep-th/9710148\" target=\"_blank\" rel=\"noopener\">Paper</a>",
+   "in": [
+    "markets"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1997,
+   "ys": "1997",
+   "k": "computation",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Alexei_Kitaev\" target=\"_blank\" rel=\"noopener\">Alexei Kitaev</a> (born 1963)",
+   "wp": "Alexei Kitaev",
+   "what": "Kitaev introduced the toric code. It puts qubits on the edges of a torus and checks on its points and faces, and the protected logical qubits are the holes of the torus.",
+   "short": "Kitaev introduced the toric code.",
+   "life": [
+    1963
+   ],
+   "links": "<a href=\"https://arxiv.org/abs/quant-ph/9707021\" target=\"_blank\" rel=\"noopener\">Paper</a> · <a href=\"https://en.wikipedia.org/wiki/Toric_code\" target=\"_blank\" rel=\"noopener\">Toric code</a>",
+   "in": [
+    "quantum-codes"
+   ],
+   "formula": "$$H_ZH_X^{\\top}=0$$"
+  },
+  {
+   "y": 1998,
+   "ys": "1998",
+   "k": "physics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Jan_Ambj%C3%B8rn\" target=\"_blank\" rel=\"noopener\">Jan Ambjørn</a> (born 1951) and <a href=\"https://en.wikipedia.org/wiki/Renate_Loll\" target=\"_blank\" rel=\"noopener\">Renate Loll</a> (born 1962)",
+   "wp": "Jan Ambjørn and Renate Loll",
+   "what": "Ambjørn and Loll began causal dynamical triangulations: a sum over spacetimes built from simplices, each layered in time.",
+   "short": "Causal dynamical triangulations begin",
+   "life": null,
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "causal-dynamical-triangulations"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1998,
+   "ys": "1998",
+   "k": "mathematics",
+   "who": "<a href=\"https://mathgenealogy.com/id.php?id=26916\" target=\"_blank\" rel=\"noopener\">Robin Forman</a>",
+   "wp": "Robin Forman",
+   "what": "Forman's discrete Morse theory pairs cells of a complex so that the unpaired cells carry the holes, shrinking the boundary matrix without changing what it counts.",
+   "short": "Discrete Morse theory",
+   "life": null,
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "discrete-flows"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1998,
+   "ys": "1998",
+   "k": "physics",
+   "who": "<a href=\"https://physics.rutgers.edu/people/faculty-list/faculty-profile/neuberger-herbert\" target=\"_blank\" rel=\"noopener\">Herbert Neuberger</a>",
+   "wp": "Herbert Neuberger",
+   "what": "Neuberger's overlap operator gave lattice fermions an exact form of chiral symmetry.",
+   "short": "The overlap operator",
+   "life": null,
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "lattices-and-lorentz"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 1999,
+   "ys": "1999",
+   "k": "mathematics",
+   "who": "<a href=\"https://mathematics.ucsd.edu/people/profiles/justin-roberts\" target=\"_blank\" rel=\"noopener\">Justin Roberts</a>",
+   "wp": "Justin Roberts",
+   "what": "Roberts proved the Ponzano–Regge formula for large 6j symbols, using the geometry of the tetrahedron.",
+   "short": "Asymptotics of 6j symbols",
+   "life": null,
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "ponzano-and-regge"
+   ],
+   "formula": "",
+   "short_md": "Asymptotics of $6j$ symbols"
+  },
+  {
+   "y": 2001,
+   "ys": "2001",
+   "k": "computation",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Jerrold_E._Marsden\" target=\"_blank\" rel=\"noopener\">Jerrold E. Marsden</a> (1942–2010) and <a href=\"https://lagrange.mechse.illinois.edu\" target=\"_blank\" rel=\"noopener\">Matthew West</a>",
+   "wp": "Jerrold E. Marsden and Matthew West",
+   "what": "Marsden and West set out discrete mechanics, in which a discrete action gives integrators that keep momenta and the symplectic form exactly.",
+   "short": "Discrete mechanics and variational integrators",
+   "life": [
+    1942,
+    2010
+   ],
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "shape-and-symmetry"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 2002,
+   "ys": "2002",
+   "k": "computation",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Douglas_N._Arnold\" target=\"_blank\" rel=\"noopener\">Douglas N. Arnold</a> (born 1954) and <a href=\"https://en.wikipedia.org/wiki/Ragnar_Winther\" target=\"_blank\" rel=\"noopener\">Ragnar Winther</a> (born 1949)",
+   "wp": "Douglas N. Arnold and Ragnar Winther",
+   "what": "Arnold and Winther found the first stable mixed finite elements for elasticity, by building them on a complex whose consecutive maps compose to zero.",
+   "short": "Stable elements for elasticity",
+   "life": null,
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "computation"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 2003,
+   "ys": "2003",
+   "k": "computation",
+   "who": "<a href=\"https://math.illinois.edu/directory/profile/hirani\" target=\"_blank\" rel=\"noopener\">Anil Hirani</a>",
+   "wp": "Anil Hirani",
+   "what": "Hirani's thesis developed discrete exterior calculus. It builds the operators of exterior calculus from combinatorial operations on a simplicial complex, so that the derivative of a derivative is zero exactly.",
+   "short": "Hirani's thesis developed discrete exterior calculus.",
+   "life": null,
+   "links": "<a href=\"https://doi.org/10.7907/ZHY8-V329\" target=\"_blank\" rel=\"noopener\">Thesis</a> · <a href=\"https://en.wikipedia.org/wiki/Discrete_exterior_calculus\" target=\"_blank\" rel=\"noopener\">Discrete exterior calculus</a>",
+   "in": [
+    "the-hodge-star-discrete"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 2003,
+   "ys": "2003",
+   "k": "physics",
+   "who": "<a href=\"https://professorenkatalog.uni-koeln.de/person/show/1689\" target=\"_blank\" rel=\"noopener\">Friedrich W. Hehl</a> (born 1937) and <a href=\"https://mathnet.ru/eng/person21270\" target=\"_blank\" rel=\"noopener\">Yuri Obukhov</a>",
+   "wp": "Friedrich W. Hehl and Yuri Obukhov",
+   "what": "Hehl and Obukhov's Foundations of Classical Electrodynamics derived Maxwell's equations from the conservation of charge and of magnetic flux, adding the metric only at the end.",
+   "short": "Premetric electrodynamics",
+   "life": null,
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "maxwells-equations"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 2004,
+   "ys": "2004",
+   "k": "physics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Jan_Ambj%C3%B8rn\" target=\"_blank\" rel=\"noopener\">Jan Ambjørn</a> (born 1951), <a href=\"https://pau.krakow.pl/Rocznik_PAU/2021/Rocznik_2021_zmarli_Jurkiewicz.pdf\" target=\"_blank\" rel=\"noopener\">Jerzy Jurkiewicz</a> (1947–2021) and <a href=\"https://en.wikipedia.org/wiki/Renate_Loll\" target=\"_blank\" rel=\"noopener\">Renate Loll</a> (born 1962)",
+   "wp": "Jan Ambjørn, Jerzy Jurkiewicz and Renate Loll",
+   "what": "Ambjørn, Jurkiewicz, and Loll found that causal dynamical triangulations produce a world that looks four-dimensional at large scales.",
+   "short": "A four-dimensional world from causal triangulations",
+   "life": null,
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "causal-dynamical-triangulations"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 2004,
+   "ys": "2004",
+   "k": "computation",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Daniel_Spielman\" target=\"_blank\" rel=\"noopener\">Daniel Spielman</a> (born 1970) and <a href=\"https://en.wikipedia.org/wiki/Shang-Hua_Teng\" target=\"_blank\" rel=\"noopener\">Shang-Hua Teng</a> (born 1964)",
+   "wp": "Daniel Spielman and Shang-Hua Teng",
+   "what": "Equations in the Laplacian of any graph can be solved in time nearly proportional to its number of edges.",
+   "short": "Graph Laplacians solved in nearly linear time",
+   "life": null,
+   "links": "<a href=\"https://doi.org/10.1137/090771430\" target=\"_blank\" rel=\"noopener\">Later version</a> · <a href=\"#sources\">Sources</a>",
+   "in": [
+    "solving-a-large-circuit"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 2005,
+   "ys": "2005",
+   "k": "computation",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Georges_Gonthier\" target=\"_blank\" rel=\"noopener\">Georges Gonthier</a>",
+   "wp": "Georges Gonthier",
+   "what": "Gonthier finished a complete formal proof of the four-color theorem, including the part that earlier proofs had left to an unchecked computer search.",
+   "short": "The four-color theorem, checked by machine",
+   "life": null,
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "what-a-machine-check-is-worth"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 2006,
+   "ys": "2006",
+   "k": "computation",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Douglas_N._Arnold\" target=\"_blank\" rel=\"noopener\">Douglas Arnold</a> (born 1954), <a href=\"https://sites.math.rutgers.edu/~falk\" target=\"_blank\" rel=\"noopener\">Richard Falk</a> and <a href=\"https://en.wikipedia.org/wiki/Ragnar_Winther\" target=\"_blank\" rel=\"noopener\">Ragnar Winther</a> (born 1949)",
+   "wp": "Douglas Arnold, Richard Falk and Ragnar Winther",
+   "what": "Arnold, Falk, and Winther developed finite element exterior calculus. They showed that discretizations that keep the structure of the continuous equations are the stable ones.",
+   "short": "Arnold, Falk, and Winther developed finite element exterior calculus.",
+   "life": null,
+   "links": "<a href=\"https://doi.org/10.1017/S0962492906210018\" target=\"_blank\" rel=\"noopener\">Paper</a> · <a href=\"https://en.wikipedia.org/wiki/Finite_element_exterior_calculus\" target=\"_blank\" rel=\"noopener\">FEEC</a>",
+   "in": [
+    "computation"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 2007,
+   "ys": "2007",
+   "k": "computation",
+   "who": "<a href=\"https://www.pomona.edu/node/1859\" target=\"_blank\" rel=\"noopener\">Vin de Silva</a> and <a href=\"https://en.wikipedia.org/wiki/Robert_Ghrist\" target=\"_blank\" rel=\"noopener\">Robert Ghrist</a> (born 1969)",
+   "wp": "Vin de Silva and Robert Ghrist",
+   "what": "De Silva and Ghrist showed that sensors that know only which neighbors they can hear can still certify that they cover a whole region. They do it by computing holes.",
+   "short": "De Silva and Ghrist showed that sensors that know only which neighbors they can hear can still certify that they cover a whole region.",
+   "life": [
+    1969,
+    null
+   ],
+   "links": "<a href=\"https://doi.org/10.2140/agt.2007.7.339\" target=\"_blank\" rel=\"noopener\">Paper</a>",
+   "in": [
+    "neighboring-fields"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 2007,
+   "ys": "2007",
+   "k": "mathematics",
+   "who": "<a href=\"https://www.unige.ch/math/en/section/enseignants-et-chercheurs-2/david-cimasoni\" target=\"_blank\" rel=\"noopener\">David Cimasoni</a> (born 1975) and <a href=\"https://en.wikipedia.org/wiki/Nicolai_Reshetikhin\" target=\"_blank\" rel=\"noopener\">Nicolai Reshetikhin</a> (born 1958)",
+   "wp": "David Cimasoni and Nicolai Reshetikhin",
+   "what": "Cimasoni and Reshetikhin showed that the spin structures of a surface correspond to Kasteleyn orientations of a graph drawn on it, the sign choices used to count dimer coverings.",
+   "short": "Spin structures as Kasteleyn orientations",
+   "life": [
+    1958,
+    null
+   ],
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "combinatorial-stiefelwhitney-classes"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 2009,
+   "ys": "2009",
+   "k": "physics",
+   "who": "<a href=\"https://relativity.phy.olemiss.edu/~luca/\" target=\"_blank\" rel=\"noopener\">Luca Bombelli</a>, <a href=\"https://zbmath.org/authors/henson.joe\" target=\"_blank\" rel=\"noopener\">Joe Henson</a> and <a href=\"https://en.wikipedia.org/wiki/Rafael_Sorkin\" target=\"_blank\" rel=\"noopener\">Rafael Sorkin</a> (1945–2026)",
+   "wp": "Luca Bombelli, Joe Henson and Rafael Sorkin",
+   "what": "Bombelli, Henson and Sorkin showed that a causal set made by scattering points at random through spacetime picks out no frame, so discreteness need not break Lorentz symmetry.",
+   "short": "Discreteness without symmetry breaking",
+   "life": [
+    1945,
+    2026
+   ],
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "order-plus-number"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 2009,
+   "ys": "2009",
+   "k": "physics",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Maurice_de_Gosson\" target=\"_blank\" rel=\"noopener\">Maurice de Gosson</a> (born 1948)",
+   "wp": "Maurice de Gosson",
+   "what": "De Gosson argued that Gromov's non-squeezing theorem is a classical form of the uncertainty principle.",
+   "short": "The symplectic camel",
+   "life": [
+    1948,
+    null
+   ],
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "gromovs-theorem"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 2011,
+   "ys": "2011",
+   "k": "other fields",
+   "who": "Xiaoye Jiang, <a href=\"https://en.wikipedia.org/wiki/Lek-Heng_Lim\" target=\"_blank\" rel=\"noopener\">Lek-Heng Lim</a>, <a href=\"https://www.math.hkust.edu.hk/people/faculty/profile/yuany\" target=\"_blank\" rel=\"noopener\">Yuan Yao</a> and <a href=\"https://en.wikipedia.org/wiki/Yinyu_Ye\" target=\"_blank\" rel=\"noopener\">Yinyu Ye</a> (born 1948)",
+   "wp": "Xiaoye Jiang, Lek-Heng Lim, Yuan Yao and Yinyu Ye",
+   "what": "Jiang, Lim, Yao, and Ye introduced HodgeRank. It splits a set of pairwise comparisons into a consistent ranking and a circulating inconsistency, and the circulating part holds the Condorcet cycles of voting.",
+   "short": "Jiang, Lim, Yao, and Ye introduced HodgeRank.",
+   "life": null,
+   "links": "<a href=\"https://doi.org/10.1007/s10107-010-0419-x\" target=\"_blank\" rel=\"noopener\">Paper</a>",
+   "in": [
+    "ranking"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 2012,
+   "ys": "2012",
+   "k": "mathematics",
+   "who": "<a href=\"https://mathgenealogy.org/id.php?id=165948\" target=\"_blank\" rel=\"noopener\">Nathan Reff</a> and <a href=\"https://faculty.txst.edu/profile/1922566\" target=\"_blank\" rel=\"noopener\">Lucas Rusnak</a>",
+   "wp": "Nathan Reff and Lucas Rusnak",
+   "what": "Reff and Rusnak studied oriented hypergraphs, in which an edge can join any number of vertices with a sign at each, through their incidence matrices and Laplacians.",
+   "short": "Oriented hypergraphs and their incidence matrices",
+   "life": null,
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "cells-with-many-ends"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 2013,
+   "ys": "2013",
+   "k": "computation",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Leonardo_de_Moura\" target=\"_blank\" rel=\"noopener\">Leonardo de Moura</a>",
+   "wp": "Leonardo de Moura",
+   "what": "De Moura began the proof assistant Lean. The machine-checked core of this book is written in its fourth version.",
+   "short": "The proof assistant Lean",
+   "life": null,
+   "links": "<a href=\"https://en.wikipedia.org/wiki/Lean_(proof_assistant)\" target=\"_blank\" rel=\"noopener\">Lean</a> · <a href=\"#sources\">Sources</a>",
+   "in": [
+    "the-machine-checked-core",
+    "reading-the-lean-code"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 2014,
+   "ys": "2014",
+   "k": "computation",
+   "who": "<a href=\"https://en.wikipedia.org/wiki/Thomas_Callister_Hales\" target=\"_blank\" rel=\"noopener\">Thomas Hales</a> and coauthors",
+   "wp": "Thomas Hales and coauthors",
+   "what": "A formal proof that no packing of equal spheres is denser than the grocer’s pyramid, sixteen years after a proof that its referees could not be certain of.",
+   "short": "Kepler’s conjecture, checked by machine",
+   "life": null,
+   "links": "<a href=\"https://doi.org/10.1017/fmp.2017.1\" target=\"_blank\" rel=\"noopener\">Paper</a> · <a href=\"#sources\">Sources</a>",
+   "in": [
+    "what-a-machine-check-is-worth"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 2018,
+   "ys": "2018",
+   "k": "mathematics",
+   "who": "<a href=\"https://uvic.ca/science/math-statistics/people/home/faculty/budney_ryan.php\" target=\"_blank\" rel=\"noopener\">Ryan Budney</a>",
+   "wp": "Ryan Budney",
+   "what": "Budney described spin structures on a triangulated manifold combinatorially, in terms of the triangulation.",
+   "short": "Combinatorial spin structures",
+   "life": null,
+   "links": "<a href=\"#sources\">Sources</a>",
+   "in": [
+    "combinatorial-stiefelwhitney-classes"
+   ],
+   "formula": ""
+  },
+  {
+   "y": 2022,
+   "ys": "2022",
+   "k": "computation",
+   "who": "Ming Ding, Rasmus Kyng, Maximilian Probst Gutenberg and Peng Zhang",
+   "wp": "Ming Ding, Rasmus Kyng, Maximilian Probst Gutenberg and Peng Zhang",
+   "what": "Equations in the Laplacians of worlds with faces are as hard to solve as sparse linear equations of any kind. What makes graphs easy does not carry over one depth up.",
+   "short": "One depth up, Laplacians are as hard as any sparse system",
+   "life": null,
+   "links": "<a href=\"https://doi.org/10.4230/LIPIcs.ICALP.2022.53\" target=\"_blank\" rel=\"noopener\">Paper</a> · <a href=\"#sources\">Sources</a>",
+   "in": [
+    "solving-a-large-circuit"
+   ],
+   "formula": ""
+  }
+ ]
+}

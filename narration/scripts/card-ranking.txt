@@ -1,0 +1,4 @@
+Live figure: ranking three teams.
+
+Enter three margins of victory. The figure splits them into the part a ranking can explain, scores on the teams, and the part no ranking can: a circulation around the triangle.
+Press Try it to start.

@@ -1,0 +1,46 @@
+Forces in a bridge.
+
+A truss is a frame of straight bars pinned together at joints, as in a railway bridge or a roof.
+Make each joint a vertex and each bar an edge.
+
+What it means.
+Force is a flow of momentum.
+A load pressing down on a joint feeds downward momentum into it, the bars carry it along, and the supports pass it to the ground.
+So each bar carries a current {J}, as a wire does, but the current is an arrow and not a number: the momentum that passes along the bar each second.
+At a joint at rest nothing piles up, so with {s} the forces applied from outside,
+
+{D} one {J} plus {s} equals 0.
+
+This is the current law of Circuits again, once for each direction in space.
+
+What the rule gives.
+Add the equation over all the joints.
+Every bar arrives at one joint and leaves another, so the bars cancel, {D} zero {D} one equals 0, and what is left is {D} zero times {s} equals 0: the outside forces must add to zero, however the bridge is built.
+
+What it does not give.
+A pinned bar can only push or pull along its own length, so {J} on each bar must point along the bar.
+That takes the directions of the bars, which are geometry.
+With it, the outside forces also balance as turning forces, because a force along a bar has the same turning effect at either end.
+
+A small world that shows it.
+Three joints, {v} zero at 0, 0, {v} one at 2, 0 and {v} two at 1, 1, joined by three bars.
+A load of 2 presses down at {v} two, and the supports push up with 1 at {v} zero and 1 at {v} one.
+The momentum currents are
+
+{J} of {e} zero-one, equals minus 1, 0, {J} of {e} one-two, equals minus 1, 1, {J} of {e} zero-two, equals 1, 1.
+
+At {v} two, {J} of {e} one-two plus {J} of {e} zero-two, equals 0, 2, which cancels the load 0, minus 2; the other two joints balance the same way.
+The sloping bars push outward with a force of the square root of 2 each, and the bottom bar holds the feet together with a pull of 1.
+
+Figure 23. Left: a truss of three bars under a load of 2.
+
+James Clerk Maxwell drew the forces in a frame this way in 1864, as a second figure in which each joint becomes a polygon.
+The polygon closes because the forces at the joint add to zero.
+For a frame drawn flat without crossings, the second figure has the shape of the dual world of Chapter 11: joints become faces, and the regions between the bars become corners.
+
+How to compute it.
+Give each bar one unknown, the strength of its push or pull, and write two balance equations at each joint, or three in space.
+Solve the linear system.
+In the plane, a triangle has three unknowns and six equations, of which three say only that the outside forces balance.
+
+In standard terms: an equilibrium stress, and Maxwell's reciprocal figure; Zoe Cooperband, Robert Ghrist, and Jakob Hansen (2023) state both as the homology of a cosheaf, whose values on a bar are multiples of its direction.

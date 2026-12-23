@@ -1,0 +1,23 @@
+Discrete flows.
+
+Robin Forman gave a discrete form of the Poincare Hopf theorem in 1998, and it needs no surface and no smoothness, only a grading.
+A discrete flow pairs some cells with cells one depth up in their coboundary, each cell in at most one pair, with no closed paths of pairs.
+Each pair must be joined by an entry plus or minus 1 of {D}: in a simplicial world every entry is, and in a general world only such pairs can be cancelled.
+The unpaired cells are critical.
+The alternating count of the critical cells equals the Euler count.
+
+A small world that shows it.
+In the hollow triangle, pair the empty cell with {v} zero, {v} one with {e} zero-one, and {v} two with {e} one-two.
+Only {e} zero-two is unpaired: one critical cell of depth 1.
+The reduced Euler count is minus 1 plus 3 minus 3 equals minus 1, and the critical count is minus 1.
+
+How to compute it.
+Choose the pairs greedily, cell by cell, checking for closed paths.
+The fewer critical cells remain, the closer their count comes to the Betti numbers themselves.
+
+Beyond grading.
+Cancelling a pair joined by an entry plus or minus 1 is a change of cells that whole numbers can undo, the same move as the pairs of Chapter 4.
+For any based chain complex, not only one that comes from cells, this is algebraic discrete Morse theory, of Manoj Chari (2000), Dmitry Kozlov (2005), Emil Sköldberg (2006), and Michael Jöllenbeck and Volkmar Welker (2009).
+The cancellation step itself uses no grading at all, so it applies to every world of Chapter 4; what the grading adds is the alternating count.
+
+In standard terms: discrete Morse theory (Forman 1998) and its algebraic form; the weak Morse inequalities.

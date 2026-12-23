@@ -1,0 +1,27 @@
+The silent choice.
+
+Chapter 9 kept values and chains apart.
+A value measures; a chain is measured.
+The coboundary {D} transpose acts on values, and nothing more was needed.
+
+Much of physics, and much of the literature on discrete models, lets {D} and {D} transpose act on the same vectors.
+It multiplies {D} by {D} transpose and studies the result.
+That is a choice, and this chapter makes it visible.
+
+To let {D} transpose act on chains, a chain must be turned into a value.
+The simplest way is to give every cell the value equal to its coefficient: a chain {c} becomes the value phi with phi of sigma equals {c} sub sigma.
+That choice says that every cell has size 1: every edge the same length, every face the same area.
+
+It is exactly the step that raising and lowering an index makes in physics.
+In flat space with Cartesian coordinates, a vector's components and its covector's components are the same numbers, and the difference is easy to forget.
+The identity matrix is quietly playing the part of the metric.
+In curved space, or in other coordinates, the metric is not the identity, and forgetting it gives wrong answers.
+
+A small world that shows it.
+In the hollow triangle, make one edge twice the size of the others.
+One eigenvalue of the Laplacian moves, and the number of zeros stays at one, the loop; the Laplacian at every depth works it out.
+
+So everything in this chapter depends on a choice of sizes for the cells.
+The number of holes does not, and the chapter shows why.
+
+In standard terms: identifying {C} sub {k} with {C} to the {k} through the cell basis is choosing the inner product in which the cells are orthonormal.

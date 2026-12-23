@@ -1,0 +1,51 @@
+Numbers of particles.
+
+A table on the page. 8 laws follow.
+Baryon number. By symmetry: a common phase for all quarks. Nobody put it into the Standard Model; its most general renormalizable form has it anyway. By the identity: no. How far it holds: never seen to fail: a proton takes longer than 2.4 times 10 to the 34th years to decay to a positron and a neutral pion, if it ever does (Super-Kamiokande, 2020). The Standard Model itself breaks it, by a quantum effect too rare to see ('t Hooft, 1976).
+Lepton number. By symmetry: a common phase for all leptons, also not put in. By the identity: no. How far it holds: never seen to fail. The same quantum effect breaks it, and it would fail if neutrinos are their own antiparticles.
+Electron, muon, and tau number. By symmetry: a separate phase for each family of leptons, if neutrinos have no mass. By the identity: no. How far it holds: fail: neutrinos change family in flight (Super-Kamiokande, 1998; SNO, 2002).
+Baryon number minus lepton number. By symmetry: the two phases together. By the identity: no. How far it holds: no gauge field of the Standard Model breaks it. Gravity may.
+Strangeness, charm, and the other flavors. By symmetry: a separate phase for each kind of quark. By the identity: no. How far it holds: conserved by the strong and electromagnetic forces, changed by the weak force.
+Isospin. By symmetry: rotating up quarks into down quarks. By the identity: no. How far it holds: approximate: the two differ a little in mass, and they differ in charge.
+Whether the number of fermions is even or odd. By symmetry: a full turn, which multiplies the state by minus 1 when the number is odd (A full turn is not nothing). By the identity: no. How far it holds: exact (Wick, Wightman, and Wigner, 1952).
+Probability. By symmetry: a constant phase for the wave function. By the identity: no. How far it holds: exact for a closed system in quantum mechanics.
+
+Every row of this table says no.
+The first six are conserved, where they are, because the laws happen to contain nothing that changes them.
+The symmetry in the second column restates that, and does not explain it.
+The best account of them is the fourth way: read them off the list of what happens.
+
+A small world that shows it.
+Take nine kinds of particle and six reactions that are seen in the laboratory:
+
+The formula is shown on the page.
+
+Make each kind of particle a row and each reaction a column, with minus 1 for a particle used up and plus 1 for one made.
+An antiparticle counts as minus its particle, as an antivertex does.
+That is one more boundary matrix, whose cells have many ends:
+
+The matrix is shown on the page.
+
+A conserved number is a value on the particles that no reaction changes: a row vector {y} with {y} {S} equals 0.
+The matrix has nine rows and rank 5, so there are 9 minus 5 equals 4 independent conserved numbers.
+They are these:
+
+A table on the page gives the four: electric charge, baryon number, electron number, muon number.
+
+Nobody told the matrix about charge or baryons.
+Four numbers are what the six reactions leave alone.
+
+Now let more happen.
+Add the change of an electron neutrino into a muon neutrino, which is seen.
+The rank goes up to 6 and three numbers are left: electric charge, baryon number, and the sum of the two lepton numbers.
+Add the decay of a proton to a positron and a neutral pion, which has been looked for and not seen, and two are left: electric charge, and baryon number minus lepton number.
+Allowing more to happen can only lower the count.
+Electric charge outlasts every reaction in this example, and it is the one of the four that the identity stands behind.
+
+How to compute it.
+Reduce {S} by rows, keeping a record of the steps.
+Each row that becomes zero records a combination of particles that no reaction changes, and together these are a basis of the null space of {S} transpose.
+In chemistry the same computation finds the conserved totals of a set of reactions, the elements among them.
+Many different sets of conserved numbers fit the same reactions; Oliver Schulte asked in 2008 what singles out the ones that physicists chose.
+
+In standard terms: the conserved charges are the left null space of the stoichiometric matrix.

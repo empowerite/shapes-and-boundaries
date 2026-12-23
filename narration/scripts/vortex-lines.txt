@@ -1,0 +1,15 @@
+Vortex lines.
+
+The vorticity of a fluid is the curl of its velocity, so its divergence is zero.
+
+In 1858 Hermann von Helmholtz showed that a vortex line cannot end inside the fluid: it closes on itself or runs to the boundary.
+That part holds in any fluid, viscous or not, because vorticity is a curl: it is the identity, read on the velocity field.
+His second result, that vortex lines move with the fluid, needs an ideal fluid, one with no viscosity.
+Smoke rings are the visible case.
+
+On a world.
+Put the velocity's circulation on edges.
+Its coboundary, the circulation around each face, is the vorticity flux through that face.
+The coboundary of that, the net vorticity out of each solid, is zero identically.
+
+In standard terms: {d} of {d} {u} equals 0 for the velocity 1-form {u}; Kelvin's circulation theorem for the second result.

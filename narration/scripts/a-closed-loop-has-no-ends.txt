@@ -1,0 +1,20 @@
+A closed loop has no ends.
+
+Draw a region on a sheet of paper and walk around its edge, keeping the region on your left.
+The walk has a direction, and it never ends: every point you arrive at, you also leave.
+
+This works in other dimensions, too.
+The surface of a ball is a sphere, and a sphere has no edge at all.
+
+So the edge of a region is a loop, and a loop has no edge.
+The surface of a solid is closed, and a closed surface has no edge.
+In short, the boundary of a boundary is zero.
+
+That simple observation has profound implications.
+It holds exactly, and much of physics is about what flows along edges or across surfaces.
+A current that enters a region must leave it somewhere.
+A field line that enters a closed surface must leave it.
+A debit in one account is a credit in another.
+Each of these is the boundary of a boundary, applied to a different kind of thing.
+
+The rest of this chapter writes the identity with whole numbers and signs, starting with the smallest example.

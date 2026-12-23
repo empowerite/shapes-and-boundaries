@@ -1,0 +1,18 @@
+Homotopy invariance.
+
+Homotopic maps send every hole to the same hole.
+Chapter 4 proved it in one line: for a cycle {z}, Phi {z} minus Psi {z} equals {D} prime of {H} {z}, a boundary.
+With depth, it says more: each hole keeps its depth, and the two maps agree depth by depth.
+
+A small world that shows it.
+In the filled triangle, the identity is homotopic to Pi, and Pi sends every cycle among the vertices and edges to a multiple of {v} zero minus {v} zero equals 0.
+So the identity does too, up to boundaries: every cycle of the filled triangle bounds, and the filled triangle has no holes.
+
+Continuous deformation is the source of this in topology.
+Two maps that can be deformed into each other are homotopic, and a deformation between maps of cell complexes can be replaced by a chain homotopy built from cells that already exist.
+That step, the cellular approximation theorem, is a theorem of topology, not of counting, and this book quotes it rather than proves it.
+
+The cone is the special case in which the whole world is deformed to its apex.
+That is why it has no holes.
+
+In topology this is the statement that homotopic maps act the same way on holes.

@@ -1,0 +1,31 @@
+Closed and exact values.
+
+The identity has a mirror image for values.
+Since D squared equals zero, also
+
+{D} transpose squared equals {D} squared transpose equals 0.
+
+The coboundary of a coboundary is zero.
+Read in the old language: the curl of a gradient is zero, and the divergence of a curl is zero.
+
+A value with zero coboundary is closed.
+Chapter 1 used the same word for chains, where a closed chain is a cycle; for values it means zero coboundary, and the context always says which is meant.
+A value that is the coboundary of something is exact.
+Every exact value is closed.
+The question that defines a hole, read on values, is the converse: is every closed value exact?
+
+A small world that shows it.
+In the filled triangle, the value omega equals 1, 0, 0 on the edges, 1 on {e} zero-one and 0 elsewhere, has coboundary the pairing of omega with the boundary of {f} zero-one-two equals 1 on the face.
+It is not closed.
+
+In the hollow triangle, with no face, every value on edges is closed.
+The value omega equals 1, 0, 0 is closed, and it is not exact.
+An exact value {D} transpose psi gives the loop the pairing of {D} transpose psi with ell equals the pairing of psi with the boundary of ell equals 0, by Stokes.
+But the pairing of omega with ell equals 1.
+
+How to compute it.
+To test whether a value is closed, take its coboundary and look for anything that is not zero.
+To test whether it is exact, try to build the potential.
+On edges that is a walk, given in the section on potentials below; at other depths, solve {D} transpose psi equals omega.
+
+In standard terms: closed forms, {d} omega equals 0, and exact forms, omega equals {d} psi.

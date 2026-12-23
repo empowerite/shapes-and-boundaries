@@ -1,0 +1,14 @@
+A full turn is not nothing.
+
+Hold a cup on your flat palm and turn your hand a full turn under your arm, keeping the cup level.
+Your arm ends twisted.
+Keep turning the same way, a second full turn over your head, and your arm comes back untwisted.
+
+What it means.
+In the space of rotations, a single full turn is a loop that cannot be shrunk to nothing, and two full turns is a loop that can.
+The space of rotations of ordinary space is the three-dimensional projective space of Chapter 10's projective plane, one dimension up, and its loops have exactly the torsion of order 2 met in Chapter 8.
+
+A spinor is an object that remembers which of the two kinds of loop it has been carried around: it changes sign after one turn and returns after two.
+Mathematically, spinors are acted on by the group {S} {U} two, which covers the rotations twice.
+
+In standard terms: pi one of {S} {O} three equals the integers modulo two, and {S} {U} two to {S} {O} three is the double cover; the plate or cup trick, often credited to Feynman, and its relative, Dirac's belt or string trick.

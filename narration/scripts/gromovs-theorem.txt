@@ -1,0 +1,13 @@
+Gromov's theorem.
+
+Mikhail Gromov's non-squeezing theorem of 1985 says that a Hamiltonian motion cannot carry a ball of radius {R} into a cylinder of radius {r} is less than {R} built on one conjugate pair {q} sub {j}, {p} sub {j}.
+A map that only preserves volume could.
+So the shadow of the ball on each conjugate plane can never shrink below its starting area, pi {R} squared.
+Its shadow on a plane of two positions, which are not conjugate, can shrink to almost nothing.
+
+The result is known as the principle of the symplectic camel.
+It contains no scale: it holds for balls of every radius, and Planck's constant appears nowhere in it.
+Maurice de Gosson has argued since 2009 that it is a classical shadow of the uncertainty principle, and has derived from it a classical form of the Robertson Schrödinger relations once a scale is put in by hand.
+That is his interpretation, not part of the theorem.
+
+In standard terms: symplectic non-squeezing, and symplectic capacities.

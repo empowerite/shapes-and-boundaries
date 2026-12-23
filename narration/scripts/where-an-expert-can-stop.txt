@@ -1,0 +1,20 @@
+Where an expert can stop.
+
+A reader who knows algebraic topology can now place the book's objects exactly.
+
+A world is a finite, based, free differential module over the integers, with a distinguished cell the empty cell.
+The cells are the basis.
+The boundary matrix {D} is the differential written in that basis, and D squared equals zero is the boundary squared is zero.
+Chapter 4 works with nothing more.
+
+Two assumptions follow in Chapter 5, and the book is explicit about where each is used.
+Order asks that the cells can be listed so that {D} is strictly upper triangular; these are exactly the worlds built by attaching cells one at a time.
+Grading asks for a degree on each cell, with each cell's boundary one degree below it.
+With both, and the empty cell in degree minus 1, a world is a finite, based free chain complex over the integers, the object of algebraic topology; it is augmented in the standard sense when, in addition, every cell of degree 0 has boundary exactly the empty cell, as a vertex does. A graded world may also have cells of degree 0 with boundary 0, or {k} the empty cell, and the census of Chapter 7 finds them.
+
+Not every such complex comes from a space.
+The four-ended cell is the first example.
+
+The rest of the book uses standard names alongside its own wherever both exist: chain, cycle, boundary, homology, Betti number, torsion, cochain, cohomology.
+Its own words are few: world, depth, attaching, antivertex, parallel and lens for chains with one boundary and a cell between them, value for a cochain, and size for the weight a metric gives a cell.
+Each is used only where no standard word says the same thing as plainly.

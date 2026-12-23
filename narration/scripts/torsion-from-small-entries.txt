@@ -1,0 +1,24 @@
+Torsion from small entries.
+
+Torsion does not need large entries.
+
+A small world that shows it.
+Take four cells: the empty cell, a cell {u} with zero boundary, and two cells {x} and {y} with
+
+the boundary of {x} equals minus the empty cell minus {u}, the boundary of {y} equals minus the empty cell plus {u}.
+
+Both are allowed: the boundary of the boundary of {x} equals 0 and the boundary of the boundary of {y} equals 0, since the boundary of the empty cell equals the boundary of {u} equals 0.
+Their difference has boundary the boundary of {y} minus {x} equals 2 u.
+Their sum has boundary minus 2 the empty cell.
+So twice {u} is a boundary, while {u} itself is not: every boundary is a combination of minus the empty cell minus {u} and minus the empty cell plus {u}, and no whole-number combination of those gives {u} alone.
+A hole of order 2, with every entry of {D} equal to minus 1, 0, or 1.
+
+The trick is that two cells share the same pair of boundary pieces with different signs, so that their difference doubles one piece.
+This world is not graded: {x} and {y} reach down to the empty cell and to {u} at once.
+The first graded world with torsion has five cells, and it uses the same trick one depth up.
+
+The face wrapped twice gets its torsion from entries equal to 2.
+The same shape cut into triangles, as in Chapter 10, gets the same torsion from entries plus or minus 1, spread over more cells.
+Torsion is a property of the world, not of its entries.
+
+In standard terms: torsion in homology arises whenever the Smith normal form of a boundary map has an invariant factor greater than 1, whatever the size of the original entries.

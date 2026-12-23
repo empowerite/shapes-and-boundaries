@@ -1,0 +1,8 @@
+Networks and ledgers.
+
+A table on the page. 5 laws follow.
+Current at a junction. By symmetry: the phase behind electric charge. By the identity: alone. A current made of loops has no boundary, {D} {J} equals 0 (Currents in a circuit). How far it holds: steady currents.
+Power in a circuit. By symmetry: none. By the identity: alone. Voltages are {D} transpose {V} and currents satisfy {D} {J} equals 0, so the pairing of {D} transpose {V} with {J} equals the pairing of {V} with {D} {J} equals 0 (Tellegen, 1952). How far it holds: any circuit that obeys Kirchhoff's two laws, whatever its parts do.
+Momentum at a vertex of a Feynman diagram. By symmetry: translation in space and time. By the identity: no. How far it holds: exact (Feynman diagrams).
+Atoms of each element in a chemical reaction. By symmetry: none used. By the identity: alone. A molecule is made of atoms and a reaction is made of molecules, and the two tables multiply to zero, {A} {S} equals 0 (Reactions). How far it holds: in chemistry. A nuclear reaction changes the elements.
+The total of a ledger. By symmetry: none. By the identity: alone. Each entry has two ends, which cancel (Double-entry books). How far it holds: exact.

@@ -1,0 +1,33 @@
+Heat and waves.
+
+The Laplacian drives the two simplest equations of change.
+
+Heat.
+A temperature {u} on the vertices spreads as du over dt equals minus {L} {u}.
+Each mode with eigenvalue lambda decays like {e} to the minus lambda {t}.
+Zero modes do not decay: in a connected world, the constant temperature is the one state that heat flow leaves alone.
+
+Waves.
+A displacement {u} on the vertices vibrates as {d} squared {u} over dt squared equals minus {L} {u}.
+Each mode with eigenvalue lambda oscillates with angular frequency the square root of lambda.
+
+A small world that shows it.
+In the triangle with unit conductances, the nonzero eigenvalues are 3 and 3, so every non-constant temperature decays at rate 3, and every vibration has frequency the square root of 3.
+With one conductance doubled, the rates split into 3 and 5.
+
+How to compute it.
+Take small steps in time.
+For heat, replace {u} by {u} minus {h} {L} {u}, again and again.
+Each step multiplies a mode of eigenvalue lambda by 1 minus {h} lambda, so {h} must be less than 2 over lambda for the largest eigenvalue; otherwise the fastest mode grows instead of fading.
+In the triangle, lambda equals 3, and {h} must be less than two thirds.
+Start with one unit of heat at {v} zero.
+With {h} equals 1 over 4, the first step gives one half, 1 over 4, 1 over 4 and the second 3 over 8, 5 over 16, 5 over 16, on the way to one third everywhere.
+With {h} equals 0.7, the first gives minus 0.4, 0.7, 0.7 and the second 1.14, minus 0.07, minus 0.07, and the swings get wider without end.
+The largest eigenvalue is never more than twice the largest total conductance at a vertex, so a safe step can be chosen without finding it.
+
+For waves, keep the last two states, and replace the older one by 2 u minus {u} old minus {h} squared {L} {u}.
+The limit is then {h} is less than 2 over the square root of lambda, which on a grid is the condition of Courant, Friedrichs, and Lewy in Chapter 18.
+
+On edges, the same equations with Delta in place of {L} give the discrete wave equation for the electromagnetic potential, as on Yee's grid.
+
+How much of a shape its vibrations reveal is Mark Kac's question of hearing the shape of a drum.

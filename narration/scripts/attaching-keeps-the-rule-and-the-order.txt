@@ -1,0 +1,24 @@
+Attaching keeps the rule and the order.
+
+Attaching never breaks a world.
+
+Why the rule holds.
+Expand the square of the new matrix:
+
+{D} plus {z} {e} sub {q} transpose squared equals {D} squared plus {D} {z} {e} sub {q} transpose plus {z} {e} sub {q} transpose {D} plus {z} {e} sub {q} transpose {z} {e} sub {q} transpose.
+
+The first term is zero because {D} was a world.
+The second is zero because {D} {z} equals 0.
+The third is zero because row {q} of {D} is zero, so {e} sub {q} transpose {D} equals 0.
+The fourth is zero because {e} sub {q} transpose {z} equals {z} sub {q} equals 0.
+This is also the proof that Chapter 20 goes through line by line, in a form that a machine has checked.
+
+Why the order holds.
+No cell had {q} in its boundary, so no arrow pointed to {q}.
+The new arrows all leave {q}, and a closed path would need one to return.
+
+Detaching undoes an attachment, as long as no cell has since taken {q} into its boundary.
+The same three conditions hold for minus {z}, so detaching also keeps the rule.
+So a world comes apart from the top down, in the reverse of the order it was built.
+
+In standard terms: attaching a cell is an elementary extension of a chain complex.

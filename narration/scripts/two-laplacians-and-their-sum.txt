@@ -1,0 +1,21 @@
+Two Laplacians and their sum.
+
+Delta is the sum of two pieces, and each has a meaning.
+
+{D} {D} transpose couples cells through what they help bound.
+On vertices it is the graph Laplacian: two vertices are linked when they are the two ends of an edge.
+With a conductance on each edge it is the matrix of a circuit.
+In diffusion it sets how fast heat flows from warm vertices to cool ones.
+
+{D} transpose {D} couples cells through their own boundaries.
+On edges, two edges are linked when they share an end.
+On vertices, it is all ones, because every two vertices share the empty cell in their boundaries.
+
+The sum couples cells both ways.
+On edges, it is the operator in the discrete wave equation for the electromagnetic potential: {D} transpose {D} carries the gradient part and {D} {D} transpose the curl part.
+
+A small world that shows it.
+For the hollow triangle, all seven cells, Delta has eigenvalues 0 once and 3 six times.
+For the filled triangle, eight cells, it has 3 eight times, and no zero.
+
+In standard terms: the up and down Laplacians, {L} up equals partial sub {k} plus one partial sub {k} plus one star and {L} down equals partial sub {k} star partial sub {k}.

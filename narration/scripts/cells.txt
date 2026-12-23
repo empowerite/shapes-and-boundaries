@@ -1,0 +1,50 @@
+Cells.
+
+The shapes of Part I are built from pieces: vertices, edges, faces, and solids.
+Call each piece a cell.
+
+A world is a finite set of cells together with a boundary for each cell.
+The boundary of a cell is a chain: a sum of cells with whole-number coefficients, such as {v} one minus {v} zero, or {e} zero-one plus {e} one-two minus {e} zero-two, or 2 {e} zero-one.
+The boundary of a chain is the same sum of the boundaries of its cells.
+One assumption ties it together: the boundary of every boundary is zero.
+
+Cells get names from one rule, used throughout.
+
+- Vertices are {v} zero, {v} one, {v} two, and so on.
+- An edge from {v} sub {i} to {v} sub {j} is {e} sub {i} {j}.
+- A face is {f} and a solid is {s}, each indexed by the vertices its boundary touches, as in {f} zero-one-two and {s} zero-one-two-three.
+- A second cell with the same name gets a prime, as in {e} zero-one and {e} prime zero-one.
+- Any other cell, one that is not a vertex, an edge, a face, or a solid, is {x}, and a second one {y}; a cell that would break the rule is also called {x} where it first appears.
+
+The names carry no meaning beyond convenience.
+Renaming the cells changes nothing about a world, as Chapter 7 shows.
+
+A small world.
+The filled triangle has eight cells: the empty cell, three vertices, three edges, and one face.
+
+A table on the page.
+The empty cell, with boundary 0.
+Vertex: {v} zero, {v} one, {v} two, with boundary the empty cell.
+Edge: {e} zero-one, with boundary {v} one minus {v} zero.
+Edge: {e} one-two, with boundary {v} two minus {v} one.
+Edge: {e} zero-two, with boundary {v} two minus {v} zero.
+Face: {f} zero-one-two, with boundary {e} zero-one plus {e} one-two minus {e} zero-two.
+
+That table is the whole world.
+
+Fill a tetrahedron instead, and a fourth kind of cell appears.
+Its sixteen cells are the empty cell, four vertices, six edges, four faces, and one solid; each row below stands for all the cells of its kind.
+
+A table on the page.
+The empty cell, with boundary 0.
+Vertex: {v} zero, {v} one, {v} two, {v} three, with boundary the empty cell.
+Edge: {e} sub {i} {j}, for {i} is less than {j}, with boundary {v} sub {j} minus {v} sub {i}.
+Face: {f} sub {i} {j} {k}, for {i} is less than {j} is less than {k}, with boundary {e} sub {j} {k} minus {e} sub {i} {k} plus {e} sub {i} {j}.
+Solid: {s} zero-one-two-three, with boundary {f} one-two-three minus {f} zero-two-three plus {f} zero-one-three minus {f} zero-one-two.
+Nothing else is assumed: no positions, no lengths, no angles.
+
+Nothing in the definition says what kind of piece a cell is, either.
+Vertex, edge, and face are names borrowed from shapes for the examples.
+Depth and dimension come later, in Chapter 5, as assumptions added on top, and Chapter 4 shows how much the rule gives before them.
+
+In standard terms: a world is a chain complex, the cells are its basis, and chains are its elements.

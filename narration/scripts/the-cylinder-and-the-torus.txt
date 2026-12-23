@@ -1,0 +1,25 @@
+The cylinder and the torus.
+
+Glue only one pair of opposite sides, top to bottom with arrows matching.
+The square rolls into a cylinder: a tube with two circles as its edges.
+The other two sides stay unglued and form those two circles.
+It is also a cylinder in the sense of Chapter 6: that of the identity map of a circle.
+
+Now glue the circles too, end to end with arrows matching.
+The tube closes into a torus, the surface of a doughnut.
+
+A small world that shows it.
+
+A table on the page.
+surface, cylinder; vertices, 2; edges, 3; faces, 1; holes of depth 1, 1; holes of depth 2, none.
+surface, torus; vertices, 1; edges, 2; faces, 1; holes of depth 1, 2; holes of depth 2, 1.
+
+The cylinder's one hole is the loop around the tube.
+The torus has two independent loops, around the tube and around the hole of the doughnut, and one closed surface, itself.
+
+How to compute it.
+Write {D} one from where each edge's ends were glued, and {D} two from the gluing word.
+For the torus, {D} one equals 0, since both edges start and end at {v} zero, and {D} two equals 0, since each side appears once forward and once backward.
+So every edge is a cycle, nothing bounds anything, and the holes are two in depth 1 and one in depth 2.
+
+In physics the torus is the shape of periodic boundary conditions.

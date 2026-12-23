@@ -1,0 +1,24 @@
+Chain homotopy.
+
+Two maps are homotopic, as in Chapter 4, when some matrix {H} satisfies {D} prime {H} plus {H} {D} equals Phi minus Psi.
+In a graded world, {H} is also asked to send each cell of the first world to a chain one depth higher in the second.
+It uses the cells the second world already has; nothing new is built.
+
+A small world that shows it.
+In the filled triangle, the identity and the map Pi of the last section are homotopic.
+Take {H} to be the cone from {v} zero:
+
+{H} {v} one equals {e} zero-one, {H} {v} two equals {e} zero-two, {H} {e} one-two equals {f} zero-one-two.
+
+and zero on every other cell.
+On {v} one: the boundary of {H} {v} one plus {H} of the boundary of {v} one, equals {v} one minus {v} zero plus {H} the empty cell equals {v} one minus {v} zero, which is {v} one minus Pi {v} one.
+On {e} one-two: the boundary of {f} zero-one-two plus {H} of {v} two minus {v} one, equals {e} zero-one plus {e} one-two minus {e} zero-two, plus {e} zero-two minus {e} zero-one equals {e} one-two, which is {e} one-two minus Pi {e} one-two.
+On the face: 0 plus {H} of {e} zero-one plus {e} one-two minus {e} zero-two equals {f} zero-one-two, which is {f} zero-one-two minus Pi {f} zero-one-two.
+The remaining cells check the same way, and a machine check confirms {D} {H} plus {H} {D} equals 1 minus Pi as matrices.
+
+The cone of the earlier section is the same thing on a larger scale: the boundary of kappa plus kappa the boundary map equals 1 says that, on the cone, the identity is homotopic to the zero matrix.
+The zero matrix does not keep the empty cell, so it is not a map of worlds, but the algebra of the next section needs only that both matrices commute with the boundary.
+
+Figure 5. Left: the identity.
+
+In standard terms: {H} is a chain homotopy between Phi and Psi.

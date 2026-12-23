@@ -1,0 +1,36 @@
+The cone of a map.
+
+A map Phi from a world {A} to a world {B} builds a third world, its cone.
+Its cells are the cells of {B} and the cells of {A} together, and its matrix is
+
+The matrix is shown on the page.
+
+Why it is a world.
+Squaring gives {D} sub {B} squared and {D} sub {A} squared on the diagonal, which are zero, and {D} sub {B} Phi minus Phi {D} sub {A} in the corner, which is zero exactly because Phi is a map.
+
+What it means.
+The holes of the cone measure what Phi fails to do.
+Phi gives a one-to-one match of the holes of {A} with the holes of {B} exactly when the cone has no holes.
+Around the triangle
+
+holes of {A} to holes of {B} to holes of the cone to holes of {A}.
+
+what each arrow sends to zero is exactly what the arrow before it hits.
+
+A small world that shows it.
+The cone of the identity of the hollow triangle has 14 cells and rank 7, so it has 14 minus 14 equals 0 holes, as it should.
+
+Two maps of the circle show what the cone measures.
+Take the circle with cells the empty cell, {v} zero, and {e} zero-zero, where the boundary of {v} zero equals the empty cell and the boundary of {e} zero-zero equals 0; its one hole is the loop {e} zero-zero.
+
+- The map that wraps the circle twice around itself, Phi {e} zero-zero equals 2 {e} zero-zero and Phi the identity on the empty cell and {v} zero. Its cone has six cells and one torsion hole of order 2: the loop is hit only twice over. Those are the holes of the projective plane of Chapter 10, which is built the same way, by gluing a disc twice around a loop.
+- The reflection, Phi {e} zero-zero equals minus {e} zero-zero. Its cone has no holes at all, because minus 1 matches the one hole with itself one to one; yet the reflection is not homotopic to the identity. The cone sees what a map does to holes, and not more.
+
+How to compute it.
+Write the block matrix {C}, check that it squares to zero, and count its holes as in Counting holes, with Smith normal form for torsion.
+
+With a grading, the triangle unrolls into the long exact sequence of Chapter 8, one depth at a time.
+
+That the cone is a world has been checked by machine: cone of rule in Chapter 20.
+
+In standard terms: the mapping cone and its exact triangle; Dieter Puppe found the sequence for spaces in 1958, and Jean-Louis Verdier made exact triangles the basis of triangulated categories in his thesis of 1967.

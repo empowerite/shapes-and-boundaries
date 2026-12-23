@@ -1,0 +1,13 @@
+Numbering.
+
+To compute with a world, list its cells in some order.
+This book lists the empty cell first, then the vertices, then the edges, then the faces, and so on up.
+That order is borrowed from the shapes: the rule does not need it, and Chapter 4 does not use it.
+
+Vertices are numbered from {v} zero, as in every textbook.
+That keeps the sign rule for a simplex, the boundary map {v} zero and so on {v} sub {k} equals sum sub {i} of minus 1 to the {i} and so on {v} sub {i} left out and so on, in the form practitioners know, with no shift in any sign.
+The empty cell's row and column in a matrix are labeled the empty cell, not 0, so the vertex {v} zero and the empty cell never collide.
+
+Matrices are indexed in the usual way: the entry in row {i} and column {j} is {D} sub {i} {j}, rows counted down and columns counted across.
+
+In standard terms: listing the cells is choosing an ordered basis.

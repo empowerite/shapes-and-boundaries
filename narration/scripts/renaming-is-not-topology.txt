@@ -1,0 +1,21 @@
+Renaming is not topology.
+
+Renaming and subdivision are different relations, and the difference is large.
+
+Renaming keeps the number of cells: two worlds related by renaming have matrices of the same size.
+Subdivision changes the number of cells and keeps the holes.
+The square torus, with 5 cells, and the 7-vertex torus, with 43, are not related by renaming.
+They describe one shape, by Alexander's theorem in the last section; this book does not show a common subdivision of the two.
+
+So there are three relations, from fine to coarse.
+
+A table on the page.
+relation, renaming; what it keeps, the whole matrix, up to order and signs.
+relation, subdivision; what it keeps, the piecewise-linear shape: holes, orientability, and more.
+relation, any integer change of basis; what it keeps, size, rank, and torsion.
+
+Topology lives near the middle.
+If one world can be subdivided into a renaming of a subdivision of the other, the two describe the same shape.
+The converse holds for surfaces and for 3-manifolds (Radó, Moise), and it fails for complexes in general (Milnor, in the last section).
+
+In standard terms: combinatorial (PL) equivalence of complexes; for surfaces and 3-manifolds it coincides with homeomorphism.

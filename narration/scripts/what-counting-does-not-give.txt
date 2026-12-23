@@ -1,0 +1,4 @@
+Chapter 19. What counting does not give.
+
+A world fixes its holes exactly, and a regular world fixes how its cells are glued.
+Everything else a physical theory needs is extra data, and every earlier program that supplied that data from counting took some of it as given.

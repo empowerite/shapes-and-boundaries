@@ -1,0 +1,30 @@
+Order plus number.
+
+The conformal factor that causal order leaves undetermined is the volume.
+Supply volume by counting, and the whole metric is fixed.
+
+Luca Bombelli, Joohan Lee, David Meyer, and Rafael Sorkin proposed in 1987 that spacetime at the smallest scales is a causal set: a locally finite set of elements with a partial order corresponding to the relation of past and future.
+Volume is the number of elements in a region.
+Sorkin's slogan is "order plus number is geometry".
+
+What it shows.
+A discrete structure need not break the symmetry of special relativity.
+Causal sets are built by scattering elements at random into a spacetime, not by placing them on a lattice, and the result has no preferred direction.
+Discrete does not mean lattice.
+
+Luca Bombelli, Joe Henson, and Rafael Sorkin proved in 2009 that the scattering does more than avoid preferred directions: no rule that picks a direction at each element of a random causal set can do so in a way that respects the symmetry of special relativity.
+
+A causal set is also a world in this book's sense, through its order complex: one cell for every chain {x} zero is less than {x} one is less than and so on is less than {x} sub {k} of related elements, with the simplex sign rule of Chapter 1.
+Its holes are then computable by the methods of Part III, but they are generally not the holes of the spacetime.
+When the causal order is directed, as in Minkowski space or the flat cylinder of a circle of space times a line of time, every finite set of elements has a common future, so the order complex is close to contractible and misses the spatial circle.
+Spatial holes are recovered instead from thickened antichains, sets of mutually unrelated elements together with a little of their causal neighbourhood (Seth Major, David Rideout, and Sumati Surya, 2007).
+
+The census lesson of Chapter 7 has its sharpest form here.
+Daniel Kleitman and Bruce Rothschild proved in 1975 that almost all partial orders on {n} elements, as {n} grows, have only three layers, nothing like a manifold.
+A dynamics for causal sets has to overcome that count; the classical sequential growth models of David Rideout and Rafael Sorkin (2000) are one attempt.
+
+What it assumes.
+The partial order is given as causal from the start, and the manifold from which elements are scattered is given in order to compare the two.
+Recovering a manifold from a causal set that was not made this way remains open.
+
+In standard terms: causal set theory, with its correspondence between causal sets and Lorentzian manifolds by sprinkling.

@@ -1,0 +1,29 @@
+Orientable.
+
+A surface is orientable when its faces can each be given a direction of turning so that every edge is run along in opposite directions by its two faces.
+
+What it means.
+Pick a sense of turning on one face, clockwise say.
+Carry it across an edge to the next face, so that the shared edge is run in opposite directions.
+Carry it on, face by face.
+If you can cover the surface without ever arriving at a face with the opposite sense, the surface is orientable: it has a consistent sense of hand.
+
+A small world that shows it.
+On the torus, the carried sense never conflicts.
+On the Mobius strip, carry the sense once around the strip and it comes back reversed.
+A left hand slid once around a Mobius strip returns as a right hand.
+
+How to compute it.
+Do what the definition says.
+Give one face a direction of turning, and visit its neighbors across each edge.
+Give each new neighbor the direction that runs the shared edge the opposite way.
+When an edge leads to a face that already has a direction, compare the two.
+A single conflict means that the surface cannot be oriented.
+If there is none, the signs are an orientation, and the faces added with those signs have boundary zero.
+Each edge is crossed once.
+
+Orientability is intrinsic: it is decided by the surface alone.
+Whether a surface has one side or two is a different question, which depends on the space it sits in.
+A Mobius strip in ordinary space happens to have one side, but the property that counts is that it cannot be oriented.
+
+In standard terms: an orientation of a manifold is a coherent choice of orientation of its top cells.

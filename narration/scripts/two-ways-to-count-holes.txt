@@ -1,0 +1,45 @@
+Two ways to count holes.
+
+The holes of a small world come from Smith normal form.
+For a large one there is a choice: work exactly with the entries, or let the world settle.
+
+Elimination.
+Row reduction gives exact ranks.
+Its trouble is fill.
+To remove an edge or a vertex from the equations is to join its neighbors to one another, and entries that were zero stop being zero.
+
+Figure 27. The matrix of a circuit of 12 by 12 junctions, before and after elimination.
+
+For a circuit in the shape of a cube, with 40 junctions to a side, the matrix starts with 447,987 entries and ends with 99 million, 222 times as many, even in a carefully chosen order.
+To find the best order is itself hard: Mihalis Yannakakis proved in 1981 that the problem is NP-complete.
+
+Three things save it.
+
+- Cancel pairs first. When a cell's boundary contains another cell with sign plus or minus 1, the two can be removed together, as in the discrete flows of Chapter 10, with no change to the holes. On most shapes nearly everything goes this way.
+- Count modulo a prime, so that the numbers stay small. The answer is right for fractions unless the prime divides a torsion coefficient.
+- Reduce only the columns that matter. Ulrich Bauer's program Ripser (2021) and its version for graphics processors, by Simon Zhang, Mengbai Xiao, and Hao Wang (2020), find most pairs at sight, each without looking at the others.
+
+Cooling.
+The second way never changes the matrix.
+It only applies it, again and again.
+Put random values on the edges, and let them spread by the heat equation of Chapter 12, with Delta in place of {L}.
+A mode with eigenvalue lambda fades like {e} to the minus lambda {t}.
+The zero modes do not fade, and there is one for each hole.
+So start with a few more random fields than there could be holes, wait, and count how many independent ones are left.
+
+On the torus with 128 cubes to a side, five random fields on its 6,291,456 edges were projected onto the zero modes by the conjugate gradient method of the next section, which reaches the same end faster than waiting does.
+The squared sizes of the independent fields that were left were 8.5, 3.5 and 0.44, and then nothing above a millionth.
+Three survived, and the 3-torus has three holes of depth 1, one for each direction.
+It took 15 seconds on the graphics processor of the last section.
+
+A table on the page.
+what it gives; elimination, an exact rank; cooling, a count, with numbers close to zero read as zero.
+torsion; elimination, seen, over the whole numbers; cooling, not seen.
+memory; elimination, grows as it runs; cooling, stays the same.
+many units at once; elimination, hard: each step waits for the last; cooling, easy: every cell at once.
+what it leaves you with; elimination, a cycle for each hole; cooling, the smoothest field around each hole.
+
+There is a middle way.
+Douglas Wiedemann showed in 1986 how to find a rank modulo a prime from nothing but repeated products with the matrix. The answer is a whole number, not an approximation, and the chance that it is wrong can be made as small as one likes.
+
+In standard terms: sparse elimination and discrete Morse reduction, against iterative methods for the kernel of the Hodge Laplacian; Joel Friedman (1998) computed Betti numbers through combinatorial Laplacians.

@@ -1,0 +1,176 @@
+{
+ "proofs": [
+  {
+   "k": "voltage_law",
+   "t": "Kirchhoff's voltage law",
+   "head": "theorem voltage_law {m n : Nat} (D : Table m n) (φ : Chain m) (z : Chain n) (hz : D ⬝ z = fun _ => 0) :\n    pair (flip D ⬝ φ) z = 0 := by",
+   "steps": [
+    "  rw [stokes]",
+    "  rw [hz]",
+    "  simp only [pair, Int.mul_zero]",
+    "  exact sum_zero"
+   ],
+   "states": [
+    "m n : Nat\nD : Table m n\nφ : Chain m\nz : Chain n\nhz : D ⬝ z = fun x => 0\n⊢ pair (flip D ⬝ φ) z = 0",
+    "m n : Nat\nD : Table m n\nφ : Chain m\nz : Chain n\nhz : D ⬝ z = fun x => 0\n⊢ pair φ (D ⬝ z) = 0",
+    "m n : Nat\nD : Table m n\nφ : Chain m\nz : Chain n\nhz : D ⬝ z = fun x => 0\n⊢ (pair φ fun x => 0) = 0",
+    "m n : Nat\nD : Table m n\nφ : Chain m\nz : Chain n\nhz : D ⬝ z = fun x => 0\n⊢ (sum fun i => 0) = 0",
+    ""
+   ],
+   "why": [
+    "Given are a table D, a value φ on the junctions, and a chain z whose boundary is zero. What is to be shown stands after ⊢: the differences that come from φ, added along z, make zero.",
+    "Rewrite with Stokes' theorem, which was proved earlier in the file. The coboundary on φ becomes a boundary on z.",
+    "Use what was given: the boundary of z is zero.",
+    "Open up the definition of the pairing. Every term is now a number times zero, which is zero.",
+    "A sum of zeros is zero, by an earlier lemma. Nothing is left to show."
+   ],
+   "ok": true
+  },
+  {
+   "k": "homotopic_maps_agree",
+   "t": "Homotopic maps agree on holes",
+   "head": "theorem homotopic_maps_agree {m n : Nat} {E : Table m m} {D : Table n n} {Φ Ψ H : Table m n}\n    (homotopy : ∀ c i, (E ⬝ (H ⬝ c)) i + (H ⬝ (D ⬝ c)) i = (Φ ⬝ c) i - (Ψ ⬝ c) i)\n    {z : Chain n} (hz : D ⬝ z = fun _ => 0) : ∀ i, (Φ ⬝ z) i - (Ψ ⬝ z) i = (E ⬝ (H ⬝ z)) i := by",
+   "steps": [
+    "  intro i",
+    "  have zero : (H ⬝ (D ⬝ z)) i = 0 := by rw [hz]; simp only [app, Int.mul_zero, sum_zero]",
+    "  rw [← homotopy z i]",
+    "  rw [zero]",
+    "  rw [Int.add_zero]"
+   ],
+   "states": [
+    "m n : Nat\nE : Table m m\nD : Table n n\nΦ Ψ H : Table m n\nhomotopy : ∀ (c : Chain n) (i : Fin m), (E ⬝ H ⬝ c) i + (H ⬝ D ⬝ c) i = (Φ ⬝ c) i - (Ψ ⬝ c) i\nz : Chain n\nhz : D ⬝ z = fun x => 0\n⊢ ∀ (i : Fin m), (Φ ⬝ z) i - (Ψ ⬝ z) i = (E ⬝ H ⬝ z) i",
+    "m n : Nat\nE : Table m m\nD : Table n n\nΦ Ψ H : Table m n\nhomotopy : ∀ (c : Chain n) (i : Fin m), (E ⬝ H ⬝ c) i + (H ⬝ D ⬝ c) i = (Φ ⬝ c) i - (Ψ ⬝ c) i\nz : Chain n\nhz : D ⬝ z = fun x => 0\ni : Fin m\n⊢ (Φ ⬝ z) i - (Ψ ⬝ z) i = (E ⬝ H ⬝ z) i",
+    "m n : Nat\nE : Table m m\nD : Table n n\nΦ Ψ H : Table m n\nhomotopy : ∀ (c : Chain n) (i : Fin m), (E ⬝ H ⬝ c) i + (H ⬝ D ⬝ c) i = (Φ ⬝ c) i - (Ψ ⬝ c) i\nz : Chain n\nhz : D ⬝ z = fun x => 0\ni : Fin m\nzero : (H ⬝ D ⬝ z) i = 0\n⊢ (Φ ⬝ z) i - (Ψ ⬝ z) i = (E ⬝ H ⬝ z) i",
+    "m n : Nat\nE : Table m m\nD : Table n n\nΦ Ψ H : Table m n\nhomotopy : ∀ (c : Chain n) (i : Fin m), (E ⬝ H ⬝ c) i + (H ⬝ D ⬝ c) i = (Φ ⬝ c) i - (Ψ ⬝ c) i\nz : Chain n\nhz : D ⬝ z = fun x => 0\ni : Fin m\nzero : (H ⬝ D ⬝ z) i = 0\n⊢ (E ⬝ H ⬝ z) i + (H ⬝ D ⬝ z) i = (E ⬝ H ⬝ z) i",
+    "m n : Nat\nE : Table m m\nD : Table n n\nΦ Ψ H : Table m n\nhomotopy : ∀ (c : Chain n) (i : Fin m), (E ⬝ H ⬝ c) i + (H ⬝ D ⬝ c) i = (Φ ⬝ c) i - (Ψ ⬝ c) i\nz : Chain n\nhz : D ⬝ z = fun x => 0\ni : Fin m\nzero : (H ⬝ D ⬝ z) i = 0\n⊢ (E ⬝ H ⬝ z) i + 0 = (E ⬝ H ⬝ z) i",
+    ""
+   ],
+   "why": [
+    "Given are a homotopy H between the maps Φ and Ψ, and a cycle z. To be shown: the images of z differ by the boundary of H z, so they go around the same hole.",
+    "Take any cell i, and compare the two sides there.",
+    "First a small fact. H applied to the boundary of z is zero, because the boundary of z is zero. Once proved, it joins the list of what is known.",
+    "Rewrite the left side with the homotopy, read from right to left.",
+    "Use the small fact.",
+    "Adding zero changes nothing, and then both sides are the same. Nothing is left to show."
+   ],
+   "ok": true
+  },
+  {
+   "k": "attach_keeps_rule",
+   "t": "Attaching keeps the rule",
+   "head": "theorem attach_keeps_rule {n : Nat} {D : Table n n} {z : Chain n} {q : Fin n}\n    (world : Rule D)                    -- D is a world\n    (unused : ∀ j, D q j = 0)           -- no cell has q in its boundary yet\n    (cycle : D ⬝ z = fun _ => 0)        -- z has no boundary\n    (apart : z q = 0) :                 -- z does not contain q\n    Rule (attach D z q) := by",
+   "steps": [
+    "  rw [← boundary_of_boundary] at world ⊢",
+    "  intro c",
+    "  rw [app_attach, app_attach, app_add, app_scale]",
+    "  funext i",
+    "  show (D ⬝ (D ⬝ c)) i + (D ⬝ z) i * c q + z i * ((D ⬝ c) q + z q * c q) = 0",
+    "  rw [congrFun (world c) i]",
+    "  rw [congrFun cycle i]",
+    "  rw [app_empty_row unused c]",
+    "  rw [apart]",
+    "  simp"
+   ],
+   "states": [
+    "n : Nat\nD : Table n n\nz : Chain n\nq : Fin n\nworld : Rule D\nunused : ∀ (j : Fin n), D q j = 0\ncycle : D ⬝ z = fun x => 0\napart : z q = 0\n⊢ Rule (attach D z q)",
+    "n : Nat\nD : Table n n\nz : Chain n\nq : Fin n\nworld : ∀ (c : Chain n), D ⬝ D ⬝ c = fun x => 0\nunused : ∀ (j : Fin n), D q j = 0\ncycle : D ⬝ z = fun x => 0\napart : z q = 0\n⊢ ∀ (c : Chain n), attach D z q ⬝ attach D z q ⬝ c = fun x => 0",
+    "n : Nat\nD : Table n n\nz : Chain n\nq : Fin n\nworld : ∀ (c : Chain n), D ⬝ D ⬝ c = fun x => 0\nunused : ∀ (j : Fin n), D q j = 0\ncycle : D ⬝ z = fun x => 0\napart : z q = 0\nc : Chain n\n⊢ attach D z q ⬝ attach D z q ⬝ c = fun x => 0",
+    "n : Nat\nD : Table n n\nz : Chain n\nq : Fin n\nworld : ∀ (c : Chain n), D ⬝ D ⬝ c = fun x => 0\nunused : ∀ (j : Fin n), D q j = 0\ncycle : D ⬝ z = fun x => 0\napart : z q = 0\nc : Chain n\n⊢ (fun i => (fun i => (D ⬝ D ⬝ c) i + (fun i => (D ⬝ z) i * c q) i) i + z i * (fun i => (D ⬝ c) i + z i * c q) q) =\n    fun x => 0",
+    "n : Nat\nD : Table n n\nz : Chain n\nq : Fin n\nworld : ∀ (c : Chain n), D ⬝ D ⬝ c = fun x => 0\nunused : ∀ (j : Fin n), D q j = 0\ncycle : D ⬝ z = fun x => 0\napart : z q = 0\nc : Chain n\ni : Fin n\n⊢ (fun i => (D ⬝ D ⬝ c) i + (fun i => (D ⬝ z) i * c q) i) i + z i * (fun i => (D ⬝ c) i + z i * c q) q = 0",
+    "n : Nat\nD : Table n n\nz : Chain n\nq : Fin n\nworld : ∀ (c : Chain n), D ⬝ D ⬝ c = fun x => 0\nunused : ∀ (j : Fin n), D q j = 0\ncycle : D ⬝ z = fun x => 0\napart : z q = 0\nc : Chain n\ni : Fin n\n⊢ (D ⬝ D ⬝ c) i + (D ⬝ z) i * c q + z i * ((D ⬝ c) q + z q * c q) = 0",
+    "n : Nat\nD : Table n n\nz : Chain n\nq : Fin n\nworld : ∀ (c : Chain n), D ⬝ D ⬝ c = fun x => 0\nunused : ∀ (j : Fin n), D q j = 0\ncycle : D ⬝ z = fun x => 0\napart : z q = 0\nc : Chain n\ni : Fin n\n⊢ 0 + (D ⬝ z) i * c q + z i * ((D ⬝ c) q + z q * c q) = 0",
+    "n : Nat\nD : Table n n\nz : Chain n\nq : Fin n\nworld : ∀ (c : Chain n), D ⬝ D ⬝ c = fun x => 0\nunused : ∀ (j : Fin n), D q j = 0\ncycle : D ⬝ z = fun x => 0\napart : z q = 0\nc : Chain n\ni : Fin n\n⊢ 0 + 0 * c q + z i * ((D ⬝ c) q + z q * c q) = 0",
+    "n : Nat\nD : Table n n\nz : Chain n\nq : Fin n\nworld : ∀ (c : Chain n), D ⬝ D ⬝ c = fun x => 0\nunused : ∀ (j : Fin n), D q j = 0\ncycle : D ⬝ z = fun x => 0\napart : z q = 0\nc : Chain n\ni : Fin n\n⊢ 0 + 0 * c q + z i * (0 + z q * c q) = 0",
+    "n : Nat\nD : Table n n\nz : Chain n\nq : Fin n\nworld : ∀ (c : Chain n), D ⬝ D ⬝ c = fun x => 0\nunused : ∀ (j : Fin n), D q j = 0\ncycle : D ⬝ z = fun x => 0\napart : z q = 0\nc : Chain n\ni : Fin n\n⊢ 0 + 0 * c q + z i * (0 + 0 * c q) = 0",
+    ""
+   ],
+   "why": [
+    "Four things are given: D is a world, and the three conditions of Chapter 6. To be shown: the new table is a world too.",
+    "State the rule as the text does, as the boundary of every boundary being zero. This uses the first theorem of the file, both in what is known and in what is wanted.",
+    "Take any chain c.",
+    "Work out the boundary of c, twice, in the new table. The result is correct, and hard to read.",
+    "Two chains are equal when they agree on every cell. Take any cell i.",
+    "The same goal, written out by hand so that a person can read it; Lean checks that it is the same. Here are the four terms of the expansion in the text.",
+    "The first term is zero because D is a world.",
+    "The second is zero because z is a cycle.",
+    "The third is zero because no cell has q in its boundary.",
+    "The fourth is zero because z does not contain q.",
+    "What is left is arithmetic with zeros. Nothing is left to show."
+   ],
+   "ok": true
+  },
+  {
+   "k": "loop_is_a_hole",
+   "t": "The loop is a hole",
+   "head": "theorem loop_is_a_hole : hollow ⬝ loop = (fun _ => 0) ∧ ∀ y, hollow ⬝ y ≠ loop := by",
+   "steps": [
+    "  constructor",
+    "  · funext i; revert i; decide",
+    "  · intro y h",
+    "    have row : (hollow ⬝ y) 4 = 0 := app_empty_row (by decide) y      -- no cell has e₀₁ in its boundary",
+    "    have here : (hollow ⬝ y) 4 = 1 := congrFun h 4                    -- but the loop has e₀₁ once",
+    "    omega"
+   ],
+   "states": [
+    "⊢ (hollow ⬝ loop = fun x => 0) ∧ ∀ (y : Chain 7), hollow ⬝ y ≠ loop",
+    "case left\n⊢ hollow ⬝ loop = fun x => 0\n\ncase right\n⊢ ∀ (y : Chain 7), hollow ⬝ y ≠ loop",
+    "case right\n⊢ ∀ (y : Chain 7), hollow ⬝ y ≠ loop",
+    "case right\ny : Chain 7\nh : hollow ⬝ y = loop\n⊢ False",
+    "case right\ny : Chain 7\nh : hollow ⬝ y = loop\nrow : (hollow ⬝ y) 4 = 0\n⊢ False",
+    "case right\ny : Chain 7\nh : hollow ⬝ y = loop\nrow : (hollow ⬝ y) 4 = 0\nhere : (hollow ⬝ y) 4 = 1\n⊢ False",
+    ""
+   ],
+   "why": [
+    "Two claims, joined by ∧, which means “and”: the loop has no boundary, and no chain y has the loop as its boundary.",
+    "Split them into two goals.",
+    "The first is about one table and one chain, so Lean can simply compute it: seven numbers, all zero. The second goal is left.",
+    "It is about every chain y, and there are infinitely many. Suppose that one of them had the loop as its boundary. Now the goal is to find a contradiction.",
+    "No cell of the hollow triangle has e₀₁ in its boundary, as one row of the table shows. So the boundary of y does not contain e₀₁.",
+    "But the loop contains e₀₁ once, so the boundary of y would too.",
+    "Zero is not one. The omega step settles questions about whole numbers, and this one is settled. Nothing is left to show."
+   ],
+   "ok": true
+  },
+  {
+   "k": "stuck",
+   "t": "Attaching, with a condition missing",
+   "head": "theorem attach_keeps_rule {n : Nat} {D : Table n n} {z : Chain n} {q : Fin n}\n    (world : Rule D)                    -- D is a world\n    (unused : ∀ j, D q j = 0)           -- no cell has q in its boundary yet\n    (apart : z q = 0) :                 -- z does not contain q\n    Rule (attach D z q) := by",
+   "steps": [
+    "  rw [← boundary_of_boundary] at world ⊢",
+    "  intro c",
+    "  rw [app_attach, app_attach, app_add, app_scale]",
+    "  funext i",
+    "  show (D ⬝ (D ⬝ c)) i + (D ⬝ z) i * c q + z i * ((D ⬝ c) q + z q * c q) = 0",
+    "  rw [congrFun (world c) i]",
+    "  rw [app_empty_row unused c]",
+    "  rw [apart]",
+    "  simp"
+   ],
+   "states": [
+    "n : Nat\nD : Table n n\nz : Chain n\nq : Fin n\nworld : Rule D\nunused : ∀ (j : Fin n), D q j = 0\napart : z q = 0\n⊢ Rule (attach D z q)",
+    "n : Nat\nD : Table n n\nz : Chain n\nq : Fin n\nworld : ∀ (c : Chain n), D ⬝ D ⬝ c = fun x => 0\nunused : ∀ (j : Fin n), D q j = 0\napart : z q = 0\n⊢ ∀ (c : Chain n), attach D z q ⬝ attach D z q ⬝ c = fun x => 0",
+    "n : Nat\nD : Table n n\nz : Chain n\nq : Fin n\nworld : ∀ (c : Chain n), D ⬝ D ⬝ c = fun x => 0\nunused : ∀ (j : Fin n), D q j = 0\napart : z q = 0\nc : Chain n\n⊢ attach D z q ⬝ attach D z q ⬝ c = fun x => 0",
+    "n : Nat\nD : Table n n\nz : Chain n\nq : Fin n\nworld : ∀ (c : Chain n), D ⬝ D ⬝ c = fun x => 0\nunused : ∀ (j : Fin n), D q j = 0\napart : z q = 0\nc : Chain n\n⊢ (fun i => (fun i => (D ⬝ D ⬝ c) i + (fun i => (D ⬝ z) i * c q) i) i + z i * (fun i => (D ⬝ c) i + z i * c q) q) =\n    fun x => 0",
+    "n : Nat\nD : Table n n\nz : Chain n\nq : Fin n\nworld : ∀ (c : Chain n), D ⬝ D ⬝ c = fun x => 0\nunused : ∀ (j : Fin n), D q j = 0\napart : z q = 0\nc : Chain n\ni : Fin n\n⊢ (fun i => (D ⬝ D ⬝ c) i + (fun i => (D ⬝ z) i * c q) i) i + z i * (fun i => (D ⬝ c) i + z i * c q) q = 0",
+    "n : Nat\nD : Table n n\nz : Chain n\nq : Fin n\nworld : ∀ (c : Chain n), D ⬝ D ⬝ c = fun x => 0\nunused : ∀ (j : Fin n), D q j = 0\napart : z q = 0\nc : Chain n\ni : Fin n\n⊢ (D ⬝ D ⬝ c) i + (D ⬝ z) i * c q + z i * ((D ⬝ c) q + z q * c q) = 0",
+    "n : Nat\nD : Table n n\nz : Chain n\nq : Fin n\nworld : ∀ (c : Chain n), D ⬝ D ⬝ c = fun x => 0\nunused : ∀ (j : Fin n), D q j = 0\napart : z q = 0\nc : Chain n\ni : Fin n\n⊢ 0 + (D ⬝ z) i * c q + z i * ((D ⬝ c) q + z q * c q) = 0",
+    "n : Nat\nD : Table n n\nz : Chain n\nq : Fin n\nworld : ∀ (c : Chain n), D ⬝ D ⬝ c = fun x => 0\nunused : ∀ (j : Fin n), D q j = 0\napart : z q = 0\nc : Chain n\ni : Fin n\n⊢ 0 + (D ⬝ z) i * c q + z i * (0 + z q * c q) = 0",
+    "n : Nat\nD : Table n n\nz : Chain n\nq : Fin n\nworld : ∀ (c : Chain n), D ⬝ D ⬝ c = fun x => 0\nunused : ∀ (j : Fin n), D q j = 0\napart : z q = 0\nc : Chain n\ni : Fin n\n⊢ 0 + (D ⬝ z) i * c q + z i * (0 + 0 * c q) = 0",
+    "n : Nat\nD : Table n n\nz : Chain n\nq : Fin n\nworld : ∀ (c : Chain n), D ⬝ D ⬝ c = fun x => 0\nunused : ∀ (j : Fin n), D q j = 0\napart : z q = 0\nc : Chain n\ni : Fin n\n⊢ (D ⬝ z) i * c q = 0"
+   ],
+   "why": [
+    "The same claim as before, with one condition taken away: nothing says that z is a cycle. The claim is now false. Watch what Lean does with it.",
+    "State the rule as the boundary of every boundary being zero.",
+    "Take any chain c.",
+    "Work out the boundary twice in the new table.",
+    "Take any cell i.",
+    "The four terms again.",
+    "The first term is zero because D is a world.",
+    "The third is zero because no cell has q in its boundary. The second was passed over: there is nothing to rewrite it with.",
+    "The fourth is zero because z does not contain q.",
+    "Lean clears away the zeros and stops. What it cannot show is that D z is zero, which is exactly the condition that was removed. The file is refused."
+   ],
+   "ok": false
+  }
+ ]
+}

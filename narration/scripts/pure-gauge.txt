@@ -1,0 +1,28 @@
+Pure gauge.
+
+The simplest flat connection is one with nothing in it.
+
+Take any choice of frames {g} sub {x} and set, on each edge from {s} to {t},
+
+{U} sub {e} equals {g} sub {s} {g} sub {t} inverse.
+
+Then the holonomy around any loop is {g} sub {s} {g} sub {t} inverse {g} sub {t} and so on {g} sub {s} inverse equals 1.
+Such a connection is pure gauge: a gauge change of the trivial connection, with every {U} sub {e} equals 1.
+
+A small world that shows it.
+On the hollow triangle, choose rotations {g} zero, {g} one, {g} two at the three vertices, and set {U} zero-one equals {g} zero {g} one inverse, {U} one-two equals {g} one {g} two inverse, {U} zero-two equals {g} zero {g} two inverse.
+The holonomy is {U} zero-one {U} one-two {U} zero-two inverse equals {g} zero {g} one inverse {g} one {g} two inverse {g} two {g} zero inverse equals 1.
+
+What it means.
+On a connected world, every connection whose holonomy around every loop is 1, not only around faces, is pure gauge.
+
+How to compute it.
+Pick a vertex and give it the frame 1.
+Carry that frame along a spanning tree, so that each vertex's frame is the transport from the root.
+If every loop's holonomy is 1, the edges outside the tree agree with these frames as well, and the frames exhibit {U} sub {e} equals {g} sub {s} {g} sub {t} inverse on every edge.
+
+In the continuum, a pure gauge potential is {A} equals {g} {d} {g} inverse, the pullback by {g} of a Maurer Cartan form of the group, and it satisfies the Maurer Cartan equation, {d} {A} plus {A} wedge {A} equals 0: zero curvature.
+The equations come from the structure theory of Lie groups: Ludwig Maurer in 1888 and Elie Cartan in 1904.
+Cartan's moving frames used them later.
+
+In standard terms: the pullback of a Maurer Cartan form, and trivial principal bundles.

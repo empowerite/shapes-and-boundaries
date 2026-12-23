@@ -1,0 +1,16 @@
+What is left to explain.
+
+This book has shown that the boundary of a boundary is zero can be written with whole numbers, exactly, and that the language of manifolds grows from it: chains and cochains, Stokes' theorem, holes and their torsion, orientation, duality, surfaces and their classification.
+
+It has also shown what does not grow from it.
+
+- Where lengths and angles come from, and why space has three dimensions.
+- Where the causal order comes from, and why it has light cones.
+- Where spinors come from, and why matter has half-integer spin.
+- Why a world obeys D squared equals zero at all: the rule was assumed, not explained.
+
+Each earlier program that tried to supply these from counting took a piece of the answer as given: a choice of group or of its recoupling rules, a given order, a given triangulation, given lengths.
+This book does not claim to remove those assumptions.
+It names them, so that a reader knows exactly what each program took as given.
+
+These are among the open problems of quantum gravity.

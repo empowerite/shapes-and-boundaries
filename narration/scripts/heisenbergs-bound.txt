@@ -1,0 +1,15 @@
+Heisenberg's bound.
+
+Liouville's theorem keeps phase-space volume fixed but sets no smallest size.
+Quantum mechanics adds a scale.
+
+Werner Heisenberg's uncertainty principle bounds the product of the spreads of a position and its momentum:
+
+Delta {q} Delta {p} is at least {h} bar over 2, {h} bar equals {h} over 2 pi.
+
+The spreads are standard deviations.
+The bound is on their product, {h} bar over 2, which is smaller than Planck's constant {h} by a factor of 4 pi.
+
+The form Delta {q} Delta {p} is at least {h} bar over 2 was proved by Earle Kennard in 1927, and Howard Robertson extended it to any two observables in 1929.
+
+In standard terms: the Robertson uncertainty relation for conjugate observables.

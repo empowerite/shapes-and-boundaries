@@ -1,0 +1,27 @@
+The Hodge star, discrete.
+
+In the continuum, the Hodge star turns a field on {k}-dimensional pieces into a field on the {n} minus {k}-dimensional pieces perpendicular to them.
+It is how lengths and angles enter field equations.
+
+On a world, Chapter 11's duality gives each cell a dual cell of the complementary dimension.
+The discrete Hodge star is a diagonal matrix: for each cell sigma, the ratio of the size of its dual cell to the size of sigma.
+
+star phi sigma star equals the size of sigma star over the size of sigma phi of sigma.
+
+A small world that shows it.
+On a square grid with spacing {h}, an edge has length {h}, and its dual edge, which crosses it, also has length {h}, so the star on edges is 1.
+A vertex has size 1 and its dual face has area {h} squared, so the star on vertices is {h} squared.
+Change the spacing in one direction only, and the star on edges in that direction changes: the grid now distinguishes directions.
+
+How to compute it.
+One division for each cell.
+On a surface made of triangles, put each dual vertex at the center of its triangle's circumscribed circle.
+Then the star on an edge is half the sum of the cotangents of the two angles opposite it, a formula worked out in Chapter 13.
+For two equilateral triangles that share an edge it is one half of 0.577 plus 0.577 equals 0.577.
+That is right: the edge has length 1, and the two centers are 1 over the square root of 3 equals 0.577 apart.
+
+What does not need it.
+The star enters Maxwell's equations in one place only, the law {H} equals star {F} that ties one field to the other.
+The two field equations, {d} {F} equals 0 and {d} {H} equals {j}, use the coboundary alone, and Maxwell's equations, in Chapter 16, works them out on a world.
+
+In standard terms: the diagonal Hodge star of discrete exterior calculus, set out in Anil Hirani's thesis (2003) and by Mathieu Desbrun, Hirani, Melvin Leok, and Jerrold Marsden (2005), with roots in Alain Bossavit's work on computational electromagnetism.

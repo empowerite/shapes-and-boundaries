@@ -1,0 +1,16 @@
+Moving frames.
+
+Elie Cartan's method of moving frames describes a curved space by attaching a frame, a set of perpendicular arrows, to each point, and recording how the frame turns from point to point.
+
+On a world, a frame at each vertex is a group element {g} sub {x}.
+Comparing frames along an edge from {s} to {t} gives {g} sub {s} inverse {U} sub {e} {g} sub {t}: how much the frame turns, measured against the connection.
+This reads {g} sub {x} as a frame, the opposite convention to the gauge change {U} sub {e} to {g} sub {s} {U} sub {e} {g} sub {t} inverse of Changing frames, which reads {g} sub {x} as a change of frame; the two differ by {g} to {g} inverse.
+If the frames are carried by the connection itself, this is 1 on every edge of a tree, and all the turning shows up around faces as holonomy.
+
+A small world that shows it.
+On the triangle with right angles on a sphere, start with a frame at one corner and carry it along two edges.
+Carried along the third edge back to the start, it disagrees with the original by a right angle: the enclosed curvature.
+
+The method grew from Gaston Darboux's trièdre mobile; Cartan developed it in general in the 1920s and set it out in lectures of 1935 to 37. Einstein Cartan theory, gravity with torsion, was completed by Tom Kibble (1961) and Dennis Sciama (1962). Discrete coframes for gravity of first order appear in work of Lee Smolin (1979) and of Michele Caselle, Alessandro D'Adda, and Luca Magnea (1989).
+
+In standard terms: orthonormal frames, the connection 1-form omega, and Cartan's method of moving frames.

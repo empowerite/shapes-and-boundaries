@@ -1,0 +1,38 @@
+Betti numbers.
+
+How many independent holes does a world have in each depth?
+That number is the Betti number beta sub {k}.
+
+What it means.
+beta zero counts the separate pieces of a world, minus one.
+beta one counts independent loops that bound nothing.
+beta two counts independent closed surfaces that bound nothing.
+And so on up.
+Enrico Betti introduced these counts in 1871, extending Riemann's count of the cuts a surface allows.
+
+A small world that shows it.
+Two separate edges have beta zero equals 1: two pieces, minus one.
+The hollow triangle has beta one equals 1.
+The hollow tetrahedron has beta two equals 1.
+
+How to compute it.
+Count cycles, subtract boundaries:
+
+beta sub {k} equals cells of depth {k} minus the rank of {D} sub {k} minus the rank of {D} sub {k} plus one.
+
+For the hollow triangle at depth 1: three edges, the rank of {D} one equals 2, and no {D} two, so beta one equals 3 minus 2 minus 0 equals 1.
+At depth 0: three vertices, the rank of {D} zero equals 1, the rank of {D} one equals 2, so beta zero equals 3 minus 1 minus 2 equals 0: one piece.
+
+Ranks here are computed with fractions allowed, the rank over the rational numbers.
+That counts every hole except those that whole numbers alone can see, which come three sections below.
+
+The name is Poincare's (1895), after Enrico Betti; Poincare's own numbers were each one more than the beta sub {k} used today.
+
+At scale.
+Depth 0 needs no elimination.
+Put each vertex in a group of its own, then go through the edges and merge the groups of the two ends of each.
+The groups that remain are the pieces, and beta zero is one less.
+Robert Tarjan showed in 1975 that this takes time almost proportional to the number of edges.
+The other depths are harder, and Chapter 18 has two ways to do them.
+
+In standard terms: beta sub {k} is the rank of {H} sub {k}; with the empty cell included, it is the reduced Betti number tilde beta sub {k}, and beta zero of a connected world is 0.

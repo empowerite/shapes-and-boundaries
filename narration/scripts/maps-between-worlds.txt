@@ -1,0 +1,16 @@
+Maps between worlds.
+
+Chapter 4 defined a map as a matrix Phi with {D} prime Phi equals Phi {D}, showed that maps send holes to holes, and defined homotopy, all with the rule alone.
+This section and the next two add what the empty cell and depth ask, and work the filled triangle.
+
+The empty cell asks that a map keep it: Phi the empty cell equals the empty cell prime.
+Depth asks that a map of graded worlds send each cell to a chain of the same depth.
+
+A small world that shows it.
+Let the first world be the filled triangle and the second the same triangle.
+The identity is a map.
+So is the map Pi that sends every vertex to {v} zero, every edge and the face to 0, and the empty cell to itself.
+For an edge {e} one-two, the boundary goes to Pi of {v} two minus {v} one equals {v} zero minus {v} zero equals 0, which is the boundary of Pi {e} one-two equals 0, so the two routes agree.
+A machine check confirms {D} Pi equals Pi {D} on all eight cells.
+
+In standard terms: a map of worlds is an augmentation-preserving chain map.

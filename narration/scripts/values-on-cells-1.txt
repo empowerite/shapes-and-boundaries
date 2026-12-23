@@ -1,0 +1,23 @@
+Values on cells.
+
+Put a number on each cell of some depth.
+A temperature on each vertex, a voltage on each edge, a flux through each face.
+Such an assignment is a cochain, or more plainly, a value on cells.
+
+A value phi on the vertices of the triangle is three numbers: phi of {v} zero, phi of {v} one, phi of {v} two.
+A value on its edges is three numbers, one per edge.
+
+A value and a chain look alike: both are a list of numbers, one per cell.
+They are different kinds of thing.
+A chain is something you have: a path, a surface, a flow.
+A value is something that measures: given a chain, it returns a number.
+
+Physics uses both, and keeps them apart.
+A current is a chain: how much flows along each wire.
+A voltage is a value: what you measure across each wire.
+Their product, summed over the wires, is power.
+
+Chapter 4 met values with no depth, and showed that they have as many holes as chains, with the same torsion.
+This chapter works with depth, where a value lives on the cells of one depth at a time.
+
+In standard terms: a cochain of degree {k} is a function on the cells of degree {k}; the cochains form the group {C} to the {k} equals Hom of {C} sub {k}, the integers.

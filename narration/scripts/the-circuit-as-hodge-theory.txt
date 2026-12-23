@@ -1,0 +1,29 @@
+The circuit as Hodge theory.
+
+The solved circuit is the harmonic split of Chapter 4, in physical form.
+
+What it means.
+Many currents obey the current law {D} one {J} plus {s} equals 0: any one of them plus any current that circulates, any cycle {z} with {D} one {z} equals 0.
+The current that actually flows is the one of least dissipated power,
+
+{P} of {J} equals sum sub {e} {J} sub {e} squared over {G} sub {e}.
+
+which is Thomson's principle, after William Thomson, Lord Kelvin.
+In the inner product that weights each wire by 1 over {G} sub {e}, least power means orthogonal to every cycle; and the currents orthogonal to the cycles are exactly those of the form {G} {D} one transpose phi.
+So Ohm's law is not an extra rule here: it is what the split chooses.
+The circulating part of the solved current is zero.
+
+A small world that shows it.
+In the triangle of unit resistors, with one unit fed in at {v} two and taken out at {v} zero, the current 0, 0, minus 1, all of it on the direct wire, obeys the current law, and so does 0, 0, minus 1 plus {t} 1, 1, minus 1 for any {t}, since 1, 1, minus 1 is the loop.
+The power is {t} squared plus {t} squared plus 1 plus {t} squared, least at {t} equals minus one third, which gives minus one third, minus one third, minus two thirds, the current of the last section.
+The least power is two thirds, the effective resistance.
+
+How to compute it.
+Solve the circuit as in the last section; or project any current that obeys the current law onto the coboundaries, by least squares in the weighted inner product.
+The same projection ranks teams in Chapter 18.
+
+The first homological treatment of Kirchhoff's laws is Hermann Weyl's paper of 1923, Repartición de corriente en una red conductora.
+Gabriel Kron (1939), Raoul Bott and Richard Duffin (1953), J. Paul Roth (1955), and Franklin Branin (1966), whose diagram of network and vector calculus came before Tonti's, built on it, and Stephen Smale (1972) set the mathematics of circuits on it.
+Henri Poincare showed in 1900 that the incidence matrix of a graph is totally unimodular: every square piece of it has determinant minus 1, 0, or 1, which is why a circuit's holes never have torsion.
+
+In standard terms: the Hodge decomposition of 1-chains of a weighted graph; Thomson's principle as orthogonal projection onto the cut space.

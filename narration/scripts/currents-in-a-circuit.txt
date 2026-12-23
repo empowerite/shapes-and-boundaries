@@ -1,0 +1,31 @@
+Currents in a circuit.
+
+A circuit is a set of junctions joined by wires.
+Make each junction a vertex and each wire an edge, with a direction chosen once and for all.
+A current on a wire is a number on its edge: positive if charge flows along the edge's direction, negative if against it.
+
+Gustav Kirchhoff's current law (1845) says that at every junction, the currents add to zero: what flows in flows out.
+
+A small world that shows it.
+Take three junctions {v} zero, {v} one, {v} two and three wires {e} zero-one, {e} one-two, {e} zero-two: the triangle of Chapter 1.
+Send a current of 1 around the loop {v} zero to {v} one to {v} two to {v} zero.
+Along {e} zero-one and {e} one-two it flows forward, so their currents are plus 1; along {e} zero-two it flows backward, so its current is minus 1.
+The current is the chain {e} zero-one plus {e} one-two minus {e} zero-two, which is the loop ell.
+Its boundary is zero, as Chapter 1 showed, so at each junction the currents add to zero.
+
+How to compute it.
+Write the boundaries of the three edges as columns, one row per vertex:
+
+The matrix is shown on the page.
+
+with columns {e} zero-one, {e} one-two, {e} zero-two.
+For a vector {J} of currents, the product {D} one {J} is the net current into each junction: a wire counts plus 1 at the junction it runs to and minus 1 at the one it leaves.
+The current law is {D} one {J} equals 0.
+For the loop current, {J} equals 1, 1, minus 1, and {D} one {J} equals 0, 0, 0.
+
+A current that circulates around a loop always satisfies the law.
+That is the identity at work: a loop is a chain with no boundary.
+
+Kirchhoff's other law, about voltages around loops, is the same bookkeeping read on values instead of currents; Chapter 9 gives it.
+
+In the continuum, conservation of charge is the continuity equation, partial {t} rho plus the divergence of {J} equals 0.

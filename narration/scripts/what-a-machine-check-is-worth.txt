@@ -1,0 +1,38 @@
+What a machine check is worth.
+
+What has to be trusted.
+The steps that a person writes, such as rw and simp, are carried out by large and complicated programs, and they may have mistakes in them.
+That does not matter.
+All they do is build a complete proof in Lean's own language, and that proof is then checked by a small part of Lean called the kernel.
+If a step went wrong, the kernel refuses the result.
+
+A second program can check the kernel.
+The proofs in this book's file were also given to nanoda, a checker for Lean proofs written separately, in another programming language.
+It went through all 1,637 definitions and theorems that the file rests on, down to the first facts about whole numbers, and found no errors.
+
+What is assumed.
+Lean will list the axioms behind a theorem when it is asked.
+For this file there are three, and nearly all mathematics done in Lean rests on the same three: that two statements which imply each other are equal, that things declared equivalent may be treated as equal, and that from a collection known not to be empty, something can be chosen.
+A proof with a gap in it would be listed with a fourth, sorry ax.
+None here has it.
+
+What a machine cannot check.
+It cannot tell whether the definitions say what they are meant to say.
+If Rule had been defined wrongly, every theorem in the file would still be correct, and would be about something else.
+That is why the four definitions that open Reading the Lean code deserve more attention than all of the proofs: a reader has to look at those, and need not look at the rest.
+
+Nor does it say anything about the world outside.
+Lean has checked that a current built from cycles piles up nowhere.
+Whether electric current behaves that way is a question for an experiment.
+
+Where this has mattered.
+Georges Gonthier finished a complete formal proof of the four-color theorem in 2005; the first proof, of 1976, had rested on a computer search too long for anyone to check by hand.
+Thomas Hales and Samuel Ferguson announced a proof in 1998 that no packing of equal spheres is denser than the grocer's pyramid.
+The referees could not be certain of it, so Hales and a team of coauthors wrote it out for a machine, and finished in 2014.
+Leonardo de Moura began Lean in 2013.
+
+The whole file.
+It can be pasted into the Lean web editor, which needs nothing installed.
+Change a sign or drop a condition, and see where it stops.
+
+In standard terms: the de Bruijn criterion, that proofs be checkable by a small independent program; the axioms are propositional extensionality, soundness of quotients, and choice.

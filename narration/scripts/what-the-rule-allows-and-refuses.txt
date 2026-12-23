@@ -1,0 +1,20 @@
+What the rule allows and refuses.
+
+Split each column into its negative and positive parts: where a cell leaves from and where it arrives.
+The rule says that, for every cell, the two parts have the same boundary.
+Call two chains with the same boundary parallel; a cell is something that goes between two parallel chains.
+Their difference is then a chain with no boundary, a cycle.
+(Parallel is not the standard word homologous, which Chapter 4 defines: two chains are homologous when their difference is a boundary, which is stronger.)
+
+So a line may split into two lines with the same ends, and the cell between them is a lens.
+A cell may not go between two lines with different ends.
+A vertex and an antivertex may be made together from nothing, since their boundaries, the empty cell and minus the empty cell, cancel.
+A cell with a single vertex as its boundary is refused, and so is a cell whose boundary is two vertices with the same sign.
+
+Figure 2. Allowed: a lens; a ring of three edges filled by a cell {f} zero-one-two whose boundary is the ring; a vertex {v} zero and an antivertex {v} bar one made together by {e} zero bar one.
+
+How to compute it.
+To test a proposed cell, compute the boundary of its boundary.
+If any entry is nonzero, the cell is refused, and the nonzero entries say where its boundary fails to close.
+
+In standard terms: a new cell may be attached only along a cycle, a chain with zero boundary.

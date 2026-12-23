@@ -1,0 +1,143 @@
+[
+ {
+  "key": "rule",
+  "name": "∂∂ = 0",
+  "includes": [],
+  "asks": "$D^2 = 0$.",
+  "defined_in": "the-rule-as-a-matrix",
+  "buys": "cycles, boundaries, and holes; values; maps and homotopy; the harmonic split",
+  "without": "no holes at all; only a measure of how far a matrix is from the rule"
+ },
+ {
+  "key": "empty",
+  "name": "∅",
+  "includes": [
+   "rule"
+  ],
+  "asks": "a cell $\\varnothing$ that is the boundary of every vertex.",
+  "defined_in": "the-empty-cell",
+  "buys": "the rule counts the ends of an edge; reduced counts, so one vertex has no holes",
+  "without": "any list of vertices passes the rule as a boundary; counts shift by one at the bottom"
+ },
+ {
+  "key": "whole",
+  "name": "whole numbers",
+  "includes": [
+   "rule"
+  ],
+  "asks": "counting with whole numbers, not fractions.",
+  "defined_in": "every-world-is-pairs-and-singles",
+  "buys": "torsion: holes that only whole numbers see",
+  "without": "with fractions, torsion vanishes; modulo 2, signs and orientation vanish"
+ },
+ {
+  "key": "order",
+  "name": "order",
+  "includes": [
+   "rule"
+  ],
+  "asks": "no cell in its own boundary, or in the boundary of a cell in its boundary, and so on down.",
+  "defined_in": "order",
+  "buys": "a triangular listing; attaching builds every world; a depth for every cell",
+  "without": "self-reference is allowed; the holes do not change, and a change of cells restores an order"
+ },
+ {
+  "key": "parity",
+  "name": "parity",
+  "includes": [
+   "rule"
+  ],
+  "asks": "each cell even or odd, with $D$ joining even to odd.",
+  "defined_in": "what-needs-a-parity",
+  "buys": "the Euler count; products with signs; the index of $D + D^{\\top}$",
+  "without": "only the parity of the number of holes; products only modulo 2; and the Euler count depends on the parity chosen"
+ },
+ {
+  "key": "grading",
+  "name": "grading",
+  "includes": [
+   "order",
+   "parity"
+  ],
+  "asks": "a degree for each cell, given as data (computed depth by default), with $D$ lowering it by one.",
+  "defined_in": "graded-worlds",
+  "buys": "blocks; holes depth by depth and Betti numbers; exact sequences; products; duality",
+  "without": "holes are counted, but not where they live; a change of cells restores a grading, so it describes the cells, not the holes"
+ },
+ {
+  "key": "complex",
+  "name": "cell complex",
+  "includes": [
+   "grading"
+  ],
+  "asks": "the world comes from gluing balls, as a CW complex does.",
+  "defined_in": "cell-complexes",
+  "buys": "a space: shape, topological invariance, the fundamental group, the cup product",
+  "without": "worlds such as the star and the four-ended cell are allowed; there is no space to speak of"
+ },
+ {
+  "key": "manifold",
+  "name": "manifold",
+  "includes": [
+   "complex"
+  ],
+  "asks": "near every cell the world looks like a ball of one dimension.",
+  "defined_in": "what-makes-a-surface",
+  "buys": "surfaces and their classification; orientability; duality; spin structures",
+  "without": "duality fails, unless every link still has a sphere's holes (a homology manifold); surfaces lose their classification"
+ },
+ {
+  "key": "sizes",
+  "name": "sizes",
+  "includes": [],
+  "asks": "a positive size for each cell: an inner product, all 1 unless said; an indefinite one is the signature below.",
+  "defined_in": "the-harmonic-split",
+  "buys": "Laplacians, the harmonic split, modes and waves, the Hodge star, lengths and angles",
+  "without": "holes are unchanged; there are no lengths, angles, or modes"
+ },
+ {
+  "key": "group",
+  "name": "group",
+  "includes": [],
+  "asks": "an element of a group on each edge, beyond whole numbers.",
+  "defined_in": "a-group-on-each-edge",
+  "buys": "parallel transport, holonomy, curvature, gauge fields",
+  "without": "values are whole numbers only"
+ },
+ {
+  "key": "smooth",
+  "name": "smoothness",
+  "includes": [],
+  "asks": "a continuum: smooth manifolds and differential forms.",
+  "defined_in": "forms-in-coordinates",
+  "buys": "integrals, de Rham's theorem, differential equations, continuum limits",
+  "without": "everything stays discrete and exact"
+ },
+ {
+  "key": "signature",
+  "name": "signature",
+  "includes": [],
+  "asks": "sizes that are not all positive: a Lorentzian metric, its light cones, and a direction of time.",
+  "defined_in": "lorentzian-signature",
+  "buys": "light cones, timelike and spacelike, the wave operator, causal order, spacetime",
+  "without": "only Euclidean geometry, with imaginary time; no light cones"
+ },
+ {
+  "key": "dynamics",
+  "name": "dynamics",
+  "includes": [],
+  "asks": "an action, a field equation, or a measure on worlds: what selects which fields, or which worlds, occur.",
+  "defined_in": "yangmills-theory-in-summary",
+  "buys": "field equations and their solutions; the area law; Einstein's equation; Regge's action",
+  "without": "identities only: what holds for every field, not which field there is"
+ },
+ {
+  "key": "quantum",
+  "name": "quantum",
+  "includes": [],
+  "asks": "complex amplitudes and Planck's constant $\\hbar$.",
+  "defined_in": "monopoles-and-diracs-quantization",
+  "buys": "interference, quantization conditions, the sum over histories",
+  "without": "classical fields and particles only"
+ }
+]

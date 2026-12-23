@@ -1,0 +1,28 @@
+One shape, many worlds.
+
+Subdivision invariance says that a world and its subdivisions have the same holes.
+That is not yet the statement that holes belong to a shape.
+
+The gap is this.
+A shape can be cut into cells in many ways.
+Two such worlds need not have a common subdivision: there are spaces with two triangulations that no amount of further cutting makes the same.
+John Milnor gave the first examples in 1961, refuting a conjecture, the Hauptvermutung, that had stood since 1908.
+So subdivision alone cannot show that two triangulations of one space give the same holes.
+
+They do, and the proof goes through a definition of holes that uses no cells at all.
+James Alexander proved in 1915 that the holes of a triangulated space do not depend on the triangulation.
+Today the standard route is singular homology, set out by Samuel Eilenberg in 1944: it counts holes using every continuous map of a simplex into the space, so there is no choice of cells to make, and it agrees with the holes of every cell structure.
+That theorem is topology, not counting, and this book uses it without proof.
+
+For surfaces there is one more fact behind the classification below: every surface can be triangulated, proved by Tibor Radó in 1925.
+In three dimensions Edwin Moise proved the same in 1952.
+In four and more dimensions it fails: there are spaces that look like ordinary space near each point and cannot be triangulated.
+In dimension 4, Michael Freedman's {E} eight manifold of 1982 is one, by an invariant of Andrew Casson's; in every dimension from 5 up, Ciprian Manolescu proved in 2016 that such spaces exist.
+They can still be cut into cells of a looser kind: every compact manifold of dimension other than 4 has a CW structure (Robion Kirby and Laurence Siebenmann, 1969), and whether every 4-manifold has one is open.
+
+A small world that shows it.
+The square torus with 5 cells and the 7-vertex torus with 43 are never related by subdivision in this book.
+Each has two holes in depth 1 and one in depth 2.
+That they must agree is Alexander's theorem; that they do agree is a computation anyone can repeat.
+
+In standard terms: homology is a topological invariant (Alexander 1915; singular homology, Eilenberg 1944); the Hauptvermutung fails for complexes (Milnor 1961); surfaces and 3-manifolds are triangulable (Radó 1925, Moise 1952); some manifolds are not (Freedman 1982 with Casson; Manolescu 2016), though outside dimension 4 every compact manifold is a CW complex (Kirby Siebenmann 1969).

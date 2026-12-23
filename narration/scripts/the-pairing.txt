@@ -1,0 +1,22 @@
+The pairing.
+
+A value measures a chain by summing:
+
+the pairing of phi with {c} equals the sum over cells sigma of phi of sigma {c} sub sigma.
+
+where {c} sub sigma is the coefficient of cell sigma in {c}.
+
+A small world that shows it.
+Put a potential phi on the vertices of the triangle: phi of {v} zero equals 0, phi of {v} one equals 3, phi of {v} two equals 5.
+Pair it with the chain {v} two minus {v} zero: the pairing of phi with {v} two minus {v} zero equals 5 minus 0 equals 5.
+That is the potential difference between the two ends.
+
+Put a value omega on the edges: omega of {e} zero-one equals 3, omega of {e} one-two equals 2, omega of {e} zero-two equals 5.
+Pair it with the loop ell equals {e} zero-one plus {e} one-two minus {e} zero-two: 3 plus 2 minus 5 equals 0.
+That is the total difference around the loop.
+
+The pairing is the discrete form of integration.
+Pairing a value on edges with a path is integrating a field along it.
+Pairing a value on faces with a surface is integrating a flux through it.
+
+In standard terms: the pairing is the evaluation of a cochain on a chain, the pairing of phi with {c} equals phi of {c}; in the continuum, the integral over {c} of phi.

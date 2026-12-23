@@ -1,0 +1,50 @@
+Counting orientability.
+
+Orientability can be counted.
+
+Chapter 8 found that the projective plane has a hole in depth 2 when it is counted modulo 2, and none over the whole numbers.
+The extra hole looks like a mistake, but it is real, and comparing the two counts answers a question.
+Modulo 2 every sign disappears, since minus 1 equals plus 1, so counting modulo 2 is counting with no orientation at all.
+
+How to compute it.
+For a connected closed surface, compute the top hole twice: over the whole numbers and modulo 2.
+
+A table on the page.
+surface, sphere; top hole over whole numbers, 1; top hole modulo 2, 1; orientable, yes.
+surface, torus; top hole over whole numbers, 1; top hole modulo 2, 1; orientable, yes.
+surface, two-holed torus; top hole over whole numbers, 1; top hole modulo 2, 1; orientable, yes.
+surface, Klein bottle; top hole over whole numbers, none; top hole modulo 2, 1; orientable, no.
+surface, projective plane; top hole over whole numbers, none; top hole modulo 2, 1; orientable, no.
+
+The surface is orientable exactly when its top hole shows over the whole numbers.
+
+Why.
+Modulo 2 there are no signs, so the sum of all faces is always a cycle: each edge is met twice, and two is zero.
+Over the whole numbers, the sum of all faces with chosen signs is a cycle exactly when every edge is met once with each sign: exactly when the signs form an orientation.
+
+A small world that shows it.
+For the Klein bottle, the boundary of {f} equals 2 {e} prime zero-zero, which is zero modulo 2 and not zero over the whole numbers.
+
+This count is a test, not an object.
+It says whether the obstruction to orientability vanishes, and the obstruction itself has a name: the first Stiefel Whitney class, {w} one.
+It can be written down on the cells.
+
+Give each face a sense of turning, any one.
+Then give each edge a 1 if its two faces carry it the same way, and a 0 if they carry it in opposite directions.
+Call that record {w} one.
+Now walk from face to face across edges, and come back to the face you started on.
+The sum of the record along the walk, modulo 2, is 1 exactly when the walk brings a sense of turning back reversed.
+Changing the chosen sense on one face flips the record on every edge it shares with a different face, and leaves the sum along every closed walk the same.
+So the record depends on the choices, and its sums around closed walks do not; that is what makes it a class.
+The surface is orientable exactly when some choice makes the record zero on every edge.
+
+A small world that shows it.
+In the Klein bottle's square form, the one face meets {e} zero-zero once each way and {e} prime zero-zero twice the same way.
+So {w} one is 0 on {e} zero-zero and 1 on {e} prime zero-zero.
+The walk from the face across {e} prime zero-zero back to itself sums to 1: it reverses the hand.
+In the torus every edge is met once each way, and {w} one is zero everywhere.
+
+A closed walk from face to face is a loop in the dual world of Chapter 11, so {w} one is a value on the edges of the dual world.
+Chapter 15 meets the second class, {w} two, which decides whether spinors can live on a shape.
+
+In standard terms: a connected closed {n}-manifold has {H} sub {n} of {M} with coefficients in the integers modulo two equals the integers modulo two always, and {H} sub {n} of {M} with coefficients in the integers equals the integers exactly when it is orientable; {w} one of {M} in {H} upper 1 of {M} with coefficients in the integers modulo two is the obstruction, represented by the orientation cocycle on the dual cell structure, and the count above tests whether {w} one equals 0.

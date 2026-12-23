@@ -1,0 +1,12 @@
+Gravity, in summary.
+
+In general relativity, the curvature of spacetime satisfies a Bianchi identity, and its contracted form forces the source of gravity, energy and momentum, to be covariantly conserved, nabla mu {T} to the mu nu equals 0.
+Einstein's equation, {G} sub mu nu equals 8 pi {G} {T} sub mu nu over {c} to the 4, sets the source equal to the curvature.
+
+That covariant conservation does not give a conserved total over a region, or even a conserved current, unless spacetime has a matching symmetry, a Killing field.
+In general, there is no conserved total energy of a gravitating system.
+
+Charles Misner, Kip Thorne, and John Wheeler devote a chapter of Gravitation (1973) to reading the Bianchi identity as the boundary of a boundary, through Elie Cartan's moment of rotation.
+Warner Miller applied the same reading in 1986 to Regge's geometry, and Arkady Kheyfets and Miller carried it through electromagnetism, Yang Mills theory, and gravity in 1991.
+
+In standard terms: nabla mu {G} to the mu nu equals 0 forces nabla mu {T} to the mu nu equals 0.

@@ -1,0 +1,5 @@
+Chapter nine. Values on cells.
+
+Chains are what a world is made of.
+Values on cells are what measures them, and the transpose of {D} acts on values with no help from anything else.
+Summing a value over a boundary is Stokes' theorem.

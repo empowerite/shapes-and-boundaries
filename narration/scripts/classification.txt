@@ -1,0 +1,25 @@
+Classification.
+
+Two numbers tell every connected closed surface apart: whether it is orientable, and its Euler count.
+
+- An orientable closed surface is a sphere with {g} handles, for some {g} is at least 0, and chi equals 2 minus 2 g.
+- A non-orientable closed surface is a sphere with {k} crosscaps, for some {k} is at least 1, and chi equals 2 minus {k}. One crosscap gives the projective plane; two give the Klein bottle.
+
+A handle is a torus sewn in: cut a small disc out of the sphere and out of a torus, and glue the two along the circles left behind.
+A crosscap is a Mobius strip sewn in the same way, along its one boundary circle.
+Sewing two surfaces together along such circles is their connected sum, written sharp: the two-holed torus, a sphere with two handles, is {T} sharp {T}, and the Klein bottle is the projective plane twice, {P} sharp {P}.
+
+For a surface with boundary, add a third number: how many circles its boundary has.
+The cylinder and the Mobius strip both have chi equals 0; the cylinder is orientable with two boundary circles, and the Mobius strip is not orientable, with one.
+
+How to compute it.
+Count orientability as in the section before last.
+Count chi from the numbers of cells.
+Count the boundary circles from the edges that lie on only one face.
+Those three numbers name the surface.
+
+This is a theorem, and it means the counts in this chapter are complete.
+No two different surfaces share all three.
+
+In standard terms: the classification theorem for compact surfaces.
+Mobius (1863) and Camille Jordan (1866) classified the orientable ones, Walther von Dyck (1888) added the non-orientable ones, Max Dehn and Poul Heegaard gave the combinatorial proof in 1907, and Henry Brahana completed it rigorously in 1921; Tibor Radó's theorem of 1925, that every surface can be triangulated, makes it a classification of all compact surfaces.

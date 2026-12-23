@@ -1,0 +1,22 @@
+Boundaries.
+
+A boundary is a chain that is the boundary of something.
+In matrix terms, it is a column of the form {D} {c} for some chain {c}.
+
+Every boundary is a cycle, since {D} of {D} {c} equals {D} squared {c} equals 0.
+That is the identity, read once more.
+The question that defines a hole is the converse: is every cycle a boundary?
+
+A small world that shows it.
+In the hollow triangle, the empty cell is the boundary of {v} zero.
+{v} one minus {v} zero is the boundary of {e} zero-one, and {v} two minus {v} one is the boundary of {e} one-two, and every balanced sum of the three vertices is a combination of these two.
+The loop is a cycle, but no chain has it as its boundary: there is no face.
+It is a cycle that is not a boundary.
+
+In the filled triangle the loop is the boundary of the face, and every cycle is a boundary.
+
+How to compute it.
+The boundaries are the column space of {D}.
+Their number of independent directions is the rank of {D}.
+
+In standard terms: the boundaries form the group {B} equals the image of the boundary map, and the boundary squared is zero says {B} lies in {Z}.

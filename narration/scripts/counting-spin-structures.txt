@@ -1,0 +1,18 @@
+Counting spin structures.
+
+When a shape has spin structures, it usually has several.
+The number is a count of holes modulo 2.
+
+What it means.
+Two spin structures differ by a choice, for each independent loop of depth 1, of whether to flip the sign.
+So the spin structures are in one-to-one correspondence with the holes of depth 1 counted modulo 2, after one is fixed: there are 2 to the {b} of them, where {b} is the number of holes of depth 1 counted modulo 2.
+
+A small world that shows it.
+The sphere has no loops that bound nothing, so it has exactly one spin structure.
+The torus has two independent loops, so it has 2 squared equals 4 spin structures: around each loop, spinors may come back with the same sign or the opposite one.
+In string theory these four are the periodic and antiperiodic boundary conditions of the fermions on a torus.
+
+How to compute it.
+Compute the holes of depth 1 modulo 2 from {D}, as in Chapter 8.
+
+In standard terms: the spin structures on a spin manifold form a torsor over {H} upper 1 of {M} with coefficients in the integers modulo two.

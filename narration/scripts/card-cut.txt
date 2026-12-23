@@ -1,0 +1,5 @@
+Live figure: cutting a shape, and counting again.
+
+Pick a shape. Click an edge to cut it in two, or a face to cut it into triangles from a new vertex at its center.
+The numbers of vertices, edges, and faces grow with every cut. Their alternating sum, the number of pieces, and the number of loops that bound nothing stay where they started.
+Press Try it to start.

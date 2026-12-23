@@ -1,0 +1,29 @@
+A hole only whole numbers see.
+
+The torsion holes of Chapter 4 show up only when chains use whole numbers.
+With a grading, each one has a depth, and a small shape that has one can be drawn.
+
+A small world that shows it.
+Take two vertices {v} zero and {v} one, and two edges between them, {e} zero-one from {v} zero to {v} one and {e} one-zero back.
+Together they make a circle, {e} zero-one plus {e} one-zero.
+Now attach a face whose boundary goes around that circle twice:
+
+the boundary of {f} zero-one equals 2 {e} zero-one plus 2 {e} one-zero.
+
+The rule holds, since the boundary of the circle is zero.
+
+The circle is a cycle.
+It is not a boundary: the only boundaries of depth 1 are whole multiples of 2 {e} zero-one plus {e} one-zero, and the circle is half of that.
+But twice the circle is a boundary.
+
+So this world has a hole that disappears when doubled.
+Whole numbers see it.
+Fractions do not: with fractions allowed, the circle is the boundary of one half {f} zero-one.
+And counting modulo 2, where 2 equals 0, sees it differently again, as the next sections show.
+
+Figure 12. The face {f} zero-one wraps the circle {e} zero-one plus {e} one-zero twice, so its column of {D} holds 2s.
+
+What this world protects is whether the circle has been gone around an odd or an even number of times.
+It is the cell structure of the projective plane, which Chapter 10 builds by gluing a square.
+
+In standard terms: {H} one equals the integers modulo two, a torsion group.

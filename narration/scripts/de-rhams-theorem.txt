@@ -1,0 +1,22 @@
+De Rham's theorem.
+
+Georges de Rham proved in his thesis of 1931 that the de Rham map is an isomorphism on cohomology with real coefficients.
+
+the de Rham {H} upper {k} of {M} is the same as {H} upper {k} of {M} with coefficients in the reals.
+
+What it means.
+The holes of a smooth shape, counted by closed forms that are not exact, are the same as the holes of any world cut from it, counted by closed values that are not exact, with real numbers allowed.
+Calculus and counting give the same answer.
+The comparison is in ordinary counts, without the empty cell: the de Rham {H} upper 0 of a connected shape is the reals, the constant functions, while this book's reduced count gives no hole in depth 0.
+
+The theorem had been conjectured by Elie Cartan, and it rests on Poincare's lemma of Chapter 6.
+It is the precise sense in which the discrete count of holes already holds what the continuum's closed forms count, with real coefficients.
+It is an isomorphism of groups, of counts.
+Forms carry more than counts: they can be multiplied, and the section on same matrix and different shape below shows that the products see what the boundary matrix of a CW world does not.
+
+What it does not cover.
+Torsion.
+Forms take real values, so de Rham cohomology sees only the holes that fractions see.
+The hole of order 2 in the projective plane has no differential form.
+
+For more, see de Rham cohomology and characteristic classes.

@@ -1,0 +1,13 @@
+Phase space.
+
+In William Rowan Hamilton's formulation of mechanics, the state of a system is a point {q}, {p} of positions and momenta: a point in phase space.
+The energy {H} of {q}, {p} decides how each state moves.
+
+Phase space carries a 2-form, the symplectic form:
+
+omega equals {d} {p} wedge {d} {q}.
+
+It measures signed area in each plane of a position and its momentum.
+It is the derivative of the 1-form {p} {d} {q}, so it is closed: {d} omega equals 0.
+
+In standard terms: the cotangent bundle with its canonical symplectic form.

@@ -1,0 +1,21 @@
+Seeing the blocks.
+
+A boundary matrix can be read at a glance once it is drawn in blocks.
+
+List the cells by depth, the empty cell first.
+Draw a rectangle around each block {D} sub {k}.
+In a graded, ordered world every nonzero entry lies in one of the rectangles, and the rectangles climb from the top left to the bottom right, one step above the diagonal.
+
+What the picture shows:
+
+- The staircase is the order: everything lies above the diagonal.
+- The width of each step is the number of cells at that depth.
+- An empty step means no cells of that depth: a world of vertices and edges only has no {D} two.
+- An entry outside the steps means the world is not graded.
+- An entry on or below the diagonal, in a depth listing, means a cell reaches up, and the world is not ordered.
+
+A small world that shows it.
+The filled triangle's 8 by 8 matrix has three steps: {D} zero, one row by three columns; {D} one, three by three; and {D} two, three by one.
+Its 64 entries are 12 ones and minus ones, all inside the steps, and 52 zeros.
+
+In standard terms: the block picture is the chain complex drawn as one matrix.

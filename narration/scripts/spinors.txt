@@ -1,0 +1,4 @@
+Chapter 15. Spinors.
+
+Everything built so far turns by whole numbers: rotate it once and it comes back.
+A spinor needs two full turns, and whether a shape can carry spinors at all is one more count modulo 2.

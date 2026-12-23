@@ -1,0 +1,47 @@
+Homology.
+
+A hole is a cycle that is not a boundary, counted up to boundaries.
+Two cycles that are homologous count as the same hole.
+
+So a hole is not one particular loop.
+It is the whole family of cycles that can be swept into one another.
+In the hollow triangle, the loop, the loop taken twice, and the loop taken backward are three cycles, and they are all multiples of one hole.
+
+The holes of a world form its homology:
+
+{H} equals cycles over boundaries equals the kernel of {D} over the image of {D}.
+
+The fraction bar means "counted up to": two cycles are the same element of {H} when they differ by a boundary.
+
+A small world that shows it.
+
+A table on the page.
+world, the empty cell alone; cells, 1; holes, one: the empty cell, which bounds nothing.
+world, a single vertex; cells, 2; holes, none: the empty cell is now the boundary of the vertex.
+world, two separate edges; cells, 7; holes, one: a vertex of one edge minus a vertex of the other.
+world, hollow triangle; cells, 7; holes, one: the loop.
+world, filled triangle; cells, 8; holes, none.
+world, hollow tetrahedron; cells, 15; holes, one: its surface.
+
+Each entry was computed from {D} alone.
+The hollow triangle's hole is a loop and the hollow tetrahedron's is a closed surface, but nothing in this table says so.
+The count does not know which kind of hole it has found.
+Telling a loop from a surface is what a grading adds, in Chapter 8.
+
+Treating holes as a group, not only as numbers, is due to Emmy Noether, around 1925, with Leopold Vietoris (1927) and Heinz Hopf (1928), who wrote it down; before them, Poincare and his successors counted holes by numbers alone.
+
+How to compute it.
+The next sections count holes. To find them, reduce the columns.
+List the cells so that each comes after its boundary, and take the columns from left to right.
+While the lowest nonzero entry of a column is in the same row as the lowest entry of an earlier column, subtract the multiple of the earlier column that removes it.
+A column that becomes zero has shown a cycle: the cell, plus everything that was subtracted.
+A column that does not is a boundary, and it fills the cycle that belongs to the cell of its lowest entry.
+The cycles that are never filled are the holes.
+In the hollow triangle, {v} zero fills the empty cell; the columns of {v} one and {v} two become zero, and show the cycles {v} one minus {v} zero and {v} two minus {v} zero; {e} zero-one fills the first and {e} one-two the second.
+The column of {e} zero-two becomes zero after both are subtracted, and shows the cycle {e} zero-two minus {e} one-two minus {e} zero-one.
+Nothing fills it.
+It is the loop, and it is the hole.
+Fractions may be needed along the way; persistent homology, in Neighboring fields, is this computation with a record of when each hole appears and when it is filled.
+
+In standard terms: the homology of a differential module, {H} of {C} equals the kernel of the boundary map over the image of the boundary map.
+For a graded world it is the sum of the reduced homology groups tilde {H} sub {k} over all {k}.

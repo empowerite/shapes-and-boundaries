@@ -1,0 +1,17 @@
+Parallel transport.
+
+Carrying a value along a path, edge by edge, is parallel transport.
+
+The convention in this book: for an edge {e} from {s} to {t}, the element {U} sub {e} carries a value at {t} to {s}.
+Along a path of several edges, multiply their elements in order.
+Running an edge backward uses the inverse, {U} sub {e} inverse.
+
+A small world that shows it.
+On the hollow triangle, carry an arrow from {v} two to {v} zero along {e} one-two and then {e} zero-one: apply {U} one-two, then {U} zero-one, for a total of {U} zero-one {U} one-two.
+Along the direct edge {e} zero-two instead: {U} zero-two.
+The two routes need not agree.
+
+How to compute it.
+Multiply the edge elements along the path, from the starting end to the finishing end, inverting each element on an edge walked backward.
+
+In the continuum this is parallel transport along curves.

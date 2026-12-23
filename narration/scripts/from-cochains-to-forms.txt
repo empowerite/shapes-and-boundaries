@@ -1,0 +1,4 @@
+Chapter 13. From cochains to forms.
+
+Values on cells and differential forms agree exactly for the derivative, and only approximately for everything else.
+The one construction that does not carry over is multiplication, and it is one reason why holes alone do not fix a shape.

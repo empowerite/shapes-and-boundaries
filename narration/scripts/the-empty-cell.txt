@@ -1,0 +1,21 @@
+The empty cell.
+
+One cell needs a word of its own.
+The empty cell is the boundary of every vertex.
+
+It lets a world count the ends of an edge.
+With the boundary of {v} equals the empty cell for every vertex {v}, the boundary of the boundary of an edge is the empty cell minus the empty cell equals 0 exactly when the edge has one end arriving and one leaving.
+Take the empty cell away and every vertex has boundary 0.
+Then an edge with one end, or three, has a boundary whose boundary is still 0, and the rule no longer sees how many ends an edge has.
+
+A small world that shows it.
+Suppose a cell {x} had boundary {v} zero alone: an edge with one end.
+With the empty cell, the boundary of the boundary of {x} equals the boundary of {v} zero equals the empty cell is not 0, and the rule refuses {x}.
+Without it, the boundary of the boundary of {x} equals 0, and {x} slips through.
+
+Its own boundary is 0.
+Once Chapter 5 gives cells a depth, the empty cell sits at depth minus 1, one below the vertices.
+
+In standard terms: the empty cell is the augmentation.
+A chain complex with it is augmented, and its holes are the reduced holes of the usual theory.
+Chapter 4 shows the difference it makes: a single vertex, with the empty cell, has no holes at all.

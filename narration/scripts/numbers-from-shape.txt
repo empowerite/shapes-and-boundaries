@@ -1,0 +1,11 @@
+Numbers from shape.
+
+A table on the page. 5 laws follow.
+Winding of a phase around a vortex line. By symmetry: none. By the identity: alone. The vorticity is a coboundary, so vortex lines have no ends (Vortex lines). How far it holds: while the phase is defined all around the line.
+Magnetic flux through a superconducting ring. By symmetry: none. By the identity: alone. The phase winds a whole number of times around the ring. How far it holds: exact in a thick ring, in steps of {h} over 2 e (Deaver and Fairbank, and Doll and Näbauer, 1961).
+The Burgers vector of a dislocation in a crystal. By symmetry: none. By the identity: alone. Lines of dislocation have no ends, and where they meet their Burgers vectors add to zero: Kirchhoff's current law for a value that is a vector (Frank, 1951). How far it holds: inside the crystal. A line may end at its surface.
+The number of skyrmions. By symmetry: none. By the identity: alone. The current is a closed form carried back by the field, and what is carried back is closed (Pushing chains, pulling values). How far it holds: while the field stays smooth. Tony Skyrme proposed that this number is baryon number (1962).
+The difference between the two ends of a line: the kink number. By symmetry: none. By the identity: alone. The current is {j} equals {D} transpose phi, so its total depends only on the two ends. How far it holds: while the values at the ends stay put.
+
+No symmetry appears in this table.
+Each number is a total of something closed, and it is a whole number because something winds.

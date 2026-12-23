@@ -1,0 +1,16 @@
+Ponzano and Regge.
+
+Giorgio Ponzano and Tullio Regge found in 1968 that the 6 j symbols of angular momentum, numbers that measure how three spins can be recombined, approximate, for large spins, a cosine of Regge's action for a tetrahedron, with a factor that depends on its volume.
+The edge lengths of the tetrahedron are {j} plus one half.
+Justin Roberts proved the asymptotic formula in 1999.
+
+What it does.
+A sum over 6 j symbols attached to the tetrahedra of a triangulation gives a model of three-dimensional quantum gravity.
+Geometry, in the form of Regge's action, emerges in the limit of large spins.
+
+What it assumes.
+Again {S} {U} two, now with three-dimensional Euclidean signature, and a triangulation given in advance.
+The sum also diverges, and making it finite was the start of the next program.
+Extensions to four dimensions and to the signature of spacetime have been studied for decades, as spin foam models, and each adds structure of its own.
+
+In standard terms: the Ponzano Regge model, and spin foams.

@@ -1,0 +1,14 @@
+Yang Mills theory, in summary.
+
+The strong and weak forces are Yang Mills fields: connections, in the sense of Chapter 14, whose group is {S} {U} three or {S} {U} two.
+
+- The potential {A} gives a covariant derivative nabla equals {d} plus {A}.
+- Its square is the field strength, {F} equals {d} {A} plus {A} wedge {A}.
+- The Bianchi identity nabla {F} equals 0 holds for every potential, by associativity.
+- The field equation is nabla star {F} equals {j}. Applying nabla once more gives nabla {j} equals nabla squared star {F} equals {F} wedge star {F} equals 0, so the current is conserved in the covariant sense. What does the conserving is that nabla squared is curvature, not the Bianchi identity, which plays that part only in gravity (Chapter 14).
+- Chen Ning Yang and Robert Mills wrote the theory down in 1954; Ronald Shaw found it independently in his thesis of 1955, and Ryoyu Utiyama gave it for any group, and for gravity, in 1956.
+
+In 1974, Kenneth Wilson put a group element on every edge of a lattice and used each square's holonomy, the plaquette, as the field strength.
+His strong-coupling expansion sums over surfaces whose boundary is the path of a quark: the identity at work, admitting a surface exactly when its boundary is the given path.
+
+In standard terms: non-abelian gauge theory and its lattice formulation.

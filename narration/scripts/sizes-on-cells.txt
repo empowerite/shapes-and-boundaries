@@ -1,0 +1,25 @@
+Sizes on cells.
+
+A metric on a world, in its simplest form, gives every cell a positive size.
+A length for each edge, an area for each face, a volume for each solid.
+Vertices get size 1.
+
+From the sizes, build a positive weight {w} sub sigma for each cell, and collect the weights of each depth in a diagonal matrix {W} sub {k}.
+The weights turn values into chains: a value phi becomes the chain {c} equals {W} phi, cell by cell, {c} sub sigma equals {w} sub sigma phi of sigma.
+That one rule fixes everything else, and this book uses no other:
+
+the {W} inner product of phi and psi equals the sum over sigma of {w} sub sigma phi of sigma psi of sigma, the {W} inner product of {c} and {c} prime equals the sum over sigma of {c} sub sigma {c} prime sub sigma over {w} sub sigma.
+
+The first is the inner product of two values, the second of two chains, and the two agree: the {W} inner product of {W} phi and {W} psi equals the {W} inner product of phi and psi.
+In discrete exterior calculus the weight of a cell is the ratio of the size of its dual cell to its own size, {w} sub sigma equals the size of sigma star over the size of sigma, which the next section uses.
+
+A small world that shows it.
+In a circuit, the weight on each wire is its conductance {g} equals 1 over {R}.
+Turning a voltage, a value, into a current, a chain, is multiplying by the conductance: Ohm's law, one wire at a time, with the sign fixed in the section on circuits below.
+The diagonal matrix {G} equals {W} one of conductances is the circuit's metric.
+
+The choice of sizes is free.
+Counting supplies none of them.
+Each physical setting brings its own: resistances in a circuit, lengths and angles in a mesh, the metric of spacetime in gravity.
+
+In standard terms: a diagonal inner product on each chain group; in discrete exterior calculus, the weights come from the sizes of each cell and of its dual cell.

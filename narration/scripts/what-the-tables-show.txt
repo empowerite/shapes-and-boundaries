@@ -1,0 +1,26 @@
+What the tables show.
+
+A table on the page counts the rows.
+Space, time, and motion: 8 rows; 1 by the identity alone, 1 with a field equation, 6 with a no.
+Charges and gauge fields: 7 rows; 2 by the identity alone, 3 with a field equation, 2 with a no.
+Numbers of particles: 8 rows; 0 by the identity alone, 0 with a field equation, 8 with a no.
+Numbers from shape: 5 rows; 5 by the identity alone, 0 with a field equation, 0 with a no.
+Fluids, plasmas, and phase space: 7 rows; 2 by the identity alone, 5 with a field equation, 0 with a no.
+Extra constants of motion: 4 rows; 0 by the identity alone, 1 with a field equation, 3 with a no.
+Networks and ledgers: 5 rows; 4 by the identity alone, 0 with a field equation, 1 with a no.
+All: 44 rows; 14 by the identity alone, 10 with a field equation, 20 with a no.
+
+Counting rows proves nothing about nature, since how the laws are split into rows is a choice.
+But the pattern does not depend on the splitting.
+
+- The identity gives the laws of flux and of winding. Where a quantity is the boundary or the coboundary of something, it is conserved, and no symmetry is needed.
+- Symmetry gives the laws of motion. Energy, momentum, and angular momentum come from the symmetries of space and time. To get them from cells alone, one would first have to get those symmetries, and Discrete Noether says why a lattice does not have them.
+- Gauge charges have both. There the symmetry and the identity are one fact.
+- Baryon number, lepton number, and the flavors have neither explanation. Their symmetries were noticed, not required, and several of them are already known to fail.
+
+What is not conserved.
+Entropy grows, or at best stays the same.
+The number of photons changes whenever a lamp is lit.
+Mechanical energy is lost to friction, though the energy of everything together is not.
+The masses of the parts of an atom add to more than the mass of the atom.
+And light that crosses an expanding universe loses energy to nothing in particular, because an expanding universe does not look the same at two times.

@@ -1,0 +1,16 @@
+The Clifford algebra of forms.
+
+There is an algebra in which forms can be multiplied so that a square root of the Laplacian appears.
+
+What it means.
+William Clifford's algebra has generators gamma mu with gamma mu gamma nu plus gamma nu gamma mu equals 2 delta to the mu nu.
+That is the Euclidean form, with the identity matrix delta to the mu nu, and it is the one this chapter uses.
+Dirac's matrices satisfy the Lorentzian form, gamma mu gamma nu plus gamma nu gamma mu equals 2 eta to the mu nu, with the Lorentzian metric eta equals diag of 1, minus 1, minus 1, minus 1 of Chapter 12; the two differ by a factor of {i} on some generators.
+Dirac used 4 by 4 matrices satisfying these rules to write his equation.
+Dmitri Ivanenko and Lev Landau noticed in 1928 that a field made of forms of every degree can obey a first-order equation like Dirac's, and Erich Kahler worked it out in 1962: the forms themselves, with a suitable product, satisfy the same rules, the Clifford product of forms.
+Then {d} plus delta, or {d} minus delta with the other sign of delta, acts on sums of forms of every degree as Dirac's operator acts on spinors, and its square is the Laplacian.
+
+The discrete version is Chapter 12's {D} plus {D} transpose, acting on chains of every depth at once.
+It is a square root of Delta because D squared equals zero.
+
+In standard terms: the exterior algebra with the Clifford product, Lambda of {V} is the same as Cl {V} as vector spaces.

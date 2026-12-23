@@ -1,0 +1,32 @@
+The Dirac Kahler field.
+
+Kahler's field is a sum of forms of every degree: in four dimensions, 1 plus 4 plus 6 plus 4 plus 1 equals 16 components.
+Dirac's spinor has 4.
+
+Side by side, in Euclidean signature, the two equations read
+
+gamma mu partial mu plus {m} psi equals 0, of {d} minus delta plus {m} Phi equals 0.
+
+On the left, psi is Dirac's spinor and the gamma mu are his four matrices.
+On the right, Phi is Kahler's sum of forms, and {d} minus delta is the exterior derivative minus its adjoint, acting through the Clifford product.
+Each operator, gamma mu partial mu and {d} minus delta, squares to the same second-order operator, the boundary of mu partial mu, so in flat space every component of either field obeys the boundary of mu partial mu minus {m} squared {f} equals 0.
+
+What it means.
+The 16 components of Kahler's field are a spinor times a dual spinor: 4 by 4.
+In flat space, the field splits into four pieces, each obeying the Dirac equation, four copies of a Dirac field.
+Put on a hypercubic lattice, Kahler's equation becomes the staggered fermions of lattice computations, and the four copies are their four tastes; Peter Becher and Hans Joos, and independently Jeffrey Rabin, showed the equivalence in 1982.
+John Kogut and Leonard Susskind introduced staggered fermions in 1975 in Hamiltonian form, on a lattice of space alone, where they describe two flavors; the four Euclidean tastes come from the four-dimensional form of Susskind (1977) and of H. S. Sharatchandra, H. J. Thun, and P. Weisz (1981).
+The four tastes are exactly alike only in the limit of small spacing: on the lattice, taste symmetry is broken by terms proportional to the square of the spacing.
+
+A table on the page.
+the field; Dirac (1928), a spinor: 4 complex numbers at each point; Dirac Kahler (1962), a sum of forms of every degree: 16 components.
+how it turns; Dirac (1928), as a spinor: sign change after one full turn; Dirac Kahler (1962), as a tensor: returns after one full turn.
+the derivative part; Dirac (1928), gamma mu partial mu; Dirac Kahler (1962), {d} minus delta, with the Clifford product.
+on a lattice; Dirac (1928), the direct version gives 16 particles, not one; Dirac Kahler (1962), staggered fermions: four tastes.
+
+What it does not do.
+Kahler's field turns as a tensor.
+It is a spinor times a dual spinor, and the two sign changes cancel.
+So it has whole-number spin, like everything built from forms.
+
+In standard terms: Lambda tensor the complex numbers is the same as {S} tensor {S} star in four dimensions.

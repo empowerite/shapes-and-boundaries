@@ -1,0 +1,5 @@
+Live figure: finding holes by cooling.
+
+Eight random fields are put on the edges of a sheet of squares, and left to cool. Remove a few squares, press Play, and watch. As many fields survive as the sheet has holes, and what is left of them runs around the holes.
+A torus with nothing removed keeps two, one for each way around.
+Press Try it to start.

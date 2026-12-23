@@ -1,0 +1,29 @@
+Cell complexes.
+
+Topologists build spaces the same way this book builds worlds: one cell at a time, each glued along its boundary.
+
+A CW complex, introduced by J. H. C. Whitehead in 1949, is a space built in stages.
+Start with a set of vertices.
+Attach intervals by gluing their two ends to vertices.
+Attach discs by gluing their boundary circles to loops already built.
+Attach solid balls by gluing their boundary spheres, and so on up.
+The cells are the open pieces, and each has a dimension given as data: a disc is a 2-cell however it was glued.
+
+Every CW complex has a cellular chain complex: one basis element per cell, with a boundary matrix whose entries count, with signs, how many times each cell's boundary wraps around each cell one dimension down.
+That is a world in this book's sense.
+
+A small world that shows it.
+The circle as a CW complex has one vertex {v} zero and one interval {e} zero-zero whose two ends are both glued to {v} zero.
+Its boundary is {v} zero minus {v} zero equals 0.
+A disc glued along it, wrapping once, gives the filled circle; glued wrapping twice, it gives the projective plane, met again in Chapter 8.
+
+Write the disc as {f}, wrapping {k} times. The boundary matrix is
+
+The matrix is shown on the page.
+
+with {k} equals 1 for the filled circle and {k} equals 2 for the projective plane. Drop the last row and column, and what is left is the circle alone, whose interval has a column of zeros.
+
+The difference from simplices is economy.
+A torus needs 14 triangles as a simplicial complex, but only one vertex, two edges, and one face as a CW complex.
+
+Cellular homology computes the holes of a space from its cells alone.

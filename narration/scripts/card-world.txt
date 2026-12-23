@@ -1,0 +1,6 @@
+Live figure: a world and its holes.
+
+Pick a world from the list: triangles, a hollow tetrahedron, cube, and octahedron, the torus, the Klein bottle, and the projective plane, each glued from one square, a lens space, and the cell with four ends.
+Click the name of a cell to see its column, its boundary, outlined in gold, and its row, the cells it helps bound, outlined in purple. The heavy lines cut the matrix into its blocks.
+Above the matrix, the card checks that its square is zero and counts the holes. The count uses Smith normal form on each block, exactly as the section above describes, and it reports torsion where whole numbers see it.
+Press Try it to start.

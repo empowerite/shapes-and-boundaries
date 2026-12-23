@@ -1,0 +1,6 @@
+Live figure: holes with no depth.
+
+Pick a matrix from the list: worlds from shapes, worlds that no shape gives, a pair that lies in its own boundary, and two matrices that break the rule.
+Click an entry to raise it by one, or shift-click to lower it. The card squares the matrix after every change, and when the rule holds it counts the holes with no depth at all: the rank, the invariant factors, the pairs and singles, and whether the cells can be split into even and odd.
+When the rule fails, it says by how much.
+Press Try it to start.

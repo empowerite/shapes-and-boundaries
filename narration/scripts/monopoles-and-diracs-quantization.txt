@@ -1,0 +1,20 @@
+Monopoles and Dirac's quantization.
+
+Chapter 2 met Dirac's magnetic monopole: a point with a net magnetic flux out of every sphere around it.
+
+What it means, in the language of holes.
+Remove the monopole's point.
+The sphere around it is now a hole of depth 2, a closed surface that bounds nothing in what remains.
+The magnetic field {F} is closed, {d} {F} equals 0, everywhere that remains.
+It is not exact: its flux through the sphere is not zero, so no single potential {A} with {F} equals {d} {A} covers the sphere.
+{F} is a closed value that pairs nonzero with a hole: a cohomology class.
+
+Dirac's condition, {e} {g} equals {n} over 2 {h} bar {c} in Gaussian units, says that this class, suitably normalized, takes a whole-number value on the hole.
+The magnetic charge is the integer that the cohomology class assigns to the sphere.
+
+The whole number has a name.
+A phase field on a surface around a hole may twist as it goes around: patched together from pieces, the phases may fail to match up by whole turns.
+The number of whole turns, counted over the sphere, is the first Chern class of the phase field, after Shiing-Shen Chern (1946).
+It is the magnetic charge.
+
+In standard terms: the first Chern class of a {U} one bundle is an integral cohomology class; the monopole charge is its value on the sphere (Dirac 1931; Wu and Yang 1975 in the language of bundles).

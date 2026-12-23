@@ -1,0 +1,16 @@
+The rest of the spectrum depends on the metric.
+
+Everything about Delta except its zero modes changes with the sizes.
+
+That includes the frequencies of waves, the rates of diffusion, the shapes of the modes, and the split into gradient and curl parts beyond the zero modes.
+In the weighted triangle, one size changed from 1 to 2, and one eigenvalue moved from 3 to 5.
+
+So counting and geometry divide the work like this.
+
+A table on the page.
+from counting alone, the holes, with torsion; needs sizes on cells, the Laplacian's nonzero eigenvalues.
+from counting alone, the number of zero modes; needs sizes on cells, the zero modes' shapes.
+from counting alone, the coboundary, Stokes, cohomology; needs sizes on cells, waves, heat flow, Ohm's law.
+from counting alone, conservation laws; needs sizes on cells, field equations with sources.
+
+In standard terms: homology is a topological invariant; the spectrum of the Laplacian is a geometric one, and it can hear much, though not all, of the shape of a manifold.

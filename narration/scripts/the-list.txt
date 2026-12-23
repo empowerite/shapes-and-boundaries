@@ -1,0 +1,19 @@
+The list.
+
+Parts II to IV separated what a world gives from what must be added.
+This is what must be added, and, row by row, how much a world already carries.
+
+A table on the page.
+structure, a product on values; what it gives, cup products, how cells are glued beyond their counts; does a world carry it?, yes for a simplicial world; not for a general CW world, which needs a diagonal chosen; where this book met it, Chapter 13.
+structure, a spin structure; what it gives, which frames count as the same after a full turn; does a world carry it?, whether one exists ({w} two) and the choices of one are computable from the cells; where this book met it, Chapter 15.
+structure, spinor values; what it gives, electrons, and all matter with half-integer spin; does a world carry it?, no: they need the group Spin {n}, or {S} {L} two {C}, and sizes; where this book met it, Chapter 15.
+structure, a connection; what it gives, parallel transport, curvature, gauge fields; does a world carry it?, no: a group on each edge; where this book met it, Chapter 14.
+structure, a metric: a Lorentzian conformal class, plus a volume; what it gives, light cones and angles; with the volume, lengths and times; does a world carry it?, no; under the hypotheses of the theorems below, the conformal class is the causal order, and a causal set supplies the volume by number; where this book met it, Chapters 12 and 16, and this chapter.
+structure, a direction of time; what it gives, the Stueckelberg Feynman reading of antiparticles; does a world carry it?, no; where this book met it, this chapter.
+structure, an action, or field equations; what it gives, which fields actually occur; does a world carry it?, no; where this book met it, Chapter 16.
+structure, quantum amplitudes and {h} bar; what it gives, interference, and the sum over histories; does a world carry it?, no; where this book met it, Chapters 16 and 17.
+
+In the continuum each of these is supplied as part of a manifold's structure, or chosen on top of it.
+A boundary matrix supplies the first row for simplicial worlds and part of the second; the rest it does not.
+
+In standard terms: a world is a based chain complex; a spacetime is a Lorentzian spin manifold with a gauge bundle and an action, which carries far more.

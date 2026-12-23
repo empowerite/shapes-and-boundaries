@@ -1,0 +1,49 @@
+What needs a parity.
+
+Two things cannot be had from the rule alone.
+
+Products.
+Two worlds should have a product, whose cells are pairs of cells, one from each, with the boundary taken in each factor in turn.
+The obvious matrix is {D} tensor 1 plus 1 tensor {D}.
+Its square is {D} squared tensor 1 plus 2 times {D} tensor {D} plus 1 tensor {D} squared equals 2 times {D} tensor {D}, which is not zero.
+For the edge with its two ends, times itself, 16 entries of the square are plus or minus 2.
+
+There are two ways out.
+Count modulo 2, where 2 equals 0, and the product is a world, but signs and orientation are lost.
+Or give each cell a parity, even or odd, so that every nonzero entry of {D} joins an even cell to an odd one.
+Then the sign sigma, plus 1 on even cells and minus 1 on odd ones, satisfies sigma {D} equals minus {D} sigma, and {D} tensor 1 plus sigma tensor {D} squares to zero.
+That sign is the minus 1 to the {k} that Chapter 8's products carry.
+With the empty cell among the cells of both factors, this signed product is the join of the two worlds, shifted by one, in John Milnor's sense (1956): the edge with its two ends, times itself, gives 16 cells with no holes, the filled tetrahedron with its empty cell.
+Chapter 8's product of spaces is the other choice, which leaves the empty cell out of the factors.
+
+The Euler count.
+With a parity, the even cells minus the odd cells equals the even free holes minus the odd free holes, the holes counted with fractions; torsion holes do not enter.
+Without one, only the parity of the count survives, as the section on counting holes showed.
+And the count depends on the parity chosen: a single, by itself, may be called even or odd, so the Euler count is not an invariant of an ungraded world, only of a world with its parity.
+
+The same count works for maps.
+For a map Phi of a world to itself that respects the parity, the even trace minus the odd trace of Phi on the cells equals the same alternating trace on the free holes.
+That is the Hopf trace formula (Heinz Hopf, 1929), and for spaces it gives the Lefschetz number of Solomon Lefschetz (1926): if it is not zero, every continuous map in its class has a fixed point.
+
+A small world that shows it.
+In the star, make the empty cell odd, the vertices even, and {x} odd.
+Even minus odd is 4 minus 2 equals 2, and the star's two holes are both even.
+In the hollow triangle, with the empty cell and the edges odd, it is 3 minus 4 equals minus 1, and the one hole, the loop, is odd.
+
+Which worlds have one.
+A parity exists exactly when the cells, joined wherever {D} has a nonzero entry, contain no closed path of odd length and no cell joined to itself.
+The self-referent pair has none, since {x} lies in its own boundary.
+Chapter 5's mixed cell, whose boundary is the triangle's loop plus {v} zero minus {v} one, has none either: it would have to be opposite to the edges and to the vertices, which are opposite to each other.
+Parity, like order, is about the cells as they are listed: after its change of cells, the self-referent pair has one.
+
+How to compute it.
+Color one cell even.
+Color every cell joined to it odd, every new neighbor of those even, and so on until nothing is left to color; if some cells were not reached, start again from one of them.
+If a cell is ever asked to be both colors, there is no parity, and the steps that led to it are a closed path of odd length.
+Each entry of {D} is looked at once from each end.
+
+A parity tells even from odd.
+A grading tells every depth apart; Chapter 5 adds it, and says what it buys and what it costs.
+Apart from the two results of this section, everything in this chapter holds for every world, graded or not.
+
+In standard terms: a grading by the integers modulo two, as in a super vector space; the Euler characteristic is the supertrace of the identity, and the sign in the product is the Koszul sign rule.

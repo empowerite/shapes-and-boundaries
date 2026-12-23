@@ -1,0 +1,36 @@
+Holonomy.
+
+Carry a value once around a closed loop and back to where it started.
+It may come back changed.
+The change is the loop's holonomy.
+
+A small world that shows it.
+Around the loop {v} zero to {v} one to {v} two to {v} zero of the triangle, the holonomy based at {v} zero is
+
+the holonomy equals {U} zero-one {U} one-two {U} zero-two inverse.
+
+If the three are rotations by angles {a}, {b}, {c}, the holonomy is rotation by {a} plus {b} minus {c}.
+An arrow carried around comes back turned by that angle.
+
+What it means.
+On a smooth surface, an arrow carried around a small loop comes back turned by the curvature enclosed.
+On a sphere, carry an arrow around a triangle with three right angles, one eighth of the sphere: it comes back turned by a right angle.
+On a flat plane it comes back unchanged.
+
+In Regge's geometry the curvature sits on the hinges, and the holonomy around a hinge is a rotation by the hinge's deficit angle.
+The Aharonov Bohm effect of 1959 makes holonomy visible: an electron passing around a solenoid picks up a phase from a field that is zero everywhere on its path.
+
+How to compute it.
+Multiply the edge elements in order around the loop, with the inverse of each edge walked backward.
+
+At scale.
+The order of the factors matters, but the grouping does not, because multiplication in a group is associative.
+So a long loop need not be multiplied one edge after another.
+Multiply the edges in neighboring pairs, all at once; then multiply those products in pairs; and so on.
+A loop of a million edges takes 20 rounds.
+
+Figure 20. Eight edge elements around a loop.
+
+A slightly longer version gives every partial product as well, which is the transport from the start of the loop to each of its vertices (Richard Ladner and Michael Fischer, 1980; Daniel Hillis and Guy Steele, 1986).
+
+In standard terms: the holonomy of a connection around a loop; Wilson's plaquette variable and the Wilson loop.

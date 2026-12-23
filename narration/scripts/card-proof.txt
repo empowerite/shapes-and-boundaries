@@ -1,0 +1,5 @@
+Live figure: a proof, one line at a time.
+
+Choose a proof, and go through it line by line. On one side is the proof; on the other is what is known at that point and what is still to be shown, exactly as Lean reported it. What a line changed is marked in blue.
+The last choice takes away a condition that is needed. Lean gets as far as it can, and stops at the very thing that is missing.
+Press Try it to start.

@@ -1,0 +1,19 @@
+Triangulated forms.
+
+Cutting the square into triangles gives a triangulated form of each surface.
+Every cell is then a simplex: every edge has two different ends, every face three different edges.
+Every entry of {D} is minus 1, 0, or 1, and depth agrees with dimension.
+
+The cost is size.
+The smallest triangulation of the torus has 7 vertices, 21 edges, and 14 triangles.
+Every edge lies on exactly two triangles.
+
+A small world that shows it.
+Number the vertices 0 to 6.
+The 14 triangles are {i}, {i} plus 1, {i} plus 3 and {i}, {i} plus 2, {i} plus 3 for {i} equals 0, and so on, 6, with numbers taken modulo 7.
+
+How to compute it.
+Build {D} one and {D} two with the sign rule of Chapter 1, and compute the holes by Smith normal form.
+The computer finds two holes in depth 1 and one in depth 2, the same as for the square form.
+
+In standard terms: a triangulation is a simplicial complex homeomorphic to the surface; in this one, every two of the 7 vertices are joined by an edge.

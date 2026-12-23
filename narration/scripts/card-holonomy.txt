@@ -1,0 +1,5 @@
+Live figure: carrying an arrow around a triangle.
+
+Each edge of the triangle carries a rotation. Choose the three angles, then carry an arrow from v zero around the loop and back.
+It comes back turned by the holonomy: the first angle plus the second minus the third, because the last edge is walked backward. Change the frames at the vertices and watch the three angles change while the holonomy stays the same.
+Press Try it to start.

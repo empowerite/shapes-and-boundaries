@@ -1,0 +1,22 @@
+Worlds that are not graded.
+
+An ordered world need not be graded.
+A cell's boundary may mix cells of different depths, as long as the rule holds.
+
+A small world that shows it.
+In the triangle's world, add a cell {x} with
+
+the boundary of {x} equals {e} zero-one plus {e} one-two minus {e} zero-two plus {v} zero minus {v} one.
+
+The boundary of the loop part is zero, and the boundary of {v} zero minus {v} one is the empty cell minus the empty cell equals 0.
+So the rule allows {x}, and it is ordered: every cell in its boundary comes before it.
+Its depth is 2, one more than the edges.
+But its boundary reaches down two depths at once, so the world is not graded.
+
+Such worlds have no counterpart among shapes built from simplices.
+They have one in algebra, and Chapter 4 already holds for them: this world has eight cells and the rank of {D} equals 4, so it has no holes.
+What it lacks is what a grading gives: blocks, holes depth by depth, and even a parity, as Chapter 4 showed.
+The rest of the book stays with graded worlds, and says so in the line under each section's title.
+Chapter 7 returns to ungraded worlds when it counts small worlds.
+
+In standard terms: an ungraded world is a based differential module, the object of Chapter 4: a free module with a square-zero endomorphism, and no grading.

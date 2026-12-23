@@ -1,0 +1,22 @@
+Cycles.
+
+A cycle is a chain with no boundary.
+In matrix terms, it is a column {z} with {D} {z} equals 0.
+
+A small world that shows it.
+In the hollow triangle, put the two boundaries of the last section together.
+A chain {a} {e} zero-one plus {b} {e} one-two plus {c} {e} zero-two plus {p} {v} zero plus {q} {v} one plus {r} {v} two plus {s} the empty cell is a cycle when {b} equals {a}, {c} equals minus {a}, and {p} plus {q} plus {r} equals 0; the coefficient {s} is free, since the empty cell has boundary 0.
+So the cycles are built from three kinds:
+
+- multiples of the loop {e} zero-one plus {e} one-two minus {e} zero-two;
+- balanced sums of vertices, whose coefficients add to zero, such as {v} one minus {v} zero;
+- multiples of the empty cell.
+
+Every closed walk around the triangle is the loop taken some number of times in one direction or the other.
+
+How to compute it.
+The cycles are the null space of {D}.
+Row-reduce {D}; each column without a pivot gives one independent cycle.
+Their number is the number of cells minus the rank of {D}.
+
+In standard terms: the cycles form the group {Z} equals the kernel of the boundary map.

@@ -1,0 +1,25 @@
+Quantum codes.
+
+A quantum error-correcting code of the kind named for Robert Calderbank, Peter Shor, and Andrew Steane uses two sets of parity checks, and every check of one kind must commute with every check of the other.
+Modulo 2, the condition is {H} sub {Z} {H} sub {X} transpose equals 0.
+
+List the {X} checks, then the qubits, then the {Z} checks, from low depth to high.
+The boundary takes each {Z} check to the qubits it checks, the block {H} sub {Z} transpose, and each qubit to the {X} checks that touch it, the block {H} sub {X}.
+The single matrix built from these blocks squares to zero exactly when {H} sub {X} {H} sub {Z} transpose equals 0, which is the same as {H} sub {Z} {H} sub {X} transpose equals 0: exactly when the checks commute.
+Every such code is a world of three depths, counted modulo 2.
+
+Alexei Kitaev's toric code of 1997 is the cell structure of a torus: qubits on the edges, checks on the vertices and faces.
+Its protected logical qubits are the holes of the torus, counted modulo 2: two.
+
+How to compute it.
+Mark each flipped qubit with a 1, and multiply by the checks, modulo 2.
+The checks that come out 1 are the boundary of the error.
+On the toric code, one flipped qubit trips two checks, one at each end.
+A decoder sees only the tripped checks, and has to guess a chain with that boundary.
+If the guess and the error differ by a boundary, nothing is lost; if they differ by a loop around the torus, the stored qubit is changed.
+That is the difference between homologous chains and parallel ones, in Chapter 4.
+
+The number of protected qubits is the number of qubits minus the ranks of the two check matrices: on a torus of 3 by 3 squares, 18 minus 8 minus 8 equals 2.
+Modulo 2, a machine packs 64 entries into one word and adds two rows with a single instruction for each word.
+
+In standard terms: CSS codes are chain complexes over the integers modulo two; logical qubits are homology classes.

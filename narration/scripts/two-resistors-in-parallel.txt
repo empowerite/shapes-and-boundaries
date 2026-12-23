@@ -1,0 +1,31 @@
+Two resistors in parallel.
+
+The rule every student learns for two resistors side by side is a one-line consequence of {Y} equals {D} one times {G} {D} one transpose.
+
+Both resistors join the same two junctions, {v} zero and {v} one, so both are edges with the same boundary, the boundary of {e} zero-one equals the boundary of {e} prime zero-one equals {v} one minus {v} zero.
+Their resistances {R} one and {R} two go into {G} as conductances:
+
+The matrix is shown on the page.
+
+Ground {v} zero by deleting its row and column.
+What is left of {Y} is a single number, and its inverse {Z}, the impedance, is the resistance between the two junctions:
+
+{Z} equals 1 over 1 over {R} one plus 1 over {R} two equals {R} one {R} two over {R} one plus {R} two.
+
+Figure 17. Left: two resistors in parallel, fed by a source.
+
+A small world that shows it.
+For {R} one equals 2 and {R} two equals 3, {Y} equals one half plus one third equals 5 over 6, so {Z} equals 6 over 5.
+
+In series.
+Put the same two resistors end to end instead, {e} zero-one from {v} zero to {v} one and {e} one-two from {v} one to {v} two, and ground {v} zero.
+Then
+
+The matrix is shown on the page.
+
+The last entry is the resistance from {v} two to ground, {R} one plus {R} two.
+So conductances add in parallel and resistances add in series, and neither rule had to be put in by hand.
+
+How to compute it.
+For any circuit, invert the grounded {Y}.
+The diagonal entry of {Z} at a junction is the resistance between that junction and ground.

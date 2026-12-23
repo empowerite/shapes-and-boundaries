@@ -1,0 +1,23 @@
+The Mobius strip and the Klein bottle.
+
+Glue the top and bottom of the square with a flip: arrows opposite.
+The square twists into a Mobius strip, found independently by Johann Listing and August Mobius in 1858.
+Its edge is a single circle that runs around twice.
+
+Now glue the strip's remaining sides as for the torus.
+The result is a Klein bottle, described by Felix Klein in 1882.
+It cannot be built in ordinary space without passing through itself, but as a world it is no harder than the torus.
+
+A small world that shows it.
+The torus and the Klein bottle differ in one sign.
+Walking around the torus meets each side once forward and once backward, so the face's boundary is 0.
+Walking around the Klein bottle meets one side, {e} prime zero-zero, forward both times, so
+
+the boundary of {f} equals 2 {e} prime zero-zero.
+
+A table on the page.
+surface, Mobius strip; vertices, 2; edges, 3; faces, 1; depth 1, 1 hole; depth 2, none.
+surface, Klein bottle; vertices, 1; edges, 2; faces, 1; depth 1, 1 hole, and torsion of order 2; depth 2, none.
+
+The Klein bottle's face no longer closes, so its depth 2 hole is gone.
+In its place, {e} prime zero-zero is a loop that bounds nothing while 2 {e} prime zero-zero bounds the face: torsion, the hole only whole numbers see.

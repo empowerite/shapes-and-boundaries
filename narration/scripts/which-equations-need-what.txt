@@ -1,0 +1,18 @@
+Which equations need what.
+
+The same split runs through physics.
+
+A table on the page.
+equation, {d} {F} equals 0: no magnetic charges, Faraday's law; needs, nothing beyond the cells.
+equation, charge conservation; needs, nothing beyond the cells, given a field equation of the right form.
+equation, {d} {H} equals {j}: Gauss and Ampère Maxwell; needs, nothing beyond the cells.
+equation, {H} equals star {F}: the vacuum's response; needs, the conformal class, in four dimensions.
+equation, the wave equation, the heat equation; needs, the full metric.
+equation, Yang Mills equations; needs, a connection and the conformal class.
+equation, Weyl's equation, and the massless Dirac equation; needs, the conformal class and a spin structure (Penrose, 1965): it is mass that brings in scale.
+equation, Dirac's equation; needs, a metric, a spin structure, and spinors, values in a Clifford module.
+equation, Einstein's equations; needs, the full metric, which is also the unknown.
+
+The further down the table, the more a theory leans on structure that counting does not provide.
+
+In standard terms: metric-free, conformally invariant, and fully metric field theories.

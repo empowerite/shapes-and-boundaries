@@ -1,0 +1,40 @@
+Circuits again.
+
+A circuit is now complete.
+Kirchhoff's two laws were the boundary and the coboundary of one matrix {D} one.
+Ohm's law is the metric {G}.
+
+Put them together, keeping track of signs.
+Potentials phi on the junctions give {D} one transpose phi on the wires: the potential where a wire arrives minus the potential where it leaves.
+Current runs from high potential to low, so Ohm's law reads {J} equals minus {G} {D} one transpose phi.
+At each junction, {D} one {J} is the net current arriving along the wires, and with the current {s} fed in from outside, the current law is {D} one {J} plus {s} equals 0.
+Together:
+
+{s} equals minus {D} one {J} equals {D} one times {G} {D} one transpose phi equals {Y} phi.
+
+The two minus signs cancel, which is why the formula is often written without them, but a computed current needs both: leave either one out and every current comes out backward.
+
+The matrix {Y} is the circuit's admittance matrix: the weighted graph Laplacian.
+
+A small world that shows it.
+The triangle with three unit resistors.
+Ground {v} zero, so phi of {v} zero equals 0, feed a unit current in at {v} two, and let it leave at {v} zero.
+Solving {Y} phi equals {s} gives phi of {v} one equals 1 over 3 and phi of {v} two equals 2 over 3.
+So the effective resistance between {v} zero and {v} two is 2 over 3: the direct wire in parallel with the two-wire path.
+The currents are {J} equals minus {D} one transpose phi equals minus one third, minus one third, minus two thirds on {e} zero-one, {e} one-two, {e} zero-two.
+All three are negative: the current runs against each edge's direction, from {v} two back to {v} zero, with two thirds on the direct wire and one third on the long way round, as it should.
+
+How to compute it.
+Delete the grounded vertex's row and column from {Y}, and solve the remaining system.
+
+Kirchhoff's matrix-tree theorem says that the determinant of {Y} with one row and column deleted, all conductances 1, is the number of spanning trees: here 3.
+With conductances, the same determinant is a sum over the spanning trees, each weighted by the product of the conductances it keeps.
+The same triangle, read as a one-loop Feynman graph, has the same three trees, and its first Symanzik polynomial lists them again (Chapter 16).
+
+Figure 16. Left: the triangle circuit and its three spanning trees.
+
+At scale.
+Elimination is right for a few thousand junctions and hopeless for a few million.
+Solving a large circuit, in Chapter 18, compares what else can be done.
+
+In standard terms: a resistor network is a one-dimensional chain complex with a metric, and its admittance matrix is the weighted Laplacian.

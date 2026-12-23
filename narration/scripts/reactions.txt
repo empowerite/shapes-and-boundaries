@@ -1,0 +1,28 @@
+Reactions.
+
+Every balanced chemical reaction conserves atoms.
+That is the identity again.
+
+A small world that shows it.
+Hydrogen burns in oxygen: 2 {H} two plus {O} two to 2 {H} two {O}.
+Treat the reaction as an edge from what is used up to what is made.
+Its column lists each molecule with a sign: minus 2 for {H} two, minus 1 for {O} two, plus 2 for {H} two {O}.
+That column is the stoichiometric matrix {S}, here with a single column.
+
+Now count atoms.
+The composition matrix {A} gives the number of atoms of each element in each molecule:
+
+The matrix is shown on the page.
+
+with columns {H} two, {O} two, {H} two {O}.
+Then {A} {S} equals 0:
+hydrogen gives 2 minus 2 plus 0 minus 1 plus 2 2 equals 0, and oxygen gives 0 minus 2 plus 2 minus 1 plus 1 2 equals 0.
+Each element's atoms used up equal those made.
+A reaction is an edge whose two ends cancel, element by element.
+
+Chemical reaction network theory, founded in 1972 by Fritz Horn and Roy Jackson and by Martin Feinberg, has its own alternating count, the deficiency.
+It is the number of complexes (the combinations of molecules on either side of a reaction arrow), minus the number of connected pieces of the reaction graph, minus the rank of {S}.
+A network of deficiency zero that is weakly reversible, so that every reaction lies on a cycle of reactions, has under mass-action kinetics with positive rates exactly one positive steady state for each set of conserved totals, and that state is locally stable.
+
+Living cells run on the same bookkeeping.
+Flux balance analysis models a cell's metabolism as a large matrix {S} and asks for flows {v} with {S} {v} equals 0: every internal molecule made as fast as it is used.

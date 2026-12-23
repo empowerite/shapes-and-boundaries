@@ -1,0 +1,23 @@
+Associative or commutative, not both.
+
+The wedge of forms is associative and graded commutative: alpha wedge beta equals minus 1 to the pq beta wedge alpha.
+On cochains, no product has all the properties at once.
+
+- The cup product is associative and obeys the Leibniz rule, but it is graded commutative only after passing to holes: for closed values phi and psi, phi cup psi and plus or minus psi cup phi differ by a coboundary.
+- The Whitney product, which turns values into Whitney forms, wedges them, and integrates back, is graded commutative, but not associative.
+
+Over the whole numbers, no cleverer product would fix this.
+Norman Steenrod showed in 1947 that the failure of the cup product to commute is itself measured by operations on cohomology, his squares, which are nonzero on many spaces.
+A product on integer cochains that was associative, graded commutative, and natural would force those squares to vanish.
+With fractions allowed there is a way out, at a price.
+Dennis Sullivan's piecewise polynomial forms (1977) are a commutative and associative model over the rational numbers, but they are not finite lists of numbers on cells: each cell carries a polynomial, of any degree.
+
+A small world that shows it.
+The last section computed the cup product of two loop measurements on the torus, in both orders.
+On the torus's surface they give 1 and minus 1, as graded commutativity requires; on its two triangles separately they give 1, 0 and 0, 1, which are not negatives of each other.
+
+What it means.
+Discrete fields can be multiplied in ways that agree with the continuum on holes, but not in every way at the level of values.
+Any discrete theory of gauge fields or gravity must choose which property to keep.
+
+In standard terms: the cochain algebra is {E} sub infinity, commutative only up to coherent homotopy; Steenrod squares are the obstruction to strict commutativity.

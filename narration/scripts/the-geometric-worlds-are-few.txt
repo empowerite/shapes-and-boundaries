@@ -1,0 +1,17 @@
+The geometric worlds are few.
+
+The graded and proper worlds are the ones with a plain geometric reading.
+They are few.
+Up to six cells there are fifteen of them, and Figure 11 shows them all.
+
+Figure 11. The fifteen graded worlds of up to six cells in which every cell other than the empty cell has a boundary, each with its boundary matrix, its cells by depth from minus 1 up, and its holes, computed as Chapter 8 shows.
+
+Most are what one would draw: vertices, an edge, a circle of two edges, a path, a lens.
+One is not: the cell with four ends from Chapter 3, whose boundary is {v} zero plus {v} one minus {v} two minus {v} three.
+
+The rest of the census, the worlds that are not graded or not proper, are legitimate chain complexes with no picture.
+A cell with zero boundary at depth 0 sits beside the vertices as a second, independent empty cell.
+A cell whose boundary mixes depths has no shape that would carry it.
+They matter for algebra; this book's geometry uses the fifteen and their larger relatives.
+
+In standard terms: graded proper worlds, a class that contains the regular CW complexes and more, are a thin slice of all based chain complexes.

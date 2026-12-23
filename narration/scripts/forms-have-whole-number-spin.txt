@@ -1,0 +1,24 @@
+Forms have whole-number spin.
+
+Rotate space by a full turn, 360 degrees.
+A point comes back to itself.
+An arrow comes back to itself.
+A value on edges, faces, or solids comes back to itself.
+
+Every object in Parts II to IV is built from cells and values on them.
+Under a rotation, each transforms as a tensor: a combination of arrows.
+So each comes back after one full turn.
+In the language of physics, they all have whole-number spin.
+The spin is not simply the depth.
+A value on vertices has spin 0, and a value on edges has spin 1.
+In four dimensions, a value on faces, a 2-form like the electromagnetic field, splits into two pieces of spin 1, its self-dual and anti-self-dual parts, as written here in Euclidean signature; in Lorentzian signature the two parts exist only after complex numbers are allowed, and they are complex conjugates, the two kinds of two-component spinor field phi sub {A} {B} and its conjugate; a 3-form carries the same spin as a 1-form; and a 4-form has spin 0.
+What every form shares is that its spin is a whole number.
+
+Electrons do not behave this way.
+Their quantum state changes sign under a full turn, and returns only after two.
+They have half-integer spin, and the objects that describe them are spinors.
+
+So nothing so far describes an electron.
+This chapter says what spinors need, and what counting can and cannot say about them.
+
+In standard terms: tensor representations of the rotation group have integer spin; spinors carry the representations of its double cover.

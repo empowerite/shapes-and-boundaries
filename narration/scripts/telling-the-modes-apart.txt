@@ -1,0 +1,29 @@
+Telling the modes apart.
+
+The difference of the two Laplacians separates the kinds of mode.
+
+{K} equals {D} {D} transpose minus {D} transpose {D}.
+
+Chapter 4 met {K} with no depth and every cell of size 1; here the sizes are free, and the split is taken depth by depth.
+
+Every chain splits into a boundary part, a coboundary part, and a zero mode.
+On a boundary only {D} {D} transpose acts, so {K} equals plus Delta there.
+On a coboundary only {D} transpose {D} acts, so {K} equals minus Delta.
+On a zero mode, {K} equals 0.
+
+What it means.
+On edges, {K} separates circulating fields, the transverse part that light carries, from gradient fields, the longitudinal Coulomb part.
+
+The modes come in pairs.
+{D} carries a coboundary mode to a boundary mode with the same eigenvalue of Delta, and {D} transpose carries it back.
+So the nonzero eigenvalues of {K} come in pairs, plus lambda and minus lambda, and only the zero modes are unpaired.
+This is the pattern of supersymmetric quantum mechanics, where an operator {Q} with {Q} squared equals 0 pairs every state except those of zero energy; Edward Witten used it in 1982 to count zero-energy states by topology.
+
+A small world that shows it.
+For the hollow triangle, {K} has eigenvalues minus 3 three times, 0 once, and plus 3 three times.
+The single zero is the loop.
+Filling the triangle removes it: minus 3 four times and plus 3 four times.
+
+These splits depend on the sizes of the cells; the number of unpaired modes does not.
+
+In standard terms: the Hodge decomposition, and the Witten index.

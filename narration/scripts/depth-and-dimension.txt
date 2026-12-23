@@ -1,0 +1,29 @@
+Depth and dimension.
+
+In every example so far, depth is the usual dimension: vertices 0, edges 1, faces 2, solids 3.
+That holds for simplicial complexes, and for any cell structure in which every cell's boundary reaches all the way down.
+
+It does not hold always.
+A circle can be built from one vertex {v} zero and one edge {e} zero-zero whose two ends are both {v} zero.
+The edge's boundary is {v} zero minus {v} zero equals 0, so the depth rule puts the edge at depth 0, with the vertices, although it is a one-dimensional piece.
+The smallest torus, one vertex, two edges, and one face, has the same feature twice: both edges and the face have boundary 0, and all sit at depth 0.
+Read with depth alone, that torus would put four cells at depth 0, the vertex and three cells with boundary zero, and its counts would say four separate pieces, with nothing joining them.
+
+A cell complex in topology carries dimension as data: a disc is a 2-cell however it is glued.
+This book does the same.
+A world may come with a dimension for each cell, given as data, and when it does, that dimension is used, not depth.
+Such a world is graded by its given dimensions, and its blocks are cut by them.
+When no dimension is given, depth is used, and for simplicial worlds the two agree.
+
+There is a second way to make them agree, which is to subdivide.
+Split each edge at its midpoint, and cone each face from a center vertex.
+Every new cell then has a nonzero boundary, and depth equals dimension.
+Chapter 10 shows that subdivision does not change the holes, so both routes give the same counts.
+The tables of Chapters 10 and 13, which use square forms and other small CW worlds, use given dimension.
+
+A small world that shows it.
+The smallest torus with its dimensions given: {v} zero in dimension 0, {e} zero-zero and {e} prime zero-zero in dimension 1, {f} in dimension 2.
+Its blocks are {D} zero equals 1, {D} one equals 0 0, and {D} two equals 0 0 transpose.
+With dimensions given, Chapter 8's counts come out as the torus's: two independent loops and one enclosed surface.
+
+In standard terms: depth equals dimension for regular CW complexes, such as simplicial ones; in general a CW complex is given its grading, and its cellular chain complex is graded by that.

@@ -1,0 +1,29 @@
+Attaching a cell.
+
+To attach a new cell is to give it a boundary.
+The boundary must be a cycle: a chain whose own boundary is zero.
+Otherwise the rule would fail at the new cell.
+
+In matrix terms, attaching the cycle {z} to the new cell {q} fills in column {q} with {z}:
+
+{D} to {D} plus {z} {e} sub {q} transpose.
+
+where {e} sub {q} transpose is the row with a 1 in place {q} and zeros elsewhere.
+It is allowed when three things hold.
+
+1. No cell has {q} in its boundary yet: row {q} of {D} is zero.
+2. The chain {z} has no boundary: {D} {z} equals 0.
+3. The chain {z} does not contain {q}: {z} sub {q} equals 0.
+
+To detach a cell is to attach minus {z}, emptying its column again.
+
+A small world that shows it.
+Build the filled triangle from nothing.
+Attach the empty cell to each of {v} zero, {v} one, {v} two: each vertex's column gets a 1 in the row of the empty cell.
+Attach {v} one minus {v} zero to {e} zero-one, {v} two minus {v} one to {e} one-two, and {v} two minus {v} zero to {e} zero-two; each is a cycle, since the empty cell minus the empty cell equals 0.
+Finally attach the loop {e} zero-one plus {e} one-two minus {e} zero-two to {f} zero-one-two.
+Seven steps, seven columns, and the world of Chapter 3 is built.
+
+Figure 3. The filled triangle built from the zero matrix: the vertices first, then the three edges, then the face.
+
+In standard terms: attaching a cell along a cycle is the algebraic form of attaching a cell along its boundary sphere in a CW complex.

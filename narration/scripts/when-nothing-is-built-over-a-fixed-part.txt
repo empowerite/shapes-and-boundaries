@@ -1,0 +1,18 @@
+When nothing is built over a fixed part.
+
+Sometimes a map fixes part of a world, and it is natural to build no cylinder there.
+That can be done, with care.
+
+Set {H} {c} equals 0 for the cells of a subworld that Phi fixes cell by cell, boundaries included.
+Then the identity boundary {H} plus {H} boundary equals Phi minus 1 still holds there: on a fixed cell both sides are zero.
+
+Fixing a cell alone is not enough.
+Rotate a filled triangle by a third of a turn.
+The face goes to itself, but each edge goes to the next one.
+If {H} {f} zero-one-two equals 0, the left side of the identity on {f} zero-one-two is {H} of the boundary of {f} zero-one-two, a sum of squares joining each edge to the next, which is not zero.
+The right side is Phi {f} zero-one-two minus {f} zero-one-two equals 0.
+The identity fails.
+
+So build nothing over a part of the world only if the map leaves that whole part, all the way down, where it was.
+
+In standard terms: the relative mapping cylinder collapses only over a subcomplex on which the map is the identity.

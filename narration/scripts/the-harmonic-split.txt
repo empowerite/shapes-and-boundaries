@@ -1,0 +1,38 @@
+The harmonic split.
+
+Let {D} and {D} transpose act on the same columns.
+That is a choice: it treats every cell as having size 1, the silent choice that Chapter 12 brings into the open.
+With it, build
+
+Delta equals {D} {D} transpose plus {D} transpose {D}, {K} equals {D} {D} transpose minus {D} transpose {D}.
+
+Every column splits, in exactly one way, into three parts: a boundary, a coboundary (a column of the form {D} transpose {y}), and a zero mode of Delta, a column that Delta sends to zero.
+A column that Delta only multiplies by a number lambda is a mode, and lambda is its eigenvalue; a zero mode is a mode with eigenvalue 0.
+The zero modes are the holes, counted with fractions: one for each free hole.
+{K} tells the other two parts apart.
+On a boundary, {K} equals plus Delta; on a coboundary, {K} equals minus Delta; on a zero mode, {K} equals 0.
+No depth is used anywhere.
+
+Why.
+A boundary and a coboundary are always perpendicular, since the pairing of {D} {x} with {D} transpose {y} equals the pairing of {D} squared {x} with {y} equals 0.
+What is perpendicular to both is a column {h} with {D} {h} equals 0 and {D} transpose {h} equals 0, which is exactly a zero mode of Delta.
+On a boundary {D} {x}, the term {D} transpose {D} gives {D} transpose {D} squared {x} equals 0, so only {D} {D} transpose acts; on a coboundary, only {D} transpose {D} acts.
+
+A small world that shows it.
+An edge with its two ends has four cells: the empty cell, {v} zero, {v} one, and {e} zero-one.
+Its Delta is 2 times the identity.
+{K} is plus 2 on the boundaries the empty cell and {v} one minus {v} zero, and minus 2 on the coboundaries {v} zero plus {v} one and {e} zero-one.
+There is no zero mode, and no hole.
+
+In the hollow triangle, Delta has the eigenvalue 0 once and 3 six times, and {K} has minus 3 three times, 0 once, and plus 3 three times.
+The single zero mode is the loop {e} zero-one plus {e} one-two minus {e} zero-two.
+
+How to compute it.
+Project by least squares.
+In the hollow triangle, take the value 1, 0, 0 on {e} zero-one, {e} one-two, {e} zero-two.
+Its zero-mode part is its projection on the loop 1, 1, minus 1, which is one third of 1, 1, minus 1.
+What is left, two thirds, minus one third, one third, sums to zero around the loop, so it is a coboundary: the differences of a potential on the vertices.
+Here no column is a boundary, since there are no faces; Ranking in Chapter 18 is the same computation on more cells, and the circuit as Hodge theory is the same split with sizes.
+
+In standard terms: the Hodge decomposition, {C} equals the image of the boundary of plus the image of the boundary of star plus the kernel of Delta, which Beno Eckmann proved for combinatorial complexes in 1944; it needs an inner product but no grading.
+Chapter 12 returns to it with sizes on the cells, and to the pairing of modes that Edward Witten used in supersymmetric quantum mechanics (1982).

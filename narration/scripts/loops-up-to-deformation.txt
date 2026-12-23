@@ -1,0 +1,22 @@
+Loops up to deformation.
+
+There is a finer way to count loops than homology: keep track of the order in which they are traveled.
+
+What it means.
+Two loops starting and ending at one point are the same if one can be deformed into the other.
+Loops can be followed one after another.
+The loops at a point, up to deformation, form a group, the fundamental group, introduced by Henri Poincare in 1895.
+Unlike holes, loops need not commute: going around {a} then {b} can differ from going around {b} then {a}.
+
+How to compute it.
+The gluing word gives it directly.
+Each edge of the square form is a generator.
+The face's boundary word is the one relation: traveling around the face is the same as staying put.
+
+A small world that shows it.
+For the torus, the generators are the loops {e} zero-zero and {e} prime zero-zero, and the relation is {e} zero-zero {e} prime zero-zero {e} zero-zero inverse {e} prime zero-zero inverse equals 1, which says {e} zero-zero {e} prime zero-zero equals {e} prime zero-zero {e} zero-zero.
+So the loops on a torus commute, and the fundamental group is pairs of whole numbers: how many times around each way.
+For the projective plane, there is one generator after the two vertices are joined, and the relation says that going around twice is staying put: a group of order 2.
+For the two-holed torus, the loops do not commute.
+
+In standard terms: pi one of a CW complex has one generator for each 1-cell outside a spanning tree and one relation for each 2-cell.

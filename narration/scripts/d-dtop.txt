@@ -1,0 +1,27 @@
+{D} plus {D} transpose.
+
+The Laplacian has a square root.
+
+{D} plus {D} transpose squared equals {D} squared plus {D} {D} transpose plus {D} transpose {D} plus {D} transpose squared equals Delta.
+
+since the outer terms vanish.
+
+What it means.
+Dirac found a square root of the wave operator using matrices that anticommute.
+Here the identity D squared equals zero does the same work: the square of {D} plus {D} transpose has no cross terms.
+
+In the continuum, {D} transpose plays the part of {d}, and {D} plays its adjoint, written delta.
+So {D} plus {D} transpose matches {d} plus delta, whose square is {d} delta plus delta {d}, the Laplacian.
+Erich Kahler's 1962 version of the Dirac equation is written with {d} minus delta; with the usual sign of delta, its square is the Laplacian with the opposite sign, matching Dirac's gamma mu partial mu squared.
+The difference is a convention.
+
+A small world that shows it.
+In the hollow triangle, {D} plus {D} transpose is a symmetric matrix of size 7 with eigenvalues 0 once, plus the square root of 3 three times, and minus the square root of 3 three times.
+Squaring them gives 0 once and 3 six times: the eigenvalues of Delta in the harmonic split.
+The zero mode is the loop again.
+
+What it needs.
+The adjoint is taken in an inner product.
+So {D} plus {D} transpose as a Dirac operator assumes sizes on the cells, here all equal to 1.
+
+In standard terms: the Dirac Kahler operator {d} plus delta on the full exterior algebra; Chapter 15 says what it does and does not give.

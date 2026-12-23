@@ -1,0 +1,5 @@
+Live figure: potentials, drops, and the loop.
+
+Set a potential on the three vertices of the triangle and watch the drops on the edges: they always add to zero around the loop.
+Then switch to setting the drops yourself. When they add to zero around the loop, the figure finds a potential for them; when they do not, no potential exists, and filling the face shows where the failure is recorded.
+Press Try it to start.

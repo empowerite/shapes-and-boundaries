@@ -1,0 +1,25 @@
+Two assumptions, and what they cost.
+
+Chapter 4 used the rule, with whole numbers where torsion mattered and, in two sections, sizes; it never gave a cell a depth.
+This chapter adds two assumptions, one after the other.
+Each buys a great deal, and each sets some worlds aside.
+
+Order asks that no cell lie in its own boundary, or in the boundary of a cell in its boundary, and so on down.
+It buys a listing in which {D} is strictly upper triangular, a depth for every cell, and, in Chapter 6, the fact that attaching one cell at a time builds every such world.
+It sets aside worlds with self-reference, such as the self-referent pair of Chapter 4.
+Holes cannot see that cost, since a change of cells makes that pair an ordinary one.
+Order is a property of the cells chosen, not of the holes.
+
+Grading asks that every cell's boundary lie exactly one depth below it.
+It buys:
+
+- Blocks, in this chapter, and with them the long exact sequences of Chapter 8.
+- Holes depth by depth, the Betti numbers of Chapter 8. The hollow triangle and the hollow tetrahedron each have one hole; with depth, one is a loop and the other a surface.
+- Dimension, and with it the manifolds of Chapter 10.
+- Duality between depth {k} and depth {n} minus {k}, in Chapter 11, with its shift of torsion by one.
+- Products of values that add depths, the cup product of Chapter 13.
+
+It sets aside worlds whose cells reach down two depths at once, and it needs depth either read from the cells or given as data, which the section on depth and dimension below explains.
+
+From Chapter 6 on, worlds are ordered and graded unless a section says otherwise.
+The line under each section's title says which assumptions it actually uses.

@@ -1,0 +1,21 @@
+What this chapter assumes.
+
+This chapter uses one thing throughout, a set of cells, numbered, and a square matrix {D} of whole numbers with D squared equals zero, and two more where its sections say so: whole numbers, not fractions, for torsion and for the results that rest on it, and, in two sections, sizes, an inner product, for the harmonic split and the measure of how far a matrix is from the rule.
+
+It does not give cells a depth or a dimension.
+It does not ask that the world can be drawn.
+The examples still call cells vertices and edges, because most of them come from shapes, but those names are only for the reader: nothing in this chapter reads them.
+
+What is set aside here, and where it comes back:
+
+- Order: the cells can be listed so that each comes after the cells in its boundary. Chapter 5.
+- A parity: each cell is even or odd, and {D} always joins an even cell to an odd one. The end of this chapter.
+- A grading: each cell has a depth, and {D} lowers depth by exactly one. Chapter 5.
+- A picture: the world comes from gluing balls, as a shape does. Chapters 10 and 11.
+- Sizes: a length, area, or volume for each cell. Chapter 12.
+
+From here on, each section says under its title which of these it uses, and the ledger at the front of the book says what each one buys and where it is first needed.
+The point of this chapter is how much comes before any of them.
+
+In standard terms: a world here is a finite, based, free differential module over the integers: a free abelian group with a chosen basis and an endomorphism that squares to zero.
+Henri Cartan and Samuel Eilenberg treated such modules in Homological Algebra (1956), and Saunders Mac Lane's Homology (1963) opens its chapter on complexes with them, as differential groups, before any grading.

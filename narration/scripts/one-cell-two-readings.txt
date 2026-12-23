@@ -1,0 +1,21 @@
+One cell, two readings.
+
+Reversing a cell is the renaming with the most to say.
+
+A small world that shows it.
+Start from the edge {e} zero-one, from {v} zero to {v} one, with boundary {v} one minus {v} zero.
+Reverse {v} one.
+Reversing a cell flips the sign of its row and its column, so {v} bar one equals minus {v} one has boundary minus the empty cell: it is an antivertex.
+In the renamed world the edge has boundary minus {v} bar one minus {v} zero.
+Reverse the edge too, and its boundary is {v} zero plus {v} bar one.
+That is the cell {e} zero bar one of Vertices and antivertices, in Chapter 3, which makes a vertex and an antivertex together.
+
+Going back takes the same two reversals.
+Undo only the first, by reversing {v} bar one alone, and the cell has boundary {v} zero minus {v} one: it is the edge {e} one-zero, which is {e} zero-one run the other way.
+
+So the cell that makes a pair from nothing and the edge that runs from one vertex to another are the same cell.
+Nothing in the matrix tells them apart; only the reading does.
+
+Figure 9. Left: the edge {e} zero-one from {v} zero to {v} one, with the boundary of {e} zero-one equals {v} one minus {v} zero.
+
+In standard terms: a change of sign of one basis element.

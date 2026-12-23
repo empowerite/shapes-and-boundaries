@@ -1,0 +1,322 @@
+# Sources
+
+- L. Euler, the polyhedron formula (a letter to Goldbach of 1750; the paper in *Novi Commentarii Academiae Scientiarum Petropolitanae* 4, for 1752–53, printed 1758); see the [MacTutor history of topology](https://mathshistory.st-andrews.ac.uk/HistTopics/Topology_in_mathematics/).
+- V. J. Katz, "The history of Stokes' theorem", *Mathematics Magazine* 52, 146–156 (1979): Gauss (1813), Ostrogradsky (1826), Green (1828), Kelvin and Stokes (1850).
+- G. Kirchhoff, the circuit laws (1845) and the matrix-tree theorem (1847); see the [MacTutor biography](https://mathshistory.st-andrews.ac.uk/Biographies/Kirchhoff/).
+- J. H. C. Whitehead, "Combinatorial homotopy. I", *Bulletin of the American Mathematical Society* 55, 213–245 (1949), [doi:10.1090/S0002-9904-1949-09175-9](https://doi.org/10.1090/S0002-9904-1949-09175-9).
+- E. Noether, "Invariante Variationsprobleme", *Nachrichten der Königlichen Gesellschaft der Wissenschaften zu Göttingen*, 235–257 (1918); English translation by M. A. Tavel, [arXiv:physics/0503066](https://arxiv.org/abs/physics/0503066).
+- P. A. M. Dirac, "Quantised singularities in the electromagnetic field", *Proceedings of the Royal Society A* 133, 60–72 (1931), [doi:10.1098/rspa.1931.0130](https://doi.org/10.1098/rspa.1931.0130).
+- C. W. Misner, K. S. Thorne, and J. A. Wheeler, *Gravitation* (W. H. Freeman, 1973), Chapter 15, "Bianchi identities and the boundary of a boundary".
+- C. W. Misner and J. A. Wheeler, "Conservation laws and the boundary of a boundary", in *Gravitatsiya: Problemy i Perspektivy*, memorial volume for A. Z. Petrov, ed.\ V. P. Shelest (Naukova Dumka, Kiev, 1972), 338–351.
+- J. A. Wheeler, *Physics and Austerity: Law Without Law*, working paper, Center for Theoretical Physics, University of Texas at Austin (1982).
+- J. A. Wheeler, "Information, physics, quantum: the search for links", in *Proceedings of the 3rd International Symposium on Foundations of Quantum Mechanics*, Tokyo, 354–368 (1989).
+- *Counting small worlds* (2026), a companion note to this book: counts of small boundary matrices with entries $-1$, 0 and 1, by cells, grading, properness and torsion, with the methods that produced them. The counts are new and not yet independently checked.
+- S. Lefschetz, *Algebraic Topology*, American Mathematical Society Colloquium Publications 27 (1942), [doi:10.1090/coll/027](https://doi.org/10.1090/coll/027), chapter III: complexes as cells with incidence numbers.
+- D. Ellerman, "The mathematics of double entry bookkeeping", *Mathematics Magazine* 58, 226–233 (1985).
+- M. Feinberg, *Foundations of Chemical Reaction Network Theory*, Applied Mathematical Sciences 202 (Springer, 2019).
+- J. E. Marsden and M. West, "Discrete mechanics and variational integrators", *Acta Numerica* 10, 357–514 (2001), [doi:10.1017/S096249290100006X](https://doi.org/10.1017/S096249290100006X).
+- V. Schlegel, the projection now called the Schlegel diagram (1886); see [Schlegel diagram](https://en.wikipedia.org/wiki/Schlegel_diagram).
+- B. Riemann, "Theorie der Abel'schen Functionen", *Journal für die reine und angewandte Mathematik* 54, 101–155 (1857).
+- E. Betti, "Sopra gli spazi di un numero qualunque di dimensioni", *Annali di Matematica Pura ed Applicata* (2) 4, 140–158 (1871).
+- H. Poincaré, "Analysis situs", *Journal de l'École Polytechnique* (2) 1, 1–123 (1895); and its five complements (1899–1904).
+- H. J. S. Smith, "On systems of linear indeterminate equations and congruences", *Philosophical Transactions of the Royal Society* 151, 293–326 (1861).
+- G. de Rham, "Sur l'analysis situs des variétés à n dimensions", thesis, *Journal de Mathématiques Pures et Appliquées* 10, 115–200 (1931).
+- H. Whitney, *Geometric Integration Theory* (Princeton University Press, 1957).
+- N. E. Steenrod, "Products of cocycles and extensions of mappings", *Annals of Mathematics* 48, 290–320 (1947).
+- R. Forman, "Morse theory for cell complexes", *Advances in Mathematics* 134, 90–145 (1998).
+- S. Halperin and D. Toledo, "Stiefel–Whitney homology classes", *Annals of Mathematics* 96, 511–525 (1972).
+- E. Witten, "Supersymmetry and Morse theory", *Journal of Differential Geometry* 17, 661–692 (1982).
+- T. Banks, Y. Dothan, and D. Horn, "Geometric fermions", *Physics Letters B* 117, 413–417 (1982).
+- K. G. Wilson, "Confinement of quarks", *Physical Review D* 10, 2445 (1974), [doi:10.1103/PhysRevD.10.2445](https://doi.org/10.1103/PhysRevD.10.2445).
+- T. A. DeGrand and D. Toussaint, "Topological excitations and Monte Carlo simulation of Abelian gauge theory", *Physical Review D* 22, 2478–2489 (1980), [doi:10.1103/PhysRevD.22.2478](https://doi.org/10.1103/PhysRevD.22.2478).
+- T. Regge, "General relativity without coordinates", *Il Nuovo Cimento* 19, 558–571 (1961), [doi:10.1007/BF02733251](https://doi.org/10.1007/BF02733251).
+- K. S. Yee, "Numerical solution of initial boundary value problems involving Maxwell's equations in isotropic media", *IEEE Transactions on Antennas and Propagation* 14, 302–307 (1966), [doi:10.1109/TAP.1966.1138693](https://doi.org/10.1109/TAP.1966.1138693).
+- A. Bossavit, "Whitney forms: a class of finite elements for three-dimensional computations in electromagnetism", *IEE Proceedings* 135 A, 493–500 (1988).
+- A. N. Hirani, *Discrete Exterior Calculus*, PhD thesis, California Institute of Technology (2003), [doi:10.7907/ZHY8-V329](https://doi.org/10.7907/ZHY8-V329).
+- D. N. Arnold, R. S. Falk, and R. Winther, "Finite element exterior calculus, homological techniques, and applications", *Acta Numerica* 15, 1–155 (2006), [doi:10.1017/S0962492906210018](https://doi.org/10.1017/S0962492906210018).
+- J. B. Keller, "Corrected Bohr–Sommerfeld quantum conditions for nonseparable systems", *Annals of Physics* 4, 180–188 (1958), [doi:10.1016/0003-4916(58)90032-0](https://doi.org/10.1016/0003-4916(58)90032-0).
+- M. Gromov, "Pseudo holomorphic curves in symplectic manifolds", *Inventiones Mathematicae* 82, 307–347 (1985), [doi:10.1007/BF01388806](https://doi.org/10.1007/BF01388806).
+- A. Kheyfets and W. A. Miller, "The boundary of a boundary principle in field theories and the issue of austerity of the laws of physics", *Journal of Mathematical Physics* 32, 3168–3175 (1991), [doi:10.1063/1.529519](https://doi.org/10.1063/1.529519).
+- W. A. Miller, "The geometrodynamic content of the Regge equations as illuminated by the boundary of a boundary principle", *Foundations of Physics* 16, 143–169 (1986), [doi:10.1007/BF01889378](https://doi.org/10.1007/BF01889378).
+- X. Jiang, L.-H. Lim, Y. Yao, and Y. Ye, "Statistical ranking and combinatorial Hodge theory", *Mathematical Programming* 127, 203–244 (2011), [doi:10.1007/s10107-010-0419-x](https://doi.org/10.1007/s10107-010-0419-x).
+- A. Yu. Kitaev, "Fault-tolerant quantum computation by anyons", *Annals of Physics* 303, 2–30 (2003), [arXiv:quant-ph/9707021](https://arxiv.org/abs/quant-ph/9707021).
+- K. Ilinski, "Physics of finance", [arXiv:hep-th/9710148](https://arxiv.org/abs/hep-th/9710148) (1997).
+- S. W. Hawking, A. R. King, and P. J. McCarthy, "A new topology for curved space–time which incorporates the causal, differential, and conformal structures", *Journal of Mathematical Physics* 17, 174–181 (1976), [doi:10.1063/1.522874](https://doi.org/10.1063/1.522874).
+- D. B. Malament, "The class of continuous timelike curves determines the topology of spacetime", *Journal of Mathematical Physics* 18, 1399–1404 (1977), [doi:10.1063/1.523436](https://doi.org/10.1063/1.523436).
+- L. Bombelli, J. Lee, D. Meyer, and R. D. Sorkin, "Space-time as a causal set", *Physical Review Letters* 59, 521–524 (1987), [doi:10.1103/PhysRevLett.59.521](https://doi.org/10.1103/PhysRevLett.59.521).
+- R. Penrose, "Angular momentum: an approach to combinatorial space-time", in *Quantum Theory and Beyond*, ed.\ T. Bastin (Cambridge University Press, 1971), 151–180.
+- G. Ponzano and T. Regge, "Semiclassical limit of Racah coefficients", in *Spectroscopic and Group Theoretical Methods in Physics*, ed.\ F. Bloch et al.\ (North-Holland, 1968), 1–58.
+- [OEIS A306820](https://oeis.org/A306820), the number of nilpotent $n \times n$ matrices with entries $-1$, $0$, $1$.
+- É. Cartan, *Leçons sur la géométrie des espaces de Riemann* (Gauthier-Villars, 1928); English translation, *Geometry of Riemannian Spaces* (Math Sci Press, 1983).
+
+**Topology and its history.**
+
+- R. Descartes, *De solidorum elementis* (written about 1630, published 1860): the total angular defect of a polyhedron.
+- A.-L. Cauchy, "Recherches sur les polyèdres", *Journal de l'École Polytechnique* 9, 68–86 (1813).
+- H. von Helmholtz, "Über Integrale der hydrodynamischen Gleichungen, welche den Wirbelbewegungen entsprechen", *Journal für die reine und angewandte Mathematik* 55, 25–55 (1858).
+- F. Klein, *Über Riemanns Theorie der algebraischen Functionen und ihrer Integrale* (Teubner, 1882).
+- W. von Dyck, "Beiträge zur Analysis situs", *Mathematische Annalen* 32, 457–512 (1888).
+- M. Dehn and P. Heegaard, "Analysis situs", *Encyklopädie der mathematischen Wissenschaften* III AB 3 (1907).
+- H. Tietze, "Über die topologischen Invarianten mehrdimensionaler Mannigfaltigkeiten", *Monatshefte für Mathematik und Physik* 19, 1–118 (1908): lens spaces, and the Hauptvermutung.
+- J. W. Alexander, "A proof of the invariance of certain constants of analysis situs", *Transactions of the American Mathematical Society* 16, 148–154 (1915).
+- H. R. Brahana, "Systems of circuits on two-dimensional manifolds", *Annals of Mathematics* 23, 144–168 (1921).
+- H. Künneth, "Über die Bettischen Zahlen einer Produktmannigfaltigkeit", *Mathematische Annalen* 90, 65–85 (1923).
+- T. Radó, "Über den Begriff der Riemannschen Fläche", *Acta Scientiarum Mathematicarum (Szeged)* 2, 101–121 (1925).
+- E. Noether, "Ableitung der Elementarteilertheorie aus der Gruppentheorie", *Jahresbericht der Deutschen Mathematiker-Vereinigung* 34, 104 (1925).
+- S. Lefschetz, "Intersections and transformations of complexes and manifolds", *Transactions of the American Mathematical Society* 28, 1–49 (1926).
+- W. Mayer, "Über abstrakte Topologie", *Monatshefte für Mathematik und Physik* 36, 1–42 and 219–258 (1929); L. Vietoris, "Über die Homologiegruppen der Vereinigung zweier Komplexe", *Monatshefte für Mathematik und Physik* 37, 159–162 (1930).
+- K. Reidemeister, "Homotopieringe und Linsenräume", *Abhandlungen aus dem Mathematischen Seminar der Universität Hamburg* 11, 102–109 (1935); W. Franz, "Über die Torsion einer Überdeckung", *Journal für die reine und angewandte Mathematik* 173, 245–254 (1935).
+- E. Stiefel, "Richtungsfelder und Fernparallelismus in n-dimensionalen Mannigfaltigkeiten", *Commentarii Mathematici Helvetici* 8, 305–353 (1935); H. Whitney, "Sphere-spaces", *Proceedings of the National Academy of Sciences* 21, 464–468 (1935).
+- H. Whitney, "On products in a complex", *Annals of Mathematics* 39, 397–432 (1938); with J. W. Alexander and E. Čech, the cup product (1935 to 1938).
+- W. Hurewicz, "On duality theorems", *Bulletin of the American Mathematical Society* 47, 562–563 (1941).
+- S. Eilenberg, "Singular homology theory", *Annals of Mathematics* 45, 407–447 (1944).
+- S.-S. Chern, "Characteristic classes of Hermitian manifolds", *Annals of Mathematics* 47, 85–121 (1946).
+- S. Eilenberg and N. Steenrod, *Foundations of Algebraic Topology* (Princeton University Press, 1952).
+- E. E. Moise, "Affine structures in 3-manifolds. V. The triangulation theorem and Hauptvermutung", *Annals of Mathematics* 56, 96–114 (1952).
+- S. Eilenberg and J. A. Zilber, "On products of complexes", *American Journal of Mathematics* 75, 200–204 (1953).
+- J. Milnor, "Two complexes which are homeomorphic but combinatorially distinct", *Annals of Mathematics* 74, 575–590 (1961).
+- M. F. Atiyah and I. M. Singer, "The index of elliptic operators on compact manifolds", *Bulletin of the American Mathematical Society* 69, 422–433 (1963).
+- A. T. Lundell and S. Weingram, *The Topology of CW Complexes* (Van Nostrand Reinhold, 1969).
+- D. B. Ray and I. M. Singer, "R-torsion and the Laplacian on Riemannian manifolds", *Advances in Mathematics* 7, 145–210 (1971).
+- D. Sullivan, "Infinitesimal computations in topology", *Publications Mathématiques de l'IHÉS* 47, 269–331 (1977).
+- G. Kalai, "Enumeration of Q-acyclic simplicial complexes", *Israel Journal of Mathematics* 45, 337–351 (1983).
+- A. Björner, "Posets, regular CW complexes and Bruhat order", *European Journal of Combinatorics* 5, 7–16 (1984).
+- U. Pachner, "P.L. homeomorphic manifolds are equivalent by elementary shellings", *European Journal of Combinatorics* 12, 129–145 (1991).
+- R. Budney, "Combinatorial spin structures on triangulated manifolds", *Algebraic & Geometric Topology* 18, 1259–1279 (2018).
+- D. Cimasoni and N. Reshetikhin, "Dimers on surface graphs and spin structures. I", *Communications in Mathematical Physics* 275, 187–208 (2007).
+
+**Harmonic forms and computation.**
+
+- W. V. D. Hodge, *The Theory and Applications of Harmonic Integrals* (Cambridge University Press, 1941).
+- B. Eckmann, "Harmonische Funktionen und Randwertaufgaben in einem Komplex", *Commentarii Mathematici Helvetici* 17, 240–255 (1944).
+- R. H. MacNeal, *The Solution of Partial Differential Equations by Means of Electrical Networks*, PhD thesis, California Institute of Technology (1949).
+- R. J. Duffin, "Distributed and lumped networks", *Journal of Mathematics and Mechanics* 8, 793–826 (1959).
+- J. Dodziuk and V. K. Patodi, "Riemannian structures and triangulations of manifolds", *Journal of the Indian Mathematical Society* 40, 1–52 (1976).
+- J.-C. Nédélec, "Mixed finite elements in R³", *Numerische Mathematik* 35, 315–341 (1980).
+- U. Pinkall and K. Polthier, "Computing discrete minimal surfaces and their conjugates", *Experimental Mathematics* 2, 15–36 (1993).
+- D. N. Arnold and R. Winther, "Mixed finite elements for elasticity", *Numerische Mathematik* 92, 401–419 (2002).
+- P. W. Gross and P. R. Kotiuga, *Electromagnetic Theory and Computation: A Topological Approach* (Cambridge University Press, 2004).
+- M. Desbrun, A. N. Hirani, M. Leok, and J. E. Marsden, "Discrete exterior calculus", [arXiv:math/0508341](https://arxiv.org/abs/math/0508341) (2005).
+- E. Tonti, *The Mathematical Structure of Classical and Relativistic Physics* (Birkhäuser, 2013).
+- L. J. Grady and J. R. Polimeni, *Discrete Calculus: Applied Analysis on Graphs for Computational Science* (Springer, 2010).
+- H. Edelsbrunner and J. L. Harer, *Computational Topology: An Introduction* (American Mathematical Society, 2010).
+- K. Crane, "Discrete differential geometry: an applied introduction", course notes, Carnegie Mellon University (2018).
+- L. Lovász, "Kneser's conjecture, chromatic number, and homotopy", *Journal of Combinatorial Theory, Series A* 25, 319–324 (1978).
+- M. Reuter, F.-E. Wolter, and N. Peinecke, "Laplace–Beltrami spectra as 'Shape-DNA' of surfaces and solids", *Computer-Aided Design* 38, 342–366 (2006).
+
+**Physics.**
+
+- N. Bohr, "On the constitution of atoms and molecules", *Philosophical Magazine* 26, 1–25 (1913).
+- W. Wilson, "The quantum theory of radiation and line spectra", *Philosophical Magazine* 29, 795–802 (1915); A. Sommerfeld, "Zur Quantentheorie der Spektrallinien", *Annalen der Physik* 51, 1–94 (1916).
+- A. Einstein, "Zum Quantensatz von Sommerfeld und Epstein", *Verhandlungen der Deutschen Physikalischen Gesellschaft* 19, 82–92 (1917).
+- F. Kottler, "Maxwell'sche Gleichungen und Metrik", *Sitzungsberichte der Akademie der Wissenschaften in Wien* IIa 131, 119–146 (1922); É. Cartan, "Sur les variétés à connexion affine et la théorie de la relativité généralisée", *Annales scientifiques de l'École Normale Supérieure* 40, 325–412 (1923); D. van Dantzig, "The fundamental equations of electromagnetism, independent of metrical geometry", *Proceedings of the Cambridge Philosophical Society* 30, 421–427 (1934).
+- L. Brillouin, "Remarques sur la mécanique ondulatoire", *Journal de Physique et le Radium* 7, 353–368 (1926).
+- D. Ivanenko and L. Landau, "Zur Theorie des magnetischen Elektrons. I", *Zeitschrift für Physik* 48, 340–348 (1928).
+- E. C. G. Stueckelberg, "Remarque à propos de la création de paires de particules en théorie de relativité", *Helvetica Physica Acta* 14, 588–594 (1941).
+- R. P. Feynman, "The theory of positrons", *Physical Review* 76, 749–759 (1949); and his Nobel lecture (1965) for Wheeler's telephone call.
+- C. N. Yang and R. L. Mills, "Conservation of isotopic spin and isotopic gauge invariance", *Physical Review* 96, 191–195 (1954).
+- G. C. Wick, "Properties of Bethe–Salpeter wave functions", *Physical Review* 96, 1124–1134 (1954).
+- G. Lüders, "On the equivalence of invariance under time reversal and under particle-antiparticle conjugation for relativistic field theories", *Kongelige Danske Videnskabernes Selskab, Matematisk-fysiske Meddelelser* 28, no. 5 (1954); W. Pauli, in *Niels Bohr and the Development of Physics* (Pergamon, 1955).
+- C. S. Wu, E. Ambler, R. W. Hayward, D. D. Hoppes, and R. P. Hudson, "Experimental test of parity conservation in beta decay", *Physical Review* 105, 1413–1415 (1957).
+- K. Symanzik, "Dispersion relations and vertex properties in perturbation theory", *Progress of Theoretical Physics* 20, 690–702 (1958).
+- G. Källén and A. Sabry, "Fourth order vacuum polarization", *Kongelige Danske Videnskabernes Selskab, Matematisk-Fysiske Meddelelser* 29, no. 17 (1955).
+- Y. Aharonov and D. Bohm, "Significance of electromagnetic potentials in the quantum theory", *Physical Review* 115, 485–491 (1959).
+- J. H. Christenson, J. W. Cronin, V. L. Fitch, and R. Turlay, "Evidence for the 2π decay of the K₂⁰ meson", *Physical Review Letters* 13, 138–140 (1964).
+- E. C. Zeeman, "Causality implies the Lorentz group", *Journal of Mathematical Physics* 5, 490–493 (1964).
+- V. P. Maslov, *Theory of Perturbations and Asymptotic Methods* (Moscow University Press, 1965, in Russian).
+- M. Kac, "Can one hear the shape of a drum?", *American Mathematical Monthly* 73, 1–23 (1966).
+- E. Kähler, "Der innere Differentialkalkül", *Rendiconti di Matematica* 21, 425–523 (1962).
+- J. Kogut and L. Susskind, "Hamiltonian formulation of Wilson's lattice gauge theories", *Physical Review D* 11, 395–408 (1975).
+- T. T. Wu and C. N. Yang, "Concept of nonintegrable phase factors and global formulation of gauge fields", *Physical Review D* 12, 3845–3857 (1975).
+- R. Sorkin, "Time-evolution problem in Regge calculus", *Physical Review D* 12, 385–396 (1975).
+- H. B. Nielsen and M. Ninomiya, "Absence of neutrinos on a lattice", *Nuclear Physics B* 185, 20–40 (1981).
+- P. H. Ginsparg and K. G. Wilson, "A remnant of chiral symmetry on the lattice", *Physical Review D* 25, 2649–2657 (1982).
+- P. Becher and H. Joos, "The Dirac–Kähler equation and fermions on the lattice", *Zeitschrift für Physik C* 15, 343–365 (1982); J. M. Rabin, "Homology theory of lattice fermion doubling", *Nuclear Physics B* 201, 315–332 (1982).
+- J. P. Moussouris, *Quantum Models of Space-Time Based on Recoupling Theory*, DPhil thesis, University of Oxford (1983).
+- R. Penrose and W. Rindler, *Spinors and Space-Time*, volume 1 (Cambridge University Press, 1984).
+- V. G. Turaev and O. Y. Viro, "State sum invariants of 3-manifolds and quantum 6j-symbols", *Topology* 31, 865–902 (1992).
+- C. Rovelli and L. Smolin, "Spin networks and quantum gravity", *Physical Review D* 52, 5743–5759 (1995).
+- H. Neuberger, "Exactly massless quarks on the lattice", *Physics Letters B* 417, 141–144 (1998).
+- J. Roberts, "Classical 6j-symbols and the tetrahedron", *Geometry & Topology* 3, 21–66 (1999).
+- F. W. Hehl and Yu. N. Obukhov, *Foundations of Classical Electrodynamics: Charge, Flux, and Metric* (Birkhäuser, 2003).
+- J. Ambjørn, J. Jurkiewicz, and R. Loll, "Emergence of a 4D world from causal quantum gravity", *Physical Review Letters* 93, 131301 (2004).
+- M. de Gosson, "The symplectic camel and the uncertainty principle: the tip of an iceberg?", *Foundations of Physics* 39, 194–214 (2009).
+- L. Bombelli, J. Henson, and R. D. Sorkin, "Discreteness without symmetry breaking: a theorem", *Modern Physics Letters A* 24, 2579–2587 (2009).
+
+**Other applications.**
+
+- M. de Condorcet, *Essai sur l'application de l'analyse à la probabilité des décisions rendues à la pluralité des voix* (Paris, 1785).
+- F. Horn and R. Jackson, "General mass action kinetics", *Archive for Rational Mechanics and Analysis* 47, 81–116 (1972); M. Feinberg, "Complex balancing in general kinetic systems", *Archive for Rational Mechanics and Analysis* 49, 187–194 (1972).
+- P. N. Malaney, *The Index Number Problem: A Differential Geometric Approach*, PhD thesis, Harvard University (1996).
+- L. de Moura and S. Ullrich, "The Lean 4 theorem prover and programming language", in *Automated Deduction, CADE 28* (Springer, 2021), [doi:10.1007/978-3-030-79876-5\_37](https://doi.org/10.1007/978-3-030-79876-5_37).
+- *ShapesAndBoundaries.lean* (2026), the machine-checked core of this book, given in full in Chapter 20. Checked with Lean 4.37.0-rc1, and its exported proofs with [nanoda](https://github.com/ammkrn/nanoda_lib) 0.4.31.
+- F. Dechesne and R. P. Nederpelt, "N. G. de Bruijn (1918–2012) and his road to Automath, the earliest proof checker", *The Mathematical Intelligencer* 34, 4–11 (2012), [doi:10.1007/s00283-012-9324-x](https://doi.org/10.1007/s00283-012-9324-x).
+- G. Gonthier, "Formal proof—the four-color theorem", *Notices of the American Mathematical Society* 55, 1382–1393 (2008).
+- T. Hales and 21 coauthors, "A formal proof of the Kepler conjecture", *Forum of Mathematics, Pi* 5, e2 (2017), [doi:10.1017/fmp.2017.1](https://doi.org/10.1017/fmp.2017.1).
+- H. Cartan and S. Eilenberg, *Homological Algebra* (Princeton University Press, 1956).
+- S. Mac Lane, *Homology* (Springer, 1963).
+- C. Jordan, *Traité des substitutions et des équations algébriques* (Gauthier-Villars, 1870): the Jordan normal form.
+- G. Frobenius, "Theorie der linearen Formen mit ganzen Coefficienten", *Journal für die reine und angewandte Mathematik* 86, 146–208 (1879).
+- D. Puppe, "Homotopiemengen und ihre induzierten Abbildungen. I", *Mathematische Zeitschrift* 69, 299–344 (1958).
+- J.-L. Verdier, *Des catégories dérivées des catégories abéliennes*, thesis (1967); published in *Astérisque* 239 (1996).
+- N. Reff and L. J. Rusnak, "An oriented hypergraphic approach to algebraic graph theory", *Linear Algebra and its Applications* 437, 2262–2270 (2012).
+- L. Vietoris, "Über den höheren Zusammenhang kompakter Räume und eine Klasse von zusammenhangstreuen Abbildungen", *Mathematische Annalen* 97, 454–472 (1927).
+- H. Hopf, "Eine Verallgemeinerung der Euler-Poincaréschen Formel", *Nachrichten der Gesellschaft der Wissenschaften zu Göttingen*, 127–136 (1928); and "Über die algebraische Anzahl von Fixpunkten", *Mathematische Zeitschrift* 29, 493–524 (1929).
+- H. Hopf, "Vektorfelder in n-dimensionalen Mannigfaltigkeiten", *Mathematische Annalen* 96, 225–249 (1926).
+- H. Poincaré, "Sur les courbes définies par les équations différentielles", *Journal de Mathématiques Pures et Appliquées* (4) 1, 167–244 (1885): the index of a zero of a flow.
+- S. Lefschetz, "Intersections and transformations of complexes and manifolds", *Transactions of the American Mathematical Society* 28, 1–49 (1926).
+- P. Heegaard, *Forstudier til en topologisk Teori for de algebraiske Fladers Sammenhæng*, thesis (Copenhagen, 1898).
+- O. Veblen and J. W. Alexander, "Manifolds of n dimensions", *Annals of Mathematics* 14, 163–178 (1913); O. Veblen, *Analysis Situs*, American Mathematical Society Colloquium Publications 5 (1922).
+- L. E. J. Brouwer, "Über Abbildung von Mannigfaltigkeiten", *Mathematische Annalen* 71, 97–115 (1911–12).
+- V. Volterra, "Delle variabili complesse negli iperspazi", *Rendiconti della Reale Accademia dei Lincei* (1889): Poincaré's lemma in general.
+- A. N. Kolmogorov, the cup product, announced at the Moscow conference on topology of 1935 and published in *Comptes Rendus de l'Académie des Sciences* 202 (1936).
+- J. L. Kelley and E. Pitcher, "Exact homomorphism sequences in homology theory", *Annals of Mathematics* 48, 682–709 (1947).
+- É. Cartan, "Sur certaines expressions différentielles et le problème de Pfaff", *Annales scientifiques de l'École Normale Supérieure* 16, 239–332 (1899).
+- H. Grassmann, *Die lineale Ausdehnungslehre* (Wigand, Leipzig, 1844).
+- É. Cartan, *Leçons sur les invariants intégraux* (Hermann, 1922); *Les systèmes différentiels extérieurs et leurs applications géométriques* (Hermann, 1945).
+- H. Poincaré, *Les méthodes nouvelles de la mécanique céleste*, volume 3 (Gauthier-Villars, 1899): integral invariants.
+- L. Maurer, "Über allgemeinere Invarianten-Systeme", *Sitzungsberichte der Bayerischen Akademie der Wissenschaften* (1888); É. Cartan, "Sur la structure des groupes infinis de transformations", *Annales scientifiques de l'École Normale Supérieure* 21 (1904): the Maurer–Cartan equations.
+- G. Darboux, *Leçons sur la théorie générale des surfaces* (Gauthier-Villars, 1887–96): the moving trihedron; É. Cartan, *La méthode du repère mobile, la théorie des groupes continus et les espaces généralisés* (Hermann, 1935), and *La théorie des groupes finis et continus et la géométrie différentielle traitées par la méthode du repère mobile* (Gauthier-Villars, 1937).
+- T. W. B. Kibble, "Lorentz invariance and the gravitational field", *Journal of Mathematical Physics* 2, 212–221 (1961); D. W. Sciama, "On the analogy between charge and spin in general relativity", in *Recent Developments in General Relativity* (Pergamon, 1962).
+- L. Smolin, "Quantum gravity on a lattice", *Nuclear Physics B* 148, 333–341 (1979); M. Caselle, A. D'Adda, and L. Magnea, "Regge calculus as a local theory of the Poincaré group", *Physics Letters B* 232, 457–461 (1989).
+- K. Crane, M. Desbrun, and P. Schröder, "Trivial connections on discrete surfaces", *Computer Graphics Forum* 29, 1525–1533 (2010).
+- N. E. Steenrod, "Homology with local coefficients", *Annals of Mathematics* 44, 610–627 (1943).
+- J. Milnor, "Construction of universal bundles. II", *Annals of Mathematics* 63, 430–436 (1956): the join.
+- W. Müller, "Analytic torsion and R-torsion of Riemannian manifolds", *Advances in Mathematics* 28, 233–305 (1978); J. Cheeger, "Analytic torsion and the heat equation", *Annals of Mathematics* 109, 259–322 (1979).
+- K. Reidemeister, "Homotopieringe und Linsenräume", *Abhandlungen aus dem Mathematischen Seminar der Universität Hamburg* 11, 102–109 (1935); W. Franz, "Über die Torsion einer Überdeckung", *Journal für die reine und angewandte Mathematik* 173, 245–254 (1935).
+- J. W. Alexander, "Note on two three-dimensional manifolds with the same group", *Transactions of the American Mathematical Society* 20, 339–342 (1919).
+- A. M. Duval, C. J. Klivans, and J. L. Martin, "Simplicial matrix-tree theorems", *Transactions of the American Mathematical Society* 361, 6073–6114 (2009).
+- M. K. Chari, "On discrete Morse functions and combinatorial decompositions", *Discrete Mathematics* 217, 101–113 (2000); D. N. Kozlov, "Discrete Morse theory for free chain complexes", *Comptes Rendus Mathématique* 340, 867–872 (2005); E. Sköldberg, "Morse theory from an algebraic viewpoint", *Transactions of the American Mathematical Society* 358, 115–129 (2006); M. Jöllenbeck and V. Welker, "Minimal resolutions via algebraic discrete Morse theory", *Memoirs of the American Mathematical Society* 197 (2009).
+- H. Weyl, "Repartición de corriente en una red conductora", *Revista Matemática Hispano-Americana* 5, 153–164 (1923).
+- G. Kron, *Tensor Analysis of Networks* (Wiley, 1939).
+- R. Bott and R. J. Duffin, "On the algebra of networks", *Transactions of the American Mathematical Society* 74, 99–109 (1953).
+- J. P. Roth, "An application of algebraic topology to numerical analysis: on the existence of a solution to the network problem", *Proceedings of the National Academy of Sciences* 41, 518–521 (1955).
+- F. H. Branin, "The algebraic-topological basis for network analogies and the vector calculus", in *Proceedings of the Symposium on Generalized Networks* (Polytechnic Institute of Brooklyn, 1966).
+- S. Smale, "On the mathematical foundations of electrical circuit theory", *Journal of Differential Geometry* 7, 193–210 (1972).
+- A. Bossavit, *Computational Electromagnetism* (Academic Press, 1998).
+- R. Hiptmair, "Canonical construction of finite elements", *Mathematics of Computation* 68, 1325–1346 (1999); "Discrete Hodge operators", *Numerische Mathematik* 90, 265–289 (2001).
+- A. Weil, "Sur les théorèmes de de Rham", *Commentarii Mathematici Helvetici* 26, 119–145 (1952).
+- J. Dodziuk, "Finite-difference approach to the Hodge theory of harmonic forms", *American Journal of Mathematics* 98, 79–104 (1976).
+- P.-A. Raviart and J.-M. Thomas, "A mixed finite element method for 2nd order elliptic problems", in *Mathematical Aspects of Finite Element Methods*, Lecture Notes in Mathematics 606 (Springer, 1977).
+- A. I. Bobenko and B. A. Springborn, "A discrete Laplace–Beltrami operator for simplicial surfaces", *Discrete & Computational Geometry* 38, 740–756 (2007); A. I. Bobenko and Yu. B. Suris, *Discrete Differential Geometry: Integrable Structure* (American Mathematical Society, 2008).
+- G. Xu, "Discrete Laplace–Beltrami operators and their convergence", *Computer Aided Geometric Design* 21, 767–784 (2004); M. Wardetzky, S. Mathur, F. Kälberer, and E. Grinspun, "Discrete Laplace operators: no free lunch", *Symposium on Geometry Processing* (2007).
+- R. C. Kirby and L. C. Siebenmann, "On the triangulation of manifolds and the Hauptvermutung", *Bulletin of the American Mathematical Society* 75, 742–749 (1969); *Foundational Essays on Topological Manifolds, Smoothings, and Triangulations* (Princeton University Press, 1977).
+- M. H. Freedman, "The topology of four-dimensional manifolds", *Journal of Differential Geometry* 17, 357–453 (1982); C. Manolescu, "Pin(2)-equivariant Seiberg–Witten Floer homology and the triangulation conjecture", *Journal of the American Mathematical Society* 29, 147–176 (2016).
+- I. A. Volodin, V. E. Kuznetsov, and A. T. Fomenko, "The problem of discriminating algorithmically the standard three-dimensional sphere", *Russian Mathematical Surveys* 29, 71–172 (1974), with S. P. Novikov's appendix on the unrecognizability of spheres of dimension 5 and up; A. Thompson, "Thin position and the recognition problem for S³", *Mathematical Research Letters* 1, 613–630 (1994); J. H. Rubinstein, the 3-sphere recognition algorithm (1995).
+- M. Gerstenhaber, "On dominance and varieties of commuting matrices", *Annals of Mathematics* 73, 324–348 (1961); W. Hesselink, "Singularities in the nilpotent scheme of a classical group", *Transactions of the American Mathematical Society* 222, 1–32 (1976).
+- D. A. Buchsbaum and D. Eisenbud, "Generic free resolutions and a family of generically perfect ideals", *Advances in Mathematics* 18, 245–301 (1975); G. Kempf, "Images of homogeneous vector bundles and varieties of complexes", *Bulletin of the American Mathematical Society* 81, 900–901 (1975); C. De Concini and E. Strickland, "On the variety of complexes", *Advances in Mathematics* 41, 57–77 (1981).
+- D. Eisenbud, "Homological algebra on a complete intersection, with an application to group representations", *Transactions of the American Mathematical Society* 260, 35–64 (1980).
+- J. Cheeger, "A combinatorial formula for Stiefel–Whitney classes", in *Topology of Manifolds* (Markham, 1970), from his work of 1969.
+- A. Haefliger, "Sur l'extension du groupe structural d'un espace fibré", *Comptes Rendus de l'Académie des Sciences* 243, 558–560 (1956); J. Milnor, "Spin structures on manifolds", *L'Enseignement Mathématique* 9, 198–203 (1963).
+- R. Geroch, "Spinor structure of space-times in general relativity. I", *Journal of Mathematical Physics* 9, 1739–1744 (1968).
+- S. W. Hawking and C. N. Pope, "Generalized spin structures in quantum gravity", *Physics Letters B* 73, 42–44 (1978).
+- É. Cartan, "Les groupes projectifs qui ne laissent invariante aucune multiplicité plane", *Bulletin de la Société Mathématique de France* 41, 53–96 (1913): spinors.
+- B. L. van der Waerden, "Spinoranalyse", *Nachrichten der Gesellschaft der Wissenschaften zu Göttingen*, 100–109 (1929); L. Infeld and B. L. van der Waerden, "Die Wellengleichung des Elektrons in der allgemeinen Relativitätstheorie", *Sitzungsberichte der Preussischen Akademie der Wissenschaften* (1933).
+- R. Penrose, "The apparent shape of a relativistically moving sphere", *Proceedings of the Cambridge Philosophical Society* 55, 137–139 (1959); "A spinor approach to general relativity", *Annals of Physics* 10, 171–201 (1960); "Zero rest-mass fields including gravitation: asymptotic behaviour", *Proceedings of the Royal Society A* 284, 159–203 (1965); "Twistor algebra", *Journal of Mathematical Physics* 8, 345–366 (1967); "Nonlinear gravitons and curved twistor theory", *General Relativity and Gravitation* 7, 31–52 (1976).
+- E. H. Kronheimer and R. Penrose, "On the structure of causal spaces", *Proceedings of the Cambridge Philosophical Society* 63, 481–501 (1967).
+- K. Osterwalder and R. Schrader, "Axioms for Euclidean Green's functions", *Communications in Mathematical Physics* 31, 83–112 (1973), and 42, 281–305 (1975); K. Osterwalder and E. Seiler, "Gauge field theories on a lattice", *Annals of Physics* 110, 440–471 (1978).
+- J. Kogut and L. Susskind, "Hamiltonian formulation of Wilson's lattice gauge theories", *Physical Review D* 11, 395–408 (1975); L. Susskind, "Lattice fermions", *Physical Review D* 16, 3031–3039 (1977); H. S. Sharatchandra, H. J. Thun, and P. Weisz, "Susskind fermions on a Euclidean lattice", *Nuclear Physics B* 192, 205–236 (1981).
+- D. B. Kaplan, "A method for simulating chiral fermions on the lattice", *Physics Letters B* 288, 342–347 (1992); M. Lüscher, "Exact chiral symmetry on the lattice and the Ginsparg–Wilson relation", *Physics Letters B* 428, 342–345 (1998).
+- J. Ambjørn and R. Loll, "Non-perturbative Lorentzian quantum gravity, causality and topology change", *Nuclear Physics B* 536, 407–434 (1998); J. Ambjørn, J. Jurkiewicz, and R. Loll, "Emergence of a 4D world from causal quantum gravity", *Physical Review Letters* 93, 131301 (2004), and "Planckian birth of the quantum de Sitter universe", *Physical Review Letters* 100, 091304 (2008).
+- J. Ambjørn and J. Jurkiewicz, "Four-dimensional simplicial quantum gravity", *Physics Letters B* 278, 42–50 (1992); M. E. Agishtein and A. A. Migdal, "Simulations of four-dimensional simplicial quantum gravity as dynamical triangulation", *Modern Physics Letters A* 7, 1039–1061 (1992).
+- S. Major, D. Rideout, and S. Surya, "On recovering continuum topology from a causal set", *Journal of Mathematical Physics* 48, 032501 (2007); D. P. Rideout and R. D. Sorkin, "A classical sequential growth dynamics for causal sets", *Physical Review D* 61, 024002 (2000).
+- D. J. Kleitman and B. L. Rothschild, "Asymptotic enumeration of partial orders on a finite set", *Transactions of the American Mathematical Society* 205, 205–220 (1975).
+- A. Ashtekar, "New variables for classical and quantum gravity", *Physical Review Letters* 57, 2244–2247 (1986).
+- N. Reshetikhin and V. G. Turaev, "Invariants of 3-manifolds via link polynomials and quantum groups", *Inventiones Mathematicae* 103, 547–597 (1991).
+- H. Ooguri, "Topological lattice models in four dimensions", *Modern Physics Letters A* 7, 2799–2810 (1992); D. V. Boulatov, "A model of three-dimensional lattice gravity", *Modern Physics Letters A* 7, 1629–1646 (1992).
+- J. W. Barrett and L. Crane, "Relativistic spin networks and quantum gravity", *Journal of Mathematical Physics* 39, 3296–3302 (1998); J. Engle, E. Livine, R. Pereira, and C. Rovelli, "LQG vertex with finite Immirzi parameter", *Nuclear Physics B* 799, 136–149 (2008); L. Freidel and K. Krasnov, "A new spin foam model for 4d gravity", *Classical and Quantum Gravity* 25, 125018 (2008).
+- A. Connes, *Noncommutative Geometry* (Academic Press, 1994); "On the spectral characterization of manifolds", *Journal of Noncommutative Geometry* 7, 1–82 (2013).
+- R. Courant, K. Friedrichs, and H. Lewy, "Über die partiellen Differenzengleichungen der mathematischen Physik", *Mathematische Annalen* 100, 32–74 (1928).
+- E. H. Kennard, "Zur Quantenmechanik einfacher Bewegungstypen", *Zeitschrift für Physik* 44, 326–352 (1927); H. P. Robertson, "The uncertainty principle", *Physical Review* 34, 163–164 (1929).
+- T. D. Lee and C. N. Yang, "Question of parity conservation in weak interactions", *Physical Review* 104, 254–258 (1956); R. L. Garwin, L. M. Lederman, and M. Weinrich, *Physical Review* 105, 1415–1417 (1957); L. Landau, "On the conservation laws for weak interactions", *Nuclear Physics* 3, 127–131 (1957); R. Jost, "Eine Bemerkung zum CTP Theorem", *Helvetica Physica Acta* 30, 409–416 (1957).
+- R. Utiyama, "Invariant theoretical interpretation of interaction", *Physical Review* 101, 1597–1607 (1956).
+- R. Shaw, *The problem of particle types and other contributions to the theory of elementary particles*, PhD thesis (Cambridge, 1955).
+- M. Fiedler, "Algebraic connectivity of graphs", *Czechoslovak Mathematical Journal* 23, 298–305 (1973); F. R. K. Chung, *Spectral Graph Theory* (American Mathematical Society, 1997).
+- N. Alon, "Splitting necklaces", *Advances in Mathematics* 63, 247–253 (1987).
+- J. Sun, M. Ovsjanikov, and L. Guibas, "A concise and provably informative multi-scale signature based on heat diffusion", *Computer Graphics Forum* 28 (2009); M. Aubry, U. Schlickewei, and D. Cremers, "The wave kernel signature: a quantum mechanical approach to shape analysis", ICCV Workshops (2011).
+- K. S. Brown, "The geometry of rewriting systems: a proof of the Anick–Groves–Squier theorem", in *Algorithms and Classification in Combinatorial Group Theory* (Springer, 1992).
+- A. R. Calderbank and P. W. Shor, "Good quantum error-correcting codes exist", *Physical Review A* 54, 1098–1105 (1996); A. M. Steane, "Multiple-particle interference and quantum error correction", *Proceedings of the Royal Society A* 452, 2551–2577 (1996).
+- A. Yu. Kitaev, "Fault-tolerant quantum computation by anyons", preprint (1997), *Annals of Physics* 303, 2–30 (2003); S. B. Bravyi and A. Yu. Kitaev, "Quantum codes on a lattice with boundary", preprint (1998).
+- M. H. Freedman, D. A. Meyer, and F. Luo, "Z₂-systolic freedom and quantum codes", in *Mathematics of Quantum Computation* (Chapman & Hall, 2002); P. Panteleev and G. Kalachev, "Asymptotically good quantum and locally testable classical LDPC codes", *Proceedings of STOC* (2022).
+- J. B. Listing and A. F. Möbius, the one-sided band, found independently in 1858; A. F. Möbius, "Theorie der elementaren Verwandtschaft", *Berichte der Sächsischen Gesellschaft der Wissenschaften* 15 (1863); C. Jordan, "Sur la déformation des surfaces", *Journal de Mathématiques Pures et Appliquées* (2) 11, 105–109 (1866); W. von Dyck, "Beiträge zur Analysis situs", *Mathematische Annalen* 32, 457–512 (1888).
+- J. Ishiwara, the quantization of action for systems of several degrees of freedom (1915), in the same years as Sommerfeld and Wilson.
+- N. Bohr, "On the constitution of atoms and molecules", *Philosophical Magazine* 26, 1–25 (1913).
+- Marquis de Condorcet, *Essai sur l'application de l'analyse à la probabilité des décisions rendues à la pluralité des voix* (1785).
+- M. de Gosson, "The symplectic camel and the uncertainty principle: the tip of an iceberg?", *Foundations of Physics* 39, 194–214 (2009); M. Gromov, "Pseudo holomorphic curves in symplectic manifolds", *Inventiones Mathematicae* 82, 307–347 (1985).
+- E. Kähler, "Der innere Differentialkalkül", *Rendiconti di Matematica e delle sue Applicazioni* 21, 425–523 (1962).
+- B. Eckmann, "Harmonische Funktionen und Randwertaufgaben in einem Komplex", *Commentarii Mathematici Helvetici* 17, 240–255 (1944).
+- D. Sullivan, "Infinitesimal computations in topology", *Publications Mathématiques de l'IHÉS* 47, 269–331 (1977).
+- D. van Dantzig, "The fundamental equations of electromagnetism, independent of metrical geometry", *Proceedings of the Cambridge Philosophical Society* 30, 421–427 (1934).
+- M. Atiyah, "Topological quantum field theories", *Publications Mathématiques de l'IHÉS* 68, 175–186 (1988); R. Dijkgraaf and E. Witten, "Topological gauge theories and group cohomology", *Communications in Mathematical Physics* 129, 393–429 (1990).
+- N. Linial and R. Meshulam, "Homological connectivity of random 2-complexes", *Combinatorica* 26, 475–487 (2006); R. Meshulam and N. Wallach, "Homological connectivity of random k-dimensional complexes", *Random Structures & Algorithms* 34, 408–417 (2009); M. Kahle, "Topology of random simplicial complexes: a survey", *Contemporary Mathematics* 620 (2014).
+- O. Parzanchevski and R. Rosenthal, "Simplicial complexes: spectrum, homology and random walks", *Random Structures & Algorithms* 50, 225–261 (2017); S. Mukherjee and J. Steenbergen, "Random walks on simplicial complexes and harmonics", *Random Structures & Algorithms* 49, 379–405 (2016).
+- J. Friedman, "Computing Betti numbers via combinatorial Laplacians", *Algorithmica* 21, 331–346 (1998); D. Horak and J. Jost, "Spectra of combinatorial Laplace operators on simplicial complexes", *Advances in Mathematics* 244, 303–336 (2013); L.-H. Lim, "Hodge Laplacians on graphs", *SIAM Review* 62, 685–715 (2020); M. T. Schaub, A. R. Benson, P. Horn, G. Lippner, and A. Jadbabaie, "Random walks on simplicial complexes and the normalized Hodge 1-Laplacian", *SIAM Review* 62, 353–391 (2020); S. Barbarossa and S. Sardellitti, "Topological signal processing over simplicial complexes", *IEEE Transactions on Signal Processing* 68, 2992–3007 (2020).
+- H. Edelsbrunner, D. Letscher, and A. Zomorodian, "Topological persistence and simplification", *Discrete & Computational Geometry* 28, 511–533 (2002); A. Zomorodian and G. Carlsson, "Computing persistent homology", *Discrete & Computational Geometry* 33, 249–274 (2005); R. Wang, D. D. Nguyen, and G.-W. Wei, "Persistent spectral graph", *International Journal for Numerical Methods in Biomedical Engineering* 36 (2020); F. Mémoli, Z. Wan, and Y. Wang, "Persistent Laplacians: properties, algorithms and implications", *SIAM Journal on Mathematics of Data Science* 4 (2022).
+- J. M. Hyman and M. Shashkov, "Natural discretizations for the divergence, gradient, and curl on logically rectangular grids", *Computers & Mathematics with Applications* 33, 81–104 (1997); P. B. Bochev and J. M. Hyman, "Principles of mimetic discretizations of differential operators", in *Compatible Spatial Discretizations*, IMA Volumes 142 (Springer, 2006).
+- J. Curry, *Sheaves, Cosheaves and Applications*, PhD thesis (University of Pennsylvania, 2014); J. Hansen and R. Ghrist, "Toward a spectral theory of cellular sheaves", *Journal of Applied and Computational Topology* 3, 315–358 (2019); A. Singer and H.-T. Wu, "Vector diffusion maps and the connection Laplacian", *Communications on Pure and Applied Mathematics* 65, 1067–1144 (2012).
+- R. Forman, "Determinants of Laplacians on graphs", *Topology* 32, 35–46 (1993); R. Kenyon, "Spanning forests and the vector bundle Laplacian", *Annals of Probability* 39, 1983–2017 (2011).
+- W. T. Tutte, the theory of matroids and regular matroids (1958–65); J. Folkman and J. Lawrence, "Oriented matroids", *Journal of Combinatorial Theory B* 25, 199–236 (1978); R. G. Bland and M. Las Vergnas, "Orientability of matroids", *Journal of Combinatorial Theory B* 24, 94–123 (1978).
+- A. Grigor'yan, Y. Lin, Y. Muranov, and S.-T. Yau, "Homologies of path complexes and digraphs", preprint (2012).
+- The textbooks of *A way onward*: A. Hatcher, *Algebraic Topology* (Cambridge University Press, 2002); J. R. Munkres, *Elements of Algebraic Topology* (Addison-Wesley, 1984); R. Bott and L. W. Tu, *Differential Forms in Algebraic Topology* (Springer, 1982); H. Flanders, *Differential Forms with Applications to the Physical Sciences* (Academic Press, 1963); T. Frankel, *The Geometry of Physics*, third edition (Cambridge University Press, 2012); M. Nakahara, *Geometry, Topology and Physics*, second edition (Institute of Physics, 2003); J. Baez and J. P. Muniain, *Gauge Fields, Knots and Gravity* (World Scientific, 1994); D. N. Arnold, *Finite Element Exterior Calculus* (SIAM, 2018).
+- A. Casson, the Casson invariant of homology 3-spheres (lectures, 1985); see S. Akbulut and J. McCarthy, *Casson's Invariant for Oriented Homology 3-Spheres* (Princeton University Press, 1990).
+- W. K. Clifford, "Applications of Grassmann's extensive algebra", *American Journal of Mathematics* 1, 350–358 (1878).
+- W. Heisenberg, "Über den anschaulichen Inhalt der quantentheoretischen Kinematik und Mechanik", *Zeitschrift für Physik* 43, 172–198 (1927).
+- J. Schwinger, "The theory of quantized fields. I", *Physical Review* 82, 914–927 (1951); J. S. Bell, "Time reversal in field theory", *Proceedings of the Royal Society A* 231, 479–495 (1955).
+- N. J. A. Sloane, founder, *The On-Line Encyclopedia of Integer Sequences*, [oeis.org](https://oeis.org).
+- Thomson's principle of least dissipation in a network of conductors, after William Thomson, Lord Kelvin; see P. G. Doyle and J. L. Snell, *Random Walks and Electric Networks* (Mathematical Association of America, 1984).
+- K. Walker, "On Witten's 3-manifold invariants", preprint (1991); V. G. Turaev, *Quantum Invariants of Knots and 3-Manifolds* (de Gruyter, 1994); J. Roberts, "Skein theory and Turaev–Viro invariants", *Topology* 34, 771–787 (1995).
+- V. de Silva and R. Ghrist, "Coverage in sensor networks via persistent homology", *Algebraic & Geometric Topology* 7, 339–358 (2007).
+- J. C. Maxwell, "On reciprocal figures and diagrams of forces", *Philosophical Magazine* 27, 250–261 (1864); Z. Cooperband, R. Ghrist, and J. Hansen, "A cosheaf theory of reciprocal figures: planar and higher genus graphic statics", preprint, [arXiv:2311.12946](https://arxiv.org/abs/2311.12946) (2023).
+
+**Computing with large worlds.**
+
+- R. Freivalds, "Probabilistic machines can use less running time", *Information Processing 77*, 839–842 (1977); "Fast probabilistic algorithms", *Lecture Notes in Computer Science* 74, 57–69 (1979), [doi:10.1007/3-540-09526-8\_5](https://doi.org/10.1007/3-540-09526-8_5).
+- M. F. Hutchinson, "A stochastic estimator of the trace of the influence matrix for Laplacian smoothing splines", *Communications in Statistics: Simulation and Computation* 18, 1059–1076 (1989), [doi:10.1080/03610918908812806](https://doi.org/10.1080/03610918908812806).
+- M. R. Hestenes and E. Stiefel, "Methods of conjugate gradients for solving linear systems", *Journal of Research of the National Bureau of Standards* 49, 409–436 (1952), [doi:10.6028/jres.049.044](https://doi.org/10.6028/jres.049.044).
+- R. P. Fedorenko, "A relaxation method for solving elliptic difference equations" (1961) and "The speed of convergence of one iterative process" (1964), *USSR Computational Mathematics and Mathematical Physics*; A. Brandt, "Multi-level adaptive solutions to boundary-value problems", *Mathematics of Computation* 31, 333–390 (1977), [doi:10.1090/S0025-5718-1977-0431719-X](https://doi.org/10.1090/S0025-5718-1977-0431719-X).
+- D. A. Spielman and S.-H. Teng, "Nearly-linear time algorithms for graph partitioning, graph sparsification, and solving linear systems", *Proceedings of the 36th ACM Symposium on Theory of Computing*, 81–90 (2004), [doi:10.1145/1007352.1007372](https://doi.org/10.1145/1007352.1007372); "Nearly linear time algorithms for preconditioning and solving symmetric, diagonally dominant linear systems", *SIAM Journal on Matrix Analysis and Applications* 35, 835–885 (2014), [doi:10.1137/090771430](https://doi.org/10.1137/090771430).
+- M. Ding, R. Kyng, M. Probst Gutenberg, and P. Zhang, "Hardness results for Laplacians of simplicial complexes via sparse-linear equation complete gadgets", *ICALP 2022*, [doi:10.4230/LIPIcs.ICALP.2022.53](https://doi.org/10.4230/LIPIcs.ICALP.2022.53).
+- R. M. Foster, "The average impedance of an electrical network", in *Contributions to Applied Mechanics* (Reissner Anniversary Volume), 333–340 (Edwards Brothers, 1949).
+- D. H. Wiedemann, "Solving sparse linear equations over finite fields", *IEEE Transactions on Information Theory* 32, 54–62 (1986), [doi:10.1109/TIT.1986.1057137](https://doi.org/10.1109/TIT.1986.1057137).
+- J.-G. Dumas, B. D. Saunders, and G. Villard, "On efficient sparse integer matrix Smith normal form computations", *Journal of Symbolic Computation* 32, 71–99 (2001), [doi:10.1006/jsco.2001.0451](https://doi.org/10.1006/jsco.2001.0451).
+- M. Yannakakis, "Computing the minimum fill-in is NP-complete", *SIAM Journal on Algebraic and Discrete Methods* 2, 77–79 (1981), [doi:10.1137/0602010](https://doi.org/10.1137/0602010).
+- S. Harker, K. Mischaikow, M. Mrozek, and V. Nanda, "Discrete Morse theoretic algorithms for computing homology of complexes and maps", *Foundations of Computational Mathematics* 14, 151–184 (2014), [doi:10.1007/s10208-013-9145-0](https://doi.org/10.1007/s10208-013-9145-0).
+- U. Bauer, "Ripser: efficient computation of Vietoris–Rips persistence barcodes", *Journal of Applied and Computational Topology* 5, 391–423 (2021), [doi:10.1007/s41468-021-00071-5](https://doi.org/10.1007/s41468-021-00071-5); S. Zhang, M. Xiao, and H. Wang, "GPU-accelerated computation of Vietoris–Rips persistence barcodes", *SoCG 2020*, [doi:10.4230/LIPIcs.SoCG.2020.70](https://doi.org/10.4230/LIPIcs.SoCG.2020.70).
+- R. E. Tarjan, "Efficiency of a good but not linear set union algorithm", *Journal of the ACM* 22, 215–225 (1975), [doi:10.1145/321879.321884](https://doi.org/10.1145/321879.321884).
+- F. G. Gustavson, "Two fast algorithms for sparse matrices: multiplication and permuted transposition", *ACM Transactions on Mathematical Software* 4, 250–269 (1978), [doi:10.1145/355791.355796](https://doi.org/10.1145/355791.355796).
+- N. Bell and M. Garland, "Implementing sparse matrix–vector multiplication on throughput-oriented processors", *SC09* (2009), [doi:10.1145/1654059.1654078](https://doi.org/10.1145/1654059.1654078); S. Williams, A. Waterman, and D. Patterson, "Roofline: an insightful visual performance model for multicore architectures", *Communications of the ACM* 52, 65–76 (2009), [doi:10.1145/1498765.1498785](https://doi.org/10.1145/1498765.1498785).
+- J. Dongarra, M. A. Heroux, and P. Luszczek, "High-performance conjugate-gradient benchmark: a new metric for ranking high-performance computing systems", *International Journal of High Performance Computing Applications* 30, 3–10 (2016), [doi:10.1177/1094342015593158](https://doi.org/10.1177/1094342015593158); the [TOP500](https://top500.org) and [HPCG](https://top500.org/lists/hpcg/2026/06/) lists of 2026.
+- NVIDIA, [H100 specifications](https://www.nvidia.com/en-us/data-center/h100/): 67 trillion single-precision operations and 3.35 trillion bytes each second.
+- R. E. Ladner and M. J. Fischer, "Parallel prefix computation", *Journal of the ACM* 27, 831–838 (1980), [doi:10.1145/322217.322232](https://doi.org/10.1145/322217.322232); W. D. Hillis and G. L. Steele Jr., "Data parallel algorithms", *Communications of the ACM* 29, 1170–1183 (1986), [doi:10.1145/7902.7903](https://doi.org/10.1145/7902.7903).
+- N. Metropolis, A. W. Rosenbluth, M. N. Rosenbluth, A. H. Teller, and E. Teller, "Equation of state calculations by fast computing machines", *Journal of Chemical Physics* 21, 1087–1092 (1953), [doi:10.1063/1.1699114](https://doi.org/10.1063/1.1699114); M. Creutz, "Monte Carlo study of quantized SU(2) gauge theory", *Physical Review D* 21, 2308–2315 (1980), [doi:10.1103/PhysRevD.21.2308](https://doi.org/10.1103/PhysRevD.21.2308).
+- M. A. Clark, R. Babich, K. Barros, R. C. Brower, and C. Rebbi, "Solving lattice QCD systems of equations using mixed precision solvers on GPUs", *Computer Physics Communications* 181, 1517–1528 (2010), [doi:10.1016/j.cpc.2010.05.002](https://doi.org/10.1016/j.cpc.2010.05.002).
+- C. Bodnar, F. Frasca, Y. G. Wang, N. Otter, G. Montúfar, P. Liò, and M. Bronstein, "Weisfeiler and Lehman go topological: message passing simplicial networks", *Proceedings of the 38th International Conference on Machine Learning*, 1026–1037 (2021), [arXiv:2103.03212](https://arxiv.org/abs/2103.03212).
+- R. Bellman, "On a routing problem", *Quarterly of Applied Mathematics* 16, 87–90 (1958), [doi:10.1090/qam/102435](https://doi.org/10.1090/qam/102435); L. R. Ford, "Network flow theory", RAND Corporation paper P-923 (1956).
+- The measurements in Chapter 18 were made for this book in December 2026 on an Apple M2 Ultra. They depend on the machine and vary a little from run to run; the counts of steps and entries do not depend on the machine.
+- V. Bargmann, "On unitary ray representations of continuous groups", *Annals of Mathematics* 59, 1–46 (1954), [doi:10.2307/1969831](https://doi.org/10.2307/1969831).
+- R. Arnowitt, S. Deser, and C. W. Misner, "Coordinate invariance and energy expressions in general relativity", *Physical Review* 122, 997–1006 (1961), [doi:10.1103/PhysRev.122.997](https://doi.org/10.1103/PhysRev.122.997).
+- A. Komar, "Covariant conservation laws in general relativity", *Physical Review* 113, 934–936 (1959), [doi:10.1103/PhysRev.113.934](https://doi.org/10.1103/PhysRev.113.934).
+- A. M. Vinogradov, "The C-spectral sequence, Lagrangian formalism, and conservation laws. II. The nonlinear theory", *Journal of Mathematical Analysis and Applications* 100, 41–129 (1984), [doi:10.1016/0022-247X(84)90072-6](https://doi.org/10.1016/0022-247X%2884%2990072-6).
+- R. L. Bryant and P. A. Griffiths, "Characteristic cohomology of differential systems. I. General theory", *Journal of the American Mathematical Society* 8, 507–596 (1995), [doi:10.1090/S0894-0347-1995-1311820-X](https://doi.org/10.1090/S0894-0347-1995-1311820-X).
+- G. Barnich, F. Brandt, and M. Henneaux, "Local BRST cohomology in the antifield formalism. I. General theorems", *Communications in Mathematical Physics* 174, 57–91 (1995), [doi:10.1007/BF02099464](https://doi.org/10.1007/BF02099464).
+- D. Gaiotto, A. Kapustin, N. Seiberg, and B. Willett, "Generalized global symmetries", *Journal of High Energy Physics* 2015 (2), 172 (2015), [doi:10.1007/JHEP02(2015)172](https://doi.org/10.1007/JHEP02%282015%29172).
+- Borexino Collaboration, "Test of electric charge conservation with Borexino", *Physical Review Letters* 115, 231802 (2015), [doi:10.1103/PhysRevLett.115.231802](https://doi.org/10.1103/PhysRevLett.115.231802).
+- S. L. Adler, "Axial-vector vertex in spinor electrodynamics", *Physical Review* 177, 2426–2438 (1969), [doi:10.1103/PhysRev.177.2426](https://doi.org/10.1103/PhysRev.177.2426); J. S. Bell and R. Jackiw, "A PCAC puzzle: π⁰ → γγ in the σ-model", *Il Nuovo Cimento A* 60, 47–61 (1969), [doi:10.1007/BF02823296](https://doi.org/10.1007/BF02823296).
+- Super-Kamiokande Collaboration, "Search for proton decay via p → e⁺π⁰ and p → μ⁺π⁰ with an enlarged fiducial volume in Super-Kamiokande I–IV", *Physical Review D* 102, 112011 (2020), [doi:10.1103/PhysRevD.102.112011](https://doi.org/10.1103/PhysRevD.102.112011); "Evidence for oscillation of atmospheric neutrinos", *Physical Review Letters* 81, 1562–1567 (1998), [doi:10.1103/PhysRevLett.81.1562](https://doi.org/10.1103/PhysRevLett.81.1562).
+- SNO Collaboration, "Direct evidence for neutrino flavor transformation from neutral-current interactions in the Sudbury Neutrino Observatory", *Physical Review Letters* 89, 011301 (2002), [doi:10.1103/PhysRevLett.89.011301](https://doi.org/10.1103/PhysRevLett.89.011301).
+- G. 't Hooft, "Symmetry breaking through Bell–Jackiw anomalies", *Physical Review Letters* 37, 8–11 (1976), [doi:10.1103/PhysRevLett.37.8](https://doi.org/10.1103/PhysRevLett.37.8); S. Weinberg, "Baryon- and lepton-nonconserving processes", *Physical Review Letters* 43, 1566–1570 (1979), [doi:10.1103/PhysRevLett.43.1566](https://doi.org/10.1103/PhysRevLett.43.1566).
+- G. C. Wick, A. S. Wightman, and E. P. Wigner, "The intrinsic parity of elementary particles", *Physical Review* 88, 101–105 (1952), [doi:10.1103/PhysRev.88.101](https://doi.org/10.1103/PhysRev.88.101).
+- O. Schulte, "The co-discovery of conservation laws and particle families", *Studies in History and Philosophy of Modern Physics* 39, 288–314 (2008), [doi:10.1016/j.shpsb.2007.11.003](https://doi.org/10.1016/j.shpsb.2007.11.003).
+- T. D. Lee and C. N. Yang, "Question of parity conservation in weak interactions", *Physical Review* 104, 254–258 (1956), [doi:10.1103/PhysRev.104.254](https://doi.org/10.1103/PhysRev.104.254); C. S. Wu and collaborators, "Experimental test of parity conservation in beta decay", *Physical Review* 105, 1413–1415 (1957), [doi:10.1103/PhysRev.105.1413](https://doi.org/10.1103/PhysRev.105.1413).
+- J. H. Christenson, J. W. Cronin, V. L. Fitch, and R. Turlay, "Evidence for the 2π decay of the K₂⁰ meson", *Physical Review Letters* 13, 138–140 (1964), [doi:10.1103/PhysRevLett.13.138](https://doi.org/10.1103/PhysRevLett.13.138); G. Lüders, "Proof of the TCP theorem", *Annals of Physics* 2, 1–15 (1957), [doi:10.1016/0003-4916(57)90032-5](https://doi.org/10.1016/0003-4916%2857%2990032-5).
+- B. S. Deaver and W. M. Fairbank, "Experimental evidence for quantized flux in superconducting cylinders", *Physical Review Letters* 7, 43–46 (1961), [doi:10.1103/PhysRevLett.7.43](https://doi.org/10.1103/PhysRevLett.7.43); R. Doll and M. Näbauer, "Experimental proof of magnetic flux quantization in a superconducting ring", *Physical Review Letters* 7, 51–52 (1961), [doi:10.1103/PhysRevLett.7.51](https://doi.org/10.1103/PhysRevLett.7.51).
+- F. C. Frank, "Crystal dislocations: elementary concepts and definitions", *Philosophical Magazine* 42, 809–819 (1951), [doi:10.1080/14786445108561310](https://doi.org/10.1080/14786445108561310).
+- T. H. R. Skyrme, "A unified field theory of mesons and baryons", *Nuclear Physics* 31, 556–569 (1962), [doi:10.1016/0029-5582(62)90775-7](https://doi.org/10.1016/0029-5582%2862%2990775-7).
+- H. Helmholtz, "Über Integrale der hydrodynamischen Gleichungen, welche den Wirbelbewegungen entsprechen", *Journal für die reine und angewandte Mathematik* 55, 25–55 (1858), [doi:10.1515/crll.1858.55.25](https://doi.org/10.1515/crll.1858.55.25); W. Thomson (Lord Kelvin), "On vortex motion", *Transactions of the Royal Society of Edinburgh* 25, 217–260 (1869), [doi:10.1017/S0080456800028179](https://doi.org/10.1017/S0080456800028179).
+- H. Ertel, "Ein neuer hydrodynamischer Erhaltungssatz", *Die Naturwissenschaften* 30, 543–544 (1942), [doi:10.1007/BF01475602](https://doi.org/10.1007/BF01475602); P. H. Haynes and M. E. McIntyre, "On the evolution of vorticity and potential vorticity in the presence of diabatic heating and frictional or other forces", *Journal of the Atmospheric Sciences* 44, 828–841 (1987), [doi:10.1175/1520-0469(1987)044\<0828:OTEOVA\>2.0.CO;2](https://doi.org/10.1175/1520-0469%281987%29044%3C0828:OTEOVA%3E2.0.CO;2).
+- R. Salmon, "Hamiltonian fluid mechanics", *Annual Review of Fluid Mechanics* 20, 225–256 (1988), [doi:10.1146/annurev.fl.20.010188.001301](https://doi.org/10.1146/annurev.fl.20.010188.001301); N. Padhye and P. J. Morrison, "Fluid element relabeling symmetry", *Physics Letters A* 219, 287–292 (1996), [doi:10.1016/0375-9601(96)00472-0](https://doi.org/10.1016/0375-9601%2896%2900472-0); M. Charron and A. Zadra, "Hidden symmetries, trivial conservation laws and Casimir invariants in geophysical fluid dynamics", *Journal of Physics Communications* 2, 115018 (2018), [doi:10.1088/2399-6528/aaeee6](https://doi.org/10.1088/2399-6528/aaeee6).
+- H. K. Moffatt, "The degree of knottedness of tangled vortex lines", *Journal of Fluid Mechanics* 35, 117–129 (1969), [doi:10.1017/S0022112069000991](https://doi.org/10.1017/S0022112069000991); H. Alfvén, "Existence of electromagnetic-hydrodynamic waves", *Nature* 150, 405–406 (1942), [doi:10.1038/150405d0](https://doi.org/10.1038/150405d0); L. Woltjer, "A theorem on force-free magnetic fields", *Proceedings of the National Academy of Sciences* 44, 489–491 (1958), [doi:10.1073/pnas.44.6.489](https://doi.org/10.1073/pnas.44.6.489).
+- V. Fock, "Zur Theorie des Wasserstoffatoms", *Zeitschrift für Physik* 98, 145–154 (1935), [doi:10.1007/BF01336904](https://doi.org/10.1007/BF01336904).
+- B. Carter, "Global structure of the Kerr family of gravitational fields", *Physical Review* 174, 1559–1571 (1968), [doi:10.1103/PhysRev.174.1559](https://doi.org/10.1103/PhysRev.174.1559); M. Walker and R. Penrose, "On quadratic first integrals of the geodesic equations for type {22} spacetimes", *Communications in Mathematical Physics* 18, 265–274 (1970), [doi:10.1007/BF01649445](https://doi.org/10.1007/BF01649445).
+- R. M. Miura, C. S. Gardner, and M. D. Kruskal, "Korteweg–de Vries equation and generalizations. II. Existence of conservation laws and constants of motion", *Journal of Mathematical Physics* 9, 1204–1209 (1968), [doi:10.1063/1.1664701](https://doi.org/10.1063/1.1664701); P. D. Lax, "Integrals of nonlinear equations of evolution and solitary waves", *Communications on Pure and Applied Mathematics* 21, 467–490 (1968), [doi:10.1002/cpa.3160210503](https://doi.org/10.1002/cpa.3160210503); M. J. Ablowitz, D. J. Kaup, A. C. Newell, and H. Segur, "The inverse scattering transform: Fourier analysis for nonlinear problems", *Studies in Applied Mathematics* 53, 249–315 (1974), [doi:10.1002/sapm1974534249](https://doi.org/10.1002/sapm1974534249).
+- B. D. H. Tellegen, "A general network theorem, with applications", *Philips Research Reports* 7, 259–269 (1952); see [Tellegen's theorem](https://en.wikipedia.org/wiki/Tellegen%27s_theorem).

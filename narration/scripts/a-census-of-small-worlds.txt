@@ -1,0 +1,34 @@
+A census of small worlds.
+
+How many worlds are there with a few cells?
+
+To count, fix the conventions.
+The empty cell is listed first.
+Entries of {D} are minus 1, 0, or 1.
+The world is ordered.
+Two worlds count as one when a renaming turns one into the other.
+Reversing a vertex turns it into an antivertex, so at this level the two are the same.
+
+How to compute it.
+Count the way attaching builds.
+Every ordered world of {N} cells comes from one of {N} minus 1 cells by attaching one top cell along a cycle.
+So list, for each world of {N} minus 1 cells, every cycle with entries minus 1, 0, 1 that can be attached, attach it, and keep one world of each kind under renaming.
+
+A small world that shows it.
+With one cell there is one world: the empty cell alone.
+With two cells there are two: the empty cell with a vertex, and the empty cell with a cell whose boundary is zero.
+With three cells there are five.
+With four there are sixteen. Figure 10 draws all of them.
+
+Figure 10. Every world of up to four cells, up to renaming: 1, 2, 5, and 16 of them.
+
+Three properties sort the worlds.
+A world is graded by computed depth when every boundary lies exactly one depth down, with the depth read from the cells and not given.
+A world is proper when every cell other than the empty cell has a nonzero boundary; a cell whose boundary is zero behaves like a second empty cell.
+A world has torsion, as in Chapter 4, when some cycle is not a boundary although a multiple of it is.
+Graded worlds have an established name: with the empty cell left out, a graded world is a Lefschetz complex, introduced by Solomon Lefschetz in 1942.
+
+These counts are a direct enumeration that any reader can repeat with the recipe above.
+As far as this book can tell they are not in the published tables of integer sequences, so they are offered as an exercise, not as a result.
+
+In standard terms: isomorphism classes of based, ordered, augmented chain complexes with entries in minus 1, 0, 1.

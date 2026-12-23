@@ -1,0 +1,15 @@
+Only for orientable worlds, over the whole numbers.
+
+The construction of the dual's blocks used one fact: that the faces could be oriented coherently, so that each edge's two faces carry it with opposite signs.
+On a non-orientable surface that fails.
+
+A small world that shows it.
+On the Klein bottle and the projective plane, some edge is carried by its two faces with the same sign, no matter how the faces are oriented.
+Then the row of {D} two for that edge has two entries of the same sign, and its transpose is not the boundary of an edge.
+And there is no solid cell to add: the sum of the faces, with any signs, has nonzero boundary.
+
+Modulo 2, signs disappear, and the construction works again.
+So for every closed surface, orientable or not, beta sub {k} equals beta two minus {k} when holes are counted modulo 2.
+The projective plane, counted the ordinary way modulo 2: one hole in depth 1, one in depth 2, and its single piece in depth 0 matched with the top.
+
+In standard terms: Poincare duality holds with the integers modulo two coefficients for every closed manifold, and with the integers coefficients only for orientable ones.

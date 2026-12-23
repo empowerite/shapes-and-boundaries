@@ -1,0 +1,19 @@
+Why the empty cell matters for counting.
+
+Including the empty cell changes the count in exactly two depths, and both changes make the bookkeeping cleaner.
+
+Depth 0.
+Without the empty cell, every vertex is a cycle, and a world with one piece has beta zero equals 1.
+With it, a single vertex has boundary the empty cell and is not a cycle; only balanced sums of vertices are.
+So a world with one piece has beta zero equals 0, and a world with {n} pieces has beta zero equals {n} minus 1.
+A single vertex has no holes at all, as a vertex should.
+
+Depth minus 1.
+The empty cell itself is a cycle, since its boundary is 0.
+It is a boundary as soon as the world has a vertex.
+So {H} sub minus one has one hole only in the world with nothing in it but the empty cell.
+That world, the empty world, is the one world whose holes count "there is nothing here".
+
+The Euler count follows suit: every world that can be shrunk to a point, the filled simplices among them, has alternating count 0 instead of 1.
+
+In standard terms: the augmented complex computes reduced homology, which is the homology of a space relative to a point, and is zero for contractible spaces.

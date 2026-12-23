@@ -1,0 +1,5 @@
+Live figure: a disc of pendulum states.
+
+A disc of 3000 starting states, each carried forward by the leapfrog step, which preserves area exactly.
+Play it, or step it half a time unit at a time, and watch the disc shear into a spiral while the area it encloses stays the same and its perimeter grows.
+Press Try it to start.

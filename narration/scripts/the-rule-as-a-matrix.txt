@@ -1,0 +1,39 @@
+The rule as a matrix.
+
+Applying partial to a chain is multiplying its column of coefficients by {D}.
+So applying it twice is multiplying by {D} squared, and the rule that the boundary of every boundary is zero becomes one equation:
+
+{D} squared equals 0.
+
+Why. A chain with coefficient vector {a} has boundary {D} {a}, and the boundary of that is {D} of {D} {a} equals {D} squared {a}.
+That is zero for every chain exactly when D squared equals zero.
+This proof has been checked by machine: boundary of boundary in Chapter 20.
+
+A small world that shows it.
+Entry {i}, {j} of {D} squared is the coefficient of cell {i} in the boundary of the boundary of cell {j}.
+For the filled triangle, column {f} zero-one-two of {D} squared is {D} applied to the loop {e} zero-one plus {e} one-two minus {e} zero-two.
+At {v} zero: minus 1 minus 0 plus 1 equals 0.
+At {v} one: 1 minus 1 minus 0 equals 0.
+At {v} two: 0 plus 1 minus 1 equals 0.
+Column {e} zero-one of {D} squared has, in the row of the empty cell, minus 1 plus 1 equals 0.
+Every entry is zero, and a computer confirms it for the whole matrix.
+
+How to compute it.
+Multiply {D} by itself and check that every entry is zero.
+For a world of {N} cells that is at most {N} cubed multiplications, and in practice far fewer, since most entries of {D} are zero.
+
+At scale.
+There is a quicker test, and it needs no product of matrices.
+Pick a random whole number for each cell, write them as a column {x}, and take the boundary twice: {D} of {D} {x}.
+If the rule holds, the answer is zero.
+If it fails anywhere, the answer can still be zero, but only by luck: with numbers drawn from a million values, the chance is at most one in a million.
+In the filled triangle, change the last sign of the face's boundary, and take {x} equals 5, 2, 7, 1, 8, 3, 4, 6.
+Then {D} of {D} {x} is minus 12 at {v} zero and plus 12 at {v} two, and the mistake is caught.
+Rūsiņš Freivalds introduced checks of this kind in 1977.
+On a desktop computer, it checked the hundred million edges and faces of the world in Chapter 18 in six hundredths of a second.
+
+The rule is a real restriction.
+Most ways of filling a table with small whole numbers fail it.
+Those tables are not worlds.
+
+In standard terms: the boundary squared is zero is the defining property of a chain complex.

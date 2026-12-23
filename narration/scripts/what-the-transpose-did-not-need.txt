@@ -1,0 +1,20 @@
+What the transpose did not need.
+
+Everything in this chapter used only the matrix {D}.
+
+- The pairing sums products of a value and a chain, cell by cell.
+- The coboundary is the transpose of {D}, acting on values.
+- Stokes' theorem is the definition of the transpose.
+- Closed and exact values, and cohomology, are read from {D} transpose.
+- The voltage law is orthogonality to cycles.
+
+None of it used lengths, angles, areas, or volumes.
+That is why these results are topological: they survive any stretching of a shape that keeps its cells.
+
+What does need more is converting a value into a chain.
+A voltage is a value; a current is a chain.
+Turning one into the other is Ohm's law, and it needs a conductance on each wire.
+In general, converting values into chains needs a size for each cell.
+Chapter 12 shows that every Laplacian, every vibration, and every wave rests on that choice.
+
+In standard terms: the exterior derivative and Stokes' theorem are metric-free; the Hodge star is not.

@@ -1,0 +1,24 @@
+A world joined to itself.
+
+When {Y} is {X} itself, so that each cell is swept to its image in the same world, the construction changes the world.
+
+A small world that shows it.
+Take the circle with one vertex {v} zero and one edge {e} zero-zero, with the boundary of {e} zero-zero equals 0.
+Its edge is a hole.
+
+First let Phi be the identity.
+The new cells are an edge {H} {v} zero, with boundary {v} zero minus {v} zero minus {H} the empty cell equals 0, and a face {H} {e} zero-zero, with boundary {e} zero-zero minus {e} zero-zero minus {H} of the boundary of {e} zero-zero equals 0.
+The world now has one vertex, two edges with zero boundary, and one face with zero boundary: the smallest torus, as Chapter 10 builds it.
+Reading it as a torus, with edges and a face, needs those dimensions given as data, as a cell complex has them; by computed depth all three new cells would sit at depth 0. The holes, counted with no depth, are the same either way.
+
+Now let Phi be the reflection, Phi {e} zero-zero equals minus {e} zero-zero.
+The new edge {H} {v} zero is as before, but the face now has boundary Phi {e} zero-zero minus {e} zero-zero equals minus 2 {e} zero-zero.
+That is the smallest Klein bottle of Chapter 10.
+In it, twice the loop {e} zero-zero bounds, a relation the circle never had.
+
+The reflection is not homotopic to the identity on the circle: it reverses the circle's hole, sending {e} zero-zero to minus {e} zero-zero.
+Joined to itself by the reflection, the circle becomes a new world in which {e} zero-zero and minus {e} zero-zero are homologous, and that new world is a Klein bottle.
+
+Figure 6. The circle has one vertex and one loop {e} zero-zero.
+
+In standard terms: a world joined to itself by Phi is the mapping torus of Phi.

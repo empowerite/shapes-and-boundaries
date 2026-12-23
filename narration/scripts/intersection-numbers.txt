@@ -1,0 +1,27 @@
+Intersection numbers.
+
+Duality gives a way to count how two holes cross.
+
+What it means.
+On a closed oriented surface, two loops in general position cross at isolated points.
+Count the crossings with signs: plus 1 where the second crosses the first from right to left, minus 1 the other way.
+The total is the intersection number, and it depends only on the holes the two loops stand for, not on the loops themselves.
+
+In this book's terms, the count is a pairing.
+A loop drawn on the dual world is a cycle of dual edges, and by the transposes in reverse, a cycle of the dual world is a closed value on the original world: the value that records which edges it crosses, with signs.
+The intersection number of a loop {z} of the original with a loop {w} of the dual is the pairing the pairing of {w} with {z} of Chapter 9.
+
+A small world that shows it.
+The square torus has edges {e} zero-zero and {e} prime zero-zero.
+Its dual world has one vertex at the center of the face and two dual edges: {e} zero-zero star, which crosses {e} zero-zero, and {e} prime zero-zero star, which crosses {e} prime zero-zero.
+As a value on the original, {e} zero-zero star is 1 on {e} zero-zero and 0 on {e} prime zero-zero.
+So {e} zero-zero and {e} zero-zero star cross once, the pairing of {e} zero-zero star with {e} zero-zero equals 1, and {e} prime zero-zero and {e} zero-zero star do not cross, the pairing of {e} zero-zero star with {e} prime zero-zero equals 0.
+Drawn on the torus, {e} zero-zero star runs around the same way as {e} prime zero-zero, so the two loops {e} zero-zero and {e} prime zero-zero of the torus meet once: the familiar picture of a meridian and a longitude crossing at one point.
+
+How to compute it.
+Write the dual loop as a value on the original edges, and pair it with the original loop.
+For two loops on the original world, first move one of them to the dual world; Poincare duality says this can always be done, up to homology.
+
+Figure 15. The square torus with its edges {e} zero-zero and {e} prime zero-zero (solid) and its dual world, one vertex at the center and dual edges {e} zero-zero star and {e} prime zero-zero star (dashed).
+
+In standard terms: the intersection pairing {H} sub {k} of {M} by {H} sub {n} minus {k} of {M} to the integers of a closed oriented {n}-manifold (Poincare; Solomon Lefschetz, 1926), equal to the cup product pairing through Poincare duality.

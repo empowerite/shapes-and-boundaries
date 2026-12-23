@@ -1,0 +1,20 @@
+Markets.
+
+No arbitrage is the voltage law of Chapter 9.
+
+Chapter 2 put the logarithm of each exchange rate on the edge between two currencies, and asked that every loop add to zero.
+By the converse of the voltage law, that happens exactly when each number is the difference of a single log price on each currency: a gradient.
+A triangular arbitrage is a nonzero sum around a loop of three currencies.
+
+Kirill Ilinski and Pia Malaney developed this into gauge theories of markets in the 1990s, in which exchange rates and interest rates form a connection and arbitrage is its curvature.
+
+How to compute it.
+Choose one currency, and follow a spanning tree of quoted rates to price every other one.
+Then compare every rate that was not used.
+If all agree, there is no arbitrage.
+If some do not, a profitable loop is one whose rates multiply to more than 1.
+Give each edge the length minus log of rate, and that is a loop of negative length, which the shortest-path method of Richard Bellman and Lester Ford finds.
+Suppose one {A} buys 0.9 times {B}, one {B} buys 0.8 times {C}, and one {A} buys 0.75 times {C}, with every trade possible both ways.
+Buying {C} through {B} gives 0.72, which is too little, so go the other way around: 0.75 divided {b} {y} 0.72 equals 1.042, a gain of 4.2 percent.
+
+In standard terms: no arbitrage as exactness of a 1-cochain on the exchange graph.

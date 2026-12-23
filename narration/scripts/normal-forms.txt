@@ -1,0 +1,21 @@
+Normal forms.
+
+Every closed surface can be glued from one polygon whose word takes one of three standard shapes.
+
+A table on the page.
+surface, sphere; normal form of the word, {a} {a} inverse.
+surface, orientable, genus {g}; normal form of the word, {a} one {b} one {a} one inverse {b} one inverse and so on {a} sub {g} {b} sub {g} {a} sub {g} inverse {b} sub {g} inverse.
+surface, non-orientable, {k} crosscaps; normal form of the word, {c} one {c} one times {c} two {c} two and so on {c} sub {k} {c} sub {k}.
+
+The torus is {a} {b} {a} inverse {b} inverse, the two-holed torus is an octagon, the projective plane is {c} {c}, and the Klein bottle is {c} one {c} one {c} two {c} two.
+
+What it means.
+Any gluing word can be brought to one of these by cutting the polygon along a diagonal and regluing the pieces along a side.
+Each step changes the cells and keeps the surface.
+The steps are the moves of the classification proof.
+
+How to compute it.
+The normal form can be read off the counts without doing the cutting: orientability chooses the shape, and chi gives {g} or {k}.
+For the Klein bottle word {a} {b} {a} inverse {b}: it is not orientable, since {b} appears twice with the same sign, and chi equals 0, so {k} equals 2, and its normal form is {c} one {c} one {c} two {c} two.
+
+In standard terms: the canonical polygonal presentations of closed surfaces.

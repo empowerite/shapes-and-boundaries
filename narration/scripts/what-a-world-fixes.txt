@@ -1,0 +1,28 @@
+What a world fixes.
+
+Same matrix, different shape leads to a rule, and the rule needs one qualification.
+
+Holes do not fix a shape.
+The torus and the wedge of two circles and a sphere have the same holes.
+So do {C} {P} two and {S} squared wedge {S} to the 4.
+Even holes and loops together do not.
+The lens spaces {L} of 5, 1 and {L} of 5, 2 of Chapter 11 have the same holes and the same fundamental group, of order 5, and they are different shapes: James Alexander showed in 1919 that no continuous deformation turns one into the other.
+Kurt Reidemeister invented his torsion in 1935 to tell them apart by counting, from the cells and the way they are glued, and Chapter 12 meets it again through determinants of Laplacians.
+
+A regular world's matrix does.
+A world is regular when every cell is attached along a sphere without folding it, as every simplex is.
+For a regular world, the pattern of nonzero entries of {D}, which cell lies in the boundary of which, determines the shape up to stretching.
+That is a theorem about regular CW complexes, going back to the work of Albert Lundell and Stephen Weingram (1969) and set out by Anders Björner (1984): such a complex is the order complex of its face poset, up to homeomorphism.
+So the 7-vertex torus's matrix fixes everything about its shape: its loops, its products, and its fundamental group.
+
+A small world's matrix need not.
+The square forms of Chapter 10 are not regular: the torus's face is glued along its four sides onto two edges.
+Their matrices count how many times each cell wraps each other cell, and forget the rest of the gluing.
+That is why the square torus and the wedge share a matrix.
+
+So the rule is: holes are a summary of shape; a regular world's matrix is not a summary but a full description; a small world's matrix can lose the gluing.
+To recover a shape from a small world, more must be given: how the cells are glued, which the products of values reflect; sizes on cells, which give the metric; and, for physics, connections, which the next chapter adds.
+
+The continuum has the same gap, filled the same way: a manifold is more than its homology, and a smooth manifold is more than a topological one.
+
+The extra gluing data is the subject of homotopy theory.

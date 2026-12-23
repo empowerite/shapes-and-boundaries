@@ -1,0 +1,19 @@
+Kirchhoff complete.
+
+Both of Kirchhoff's laws now have their matrix forms.
+
+A table on the page.
+law, current; statement, at every junction, current in equals current out; matrix form, {D} one {J} plus {s} equals 0, with {s} the current fed in from outside; what it uses, the boundary {D} one, acting on the chain {J}.
+law, voltage; statement, around every loop, differences add to zero; matrix form, {V} equals {D} one transpose phi for a potential phi; what it uses, the coboundary {D} one transpose, acting on the value phi.
+
+The current law is the boundary acting on a chain.
+The voltage law is the coboundary acting on a value.
+They are transposes of one matrix.
+
+To solve a circuit, one more law is needed: Ohm's law, which says how much current each voltage drives.
+That law turns a value into a chain, and it needs a conductance on each wire.
+Chapter 12 completes the circuit.
+
+Gustav Kirchhoff also showed, in 1847, that the solution can be written as a sum over the spanning trees of the circuit: the sets of wires that reach every junction and close no loop.
+
+In standard terms: a circuit is a one-dimensional chain complex with a metric; the current and voltage laws are its two halves.

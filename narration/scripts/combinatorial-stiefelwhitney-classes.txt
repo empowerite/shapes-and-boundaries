@@ -1,0 +1,31 @@
+Combinatorial Stiefel Whitney classes.
+
+{w} one and {w} two can be computed from a triangulation, by counting.
+
+What it means.
+Eduard Stiefel (1935) and Hassler Whitney (1935 to 40) defined these classes, and Whitney announced in 1940 that they can be read from a triangulation.
+Jeff Cheeger gave the first proof in 1969, and Stephen Halperin and Domingo Toledo made the recipe explicit in 1972: subdivide the triangulation once, barycentrically, and sum all the {k}-simplices of the subdivision modulo 2.
+The sum is a cycle modulo 2, and its class is the Stiefel Whitney class.
+
+So {w} one and {w} two are, like the holes, things a world can compute from its own matrix, modulo 2, provided the world is a triangulated manifold.
+
+A small world that shows it.
+For a closed surface, the formula for {w} two is a count of vertices.
+Subdivide once, putting a new vertex at the center of every vertex, edge, and face; the subdivision has {V} plus {E} plus {F} vertices.
+Their sum modulo 2 is the cycle, and its class is {w} two evaluated on the surface: {V} plus {E} plus {F} modulo 2, which is {V} minus {E} plus {F} equals chi modulo 2.
+For every orientable surface chi equals 2 minus 2 g is even, so {w} two equals 0, as the section on spin structures said.
+For the projective plane chi equals 1, so {w} two is not 0.
+
+What counting gives and what it does not.
+A world can tell, by counting, whether spinors are possible on it, and how many ways there are to define them.
+A spin structure itself is also discrete data, a choice modulo 2, and it has combinatorial descriptions: on a surface, as a Kasteleyn orientation of the edges of a graph drawn on it (David Cimasoni and Nicolai Reshetikhin, 2007), and in any dimension, in terms of a triangulation (Ryan Budney, 2018).
+What a world does not give is the spinors themselves.
+A spin structure acts on nothing; the group Spin {n}, or {S} {L} two {C} in Lorentzian signature, acts on the space of spinors, a Clifford module on which the gammas act, and spinor fields are sections of the bundle built from the spin structure and that space.
+Chapter 14 already lets values be vectors carried by a group on the edges: with values in the complex numbers to the 4 and elements of Spin four on the edges, that is Wilson's lattice fermions.
+So in this book's own terms, the gap is three assumptions: group, with Spin {n} or {S} {L} two {C}; sizes, since the relation gamma mu gamma nu plus gamma nu gamma mu equals 2 eta to the mu nu is the metric; and a chosen spin structure, which the world itself can carry.
+Kahler's forms come closest, and Where it fails showed where they fall short.
+So a world can carry the choice that spinors need, but not the spinors; supplying them is the gap this chapter names and leaves open.
+
+In standard terms: combinatorial formulas for Stiefel Whitney homology classes of triangulated manifolds.
+
+Each section here reads a piece of physics as a statement about a matrix, using only what Parts II to IV built.

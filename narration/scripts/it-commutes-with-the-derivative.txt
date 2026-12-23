@@ -1,0 +1,22 @@
+It commutes with the derivative.
+
+The de Rham map turns the derivative into the coboundary exactly:
+
+{R} of {d} omega equals {D} transpose of {R} omega.
+
+Why.
+Evaluate both sides on a cell sigma.
+The left side is the integral over sigma of {d} omega.
+The right side is the pairing of {R} omega with the boundary of sigma equals the integral over the boundary of sigma of omega.
+They are equal by Stokes' theorem.
+
+What it means.
+The derivative is not approximated by the coboundary.
+For every form and every world cut from the shape, the two agree exactly once the form is integrated over cells.
+A closed form goes to a closed value; an exact form goes to an exact value.
+
+A small world that shows it.
+The form {d} theta over 2 pi on the circle is closed but not exact: there is no single-valued angle function.
+Its image one third, one third, minus one third is closed, since the hollow triangle has no faces, and not exact, since it pairs to 1 with the loop.
+
+In standard terms: {R} is a cochain map, {R} {d} equals {D} transpose {R}.

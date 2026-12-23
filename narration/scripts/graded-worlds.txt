@@ -1,0 +1,35 @@
+Graded worlds.
+
+A grading is a degree for each cell, a whole number, with the empty cell at minus 1, such that {D} lowers it by exactly one: every cell's boundary lies in the cells one degree down.
+A world is graded when it comes with one.
+Then {D} has the block form of the last section, and nothing else.
+
+A grading is data, not something read off {D}.
+Depth is the default choice, and it is a grading whenever every boundary lies exactly one depth down.
+But that test says nothing about a cell with boundary zero, which may sit in any degree; so the smallest torus is graded by depth, with every cell but the empty cell at depth 0, and that grading gives the wrong counts.
+Its given dimensions are another grading, the right one.
+A world may be graded in several ways, or in none.
+
+A grading describes the cells, not the holes.
+By Chapter 4, every world becomes, after a change of cells that whole numbers can undo, a sum of singles and pairs.
+A single can be put in any degree, and a pair in any two adjacent degrees.
+So after such a change every world can be given an order, a parity, and a grading; none of the three is an invariant of the holes.
+What they record is how the chosen cells sit, and what they cost is that the change of cells must keep them.
+
+In a graded world the rule D squared equals zero becomes a statement about consecutive blocks:
+
+{D} zero {D} one equals 0, {D} one {D} two equals 0, {D} two {D} three equals 0, and so on.
+
+{D} zero {D} one equals 0 says that every edge has as many ends counted plus as counted minus.
+{D} one {D} two equals 0 says that every face's boundary is a closed loop.
+Each further product says the same one level up.
+
+A small world that shows it.
+For the filled triangle, {D} zero {D} one adds the rows of {D} one: minus 1 plus 1 plus 0, 0 minus 1 plus 1, minus 1 plus 0 plus 1, equals 0, 0, 0.
+And {D} one {D} two is {D} one applied to the loop: minus 1 plus 0 plus 1, 1 minus 1 plus 0, 0 plus 1 minus 1, equals 0, 0, 0.
+
+How to compute it.
+Multiply each block by the next and check for zeros.
+For large worlds this is far cheaper than squaring all of {D}, since each block is small.
+
+In standard terms: a graded world is a chain complex and so on to {C} two to {C} one to {C} zero to {C} sub minus one to 0, with {C} sub minus one spanned by the empty cell.

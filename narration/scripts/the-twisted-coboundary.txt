@@ -1,0 +1,37 @@
+The twisted coboundary.
+
+The coboundary of Chapter 9 compares values at an edge's two ends by subtracting.
+With a connection, carry first, then subtract.
+
+nabla psi {e} equals {U} sub {e} psi of {t} minus psi of {s}.
+
+That is the covariant difference: the twisted coboundary on vertices.
+In matrix terms, it is {D} one transpose with each plus 1 replaced by the edge's group element.
+
+On a face, sum the values on its edges, each carried to a common corner first.
+For the face {f} zero-one-two, with {v} zero as the corner,
+
+nabla omega {f} zero-one-two equals omega of {e} zero-one plus {U} zero-one omega of {e} one-two minus omega of {e} zero-two.
+
+The same rule works for a cell of any depth.
+Give each simplex its first corner as its base: {v} zero for {v} zero {v} one and so on {v} sub {k}.
+A value on a simplex lives at its base.
+The twisted coboundary of a value omega on {k}-simplices is, on a {k} plus 1-simplex sigma,
+
+nabla omega sigma equals the sum over {i} equals 0 of to the {k} plus 1 minus 1 to the {i} {T} sub {i} omega of {v} zero and so on {v} sub {i} left out and so on {v} sub {k} plus one.
+
+where {T} sub {i} carries a value from the face's base to sigma's base.
+Every face except the first has base {v} zero, so {T} sub {i} equals 1 for {i} is at least 1; the first face, which leaves out {v} zero, has base {v} one, and {T} zero equals {U} zero-one.
+For a vertex, {k} equals minus 1 is not used; on vertices the rule is the covariant difference above.
+On the face {f} zero-one-two the general rule gives back the formula above.
+
+What it means.
+The twisted coboundary changes the same way as the values under a gauge change: nabla psi {e} becomes {g} sub {s} of nabla psi {e}.
+Comparisons made with it do not depend on the frames.
+
+How to compute it.
+The same loop over the edges as for the plain coboundary, with one multiplication added: {U} sub {e} psi of {t} minus psi of {s}.
+In lattice computations of the strong force, each {U} sub {e} is a 3 by 3 matrix of complex numbers, and most of the running time goes into an operation of this kind, repeated on every edge of a four-dimensional grid.
+Michael Clark and coauthors moved it to graphics processors in 2010.
+
+In standard terms: the covariant derivative nabla equals {d} plus {A} of a connection, in its lattice form.

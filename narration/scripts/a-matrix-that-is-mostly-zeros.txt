@@ -1,0 +1,48 @@
+A matrix that is mostly zeros.
+
+The worlds in this book fit on a page.
+The ones used in practice have millions of cells, and their boundaries are no longer than before.
+
+A world to measure.
+Cut a cube into 128 by 128 by 128 small cubes, and join each side to the side opposite.
+That is a torus of dimension 3.
+It has 2,097,152 vertices, three times as many edges, three times as many faces, and 2,097,152 solids; with the empty cell, it has 16,777,217 cells.
+Its table {D} has about 281 trillion entries.
+Of those, 52,428,800 are not zero: about three for each cell.
+
+How to store it.
+Keep only those.
+For each cell, list the cells in its boundary, with their signs, and put all the lists end to end.
+A second list says where each cell's part begins.
+For the filled triangle, number the cells from 0 to 7 in the order the empty cell, {v} zero, {v} one, {v} two, {e} zero-one, {e} one-two, {e} zero-two, {f} zero-one-two:
+
+A table on the page.
+cell, 0, the empty cell; begins at, 0; its boundary, nothing.
+cell, 1, 2, 3, the vertices; begins at, 0, 1, 2; its boundary, plus 0 each.
+cell, 4, the edge {e} zero-one; begins at, 3; its boundary, plus 2, minus 1.
+cell, 5, the edge {e} one-two; begins at, 5; its boundary, plus 3, minus 2.
+cell, 6, the edge {e} zero-two; begins at, 7; its boundary, plus 3, minus 1.
+cell, 7, the face; begins at, 9; its boundary, plus 4, plus 5, minus 6.
+
+That is 12 entries in place of 64.
+For the large torus, at four bytes for each entry, the lists take 210 million bytes, which fits in a phone.
+The full table, at a single byte for each entry, would take 281 trillion.
+
+Figure 26. A torus of 5 by 5 squares, 101 cells.
+
+Keep the rows as well.
+A column looks down, to a cell's boundary, and a row looks up, to the cells it helps bound.
+A machine that has only the columns must search all of them to find what lies above a cell.
+So most programs store the lists twice, once by columns and once by rows, and never convert between them.
+Those are {D} and {D} transpose, or a world and its dual.
+
+Names cost time.
+By Chapter 7, renaming the cells changes nothing about a world.
+It changes a great deal for a machine.
+On the torus with 256 cubes to a side, one pass of the Laplacian over its 50 million edges took 0.18 seconds on one processor core with the cells listed in order, and 2.5 seconds after they were renamed at random: 14 times as long, for the same answer.
+A processor does not fetch one number from memory.
+It fetches a block of neighbors, and keeps the blocks it used last.
+When cells that touch in the shape are also close together in the list, the next number is usually there already.
+So the best order for the cells follows the shape, and a good way to find one is to walk outward from a cell, neighbor by neighbor.
+
+In standard terms: compressed sparse columns and compressed sparse rows; Fred Gustavson (1978) gave the fast algorithm that turns one into the other.

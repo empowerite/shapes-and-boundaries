@@ -1,0 +1,40 @@
+Signs are orientation.
+
+Each minus sign above records a direction.
+
+An edge has two directions: from {v} zero to {v} one, or from {v} one to {v} zero.
+Choosing one is choosing an orientation.
+The edge with the other orientation is the same edge with a minus sign: running {e} zero-one backward is minus {e} zero-one, with boundary {v} zero minus {v} one.
+
+A face has two orientations too: the two ways of turning around it, which the right-hand rule turns into the two sides of the face.
+A solid has two: its two senses of hand.
+They show on its surface as outward and inward: choosing a hand for the solid chooses which way its faces turn.
+In every case, reversing the orientation multiplies the cell by minus 1, and reverses every sign in its boundary.
+
+There are always exactly two orientations, because reversing twice changes nothing: minus 1 squared equals 1.
+So reversing a cell is a symmetry of order two.
+It changes how a shape is described, not the shape itself, and it leaves the rule the boundary of a boundary is zero untouched: reverse a cell, and every boundary that contains it changes sign along with it.
+This is the first symmetry in the book, and it can be applied to each cell separately.
+Chapter 7 builds on it, and the section on shape and symmetry below asks how symmetries and the identity are related.
+
+That is why the cancellations work.
+Two triangles that share an edge, both turned outward on a solid, run along that edge in opposite directions.
+One contributes the edge, and the other contributes minus the edge.
+Without orientation there would be no minus sign, and every shared edge would be counted twice instead of canceling.
+
+The sign rule for a simplex.
+List the corners of a simplex in order, {v} zero {v} one and so on {v} sub {k}.
+Its boundary is the sum of the faces you get by leaving out one corner at a time, with alternating signs:
+
+the boundary map {v} zero {v} one and so on {v} sub {k} equals the sum over {i} equals 0 of to the {k} of minus 1 to the {i} {v} zero and so on {v} sub {i} left out and so on {v} sub {k}.
+
+where the hat marks the corner left out.
+For an edge, the boundary map {v} zero {v} one equals {v} one minus {v} zero.
+For a triangle, the boundary map {v} zero {v} one {v} two equals {v} one {v} two minus {v} zero {v} two plus {v} zero {v} one, which is the loop of the earlier section.
+For the tetrahedron it gives the four faces with the signs shown there.
+
+The alternating signs are the ones in expanding a determinant along a row.
+Both have the same source: swapping two corners of a simplex reverses its orientation, just as swapping two rows of a determinant changes its sign.
+A determinant measures signed volume, and the boundary keeps track of the same signs, face by face.
+
+For smooth shapes, the same idea is orientability.

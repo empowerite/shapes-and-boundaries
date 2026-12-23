@@ -1,0 +1,19 @@
+Cartan's structure equations.
+
+Cartan summarized the geometry of a curved space in two equations.
+With theta the frame's dual 1-forms and omega the connection 1-form:
+
+{d} theta plus omega wedge theta equals {T}, {d} omega plus omega wedge omega equals Omega.
+
+Omega is the curvature and {T} is the torsion of the connection: how much small parallelograms fail to close.
+General relativity sets {T} equals 0; theories of gravity with spin, such as Einstein Cartan theory, allow it.
+
+A name to keep apart.
+The torsion of a connection has nothing to do with the torsion of holes in Chapter 8.
+Both names are standard and both are old.
+This book says "torsion of a connection" for the first and "torsion" alone for the second.
+
+The next section gives both letters their discrete objects and works a small world for each.
+Chapter 16 says how the Bianchi identity of gravity was read as the boundary of a boundary.
+
+In standard terms: Cartan's first and second structure equations.

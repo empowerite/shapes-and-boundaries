@@ -1,0 +1,31 @@
+Four ways a law can arise.
+
+From a symmetry.
+Emmy Noether's first theorem (1918) gives a conserved current for each continuous symmetry of an action, and for theories with an action the converse holds as well.
+It needs an action, and it needs the symmetry to be continuous.
+
+From the identity.
+If a field equation writes a source as the boundary of a field, the source has no boundary.
+No symmetry is mentioned.
+In a gauge theory this is Noether's second theorem, seen from the other side: the freedom to change the potential and the identity are one fact, as Chapter 1 showed.
+
+From shape.
+A field that winds around something winds a whole number of times, and no continuous change can alter a whole number.
+Neither an action nor a field equation is needed.
+
+From what can happen.
+List every event that is allowed.
+The conserved quantities are the ones that no event on the list changes.
+This says which quantities are conserved, and not why; Numbers of particles works an example.
+
+These are not rivals, and electric charge comes from all but the third.
+
+How to read the tables.
+The second column gives the symmetry, in Noether's sense.
+The third says what the identity does, and begins with one of three answers:
+
+- alone: the law is D squared equals zero or its transpose, and nothing else is needed beyond saying what the quantity is;
+- with a field equation: the law follows from the identity once an equation of physics has written the source as a boundary, or the change as a derivative;
+- no: the identity gives only the meaning of the word "conserved".
+
+The last column says how far the law is known to hold.

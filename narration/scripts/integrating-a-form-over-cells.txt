@@ -1,0 +1,25 @@
+Integrating a form over cells.
+
+A differential form is a field that can be integrated: a 1-form along curves, a 2-form over surfaces, and so on.
+Given a smooth shape cut into cells, any form gives a value on cells.
+Integrate the form over each cell.
+
+{R} omega sigma equals the integral over sigma of omega.
+
+This is the de Rham map {R}.
+It turns a field on a smooth shape into a value on the cells of a world.
+
+A small world that shows it.
+Cut a circle into three arcs, at the angles 0, 2 pi over 3, and 4 pi over 3: the hollow triangle, with {e} zero-one and {e} one-two the first two arcs and {e} zero-two the third arc run backward.
+The form omega equals {d} theta over 2 pi integrates to one third over each arc in the direction of increasing angle.
+So {R} omega is one third on {e} zero-one, one third on {e} one-two, and minus one third on {e} zero-two.
+Around the loop {e} zero-one plus {e} one-two minus {e} zero-two it gives one third plus one third plus one third equals 1: once around the circle.
+
+How to compute it.
+Sample the form at a few points of each cell.
+For a 1-form on a straight edge, one sample at the midpoint is exact when the form's coefficients are linear, as those of Whitney's forms are.
+Take {x} {d} {y} along the edge from 1, 0 to 0, 1: at the midpoint {x} equals one half, and {y} rises by 1, so the integral is one half.
+For {x} squared times {d} {y} the same rule gives 1 over 4, and the true value is one third; two half edges give 5 over 16, and Simpson's rule, which also samples the two ends, gives one third exactly.
+Every cell is integrated on its own.
+
+In standard terms: the de Rham map {R}: Omega to the {k} of {M} to {C} to the {k} of {K} with coefficients in the reals from forms to real cochains on a triangulation {K}.

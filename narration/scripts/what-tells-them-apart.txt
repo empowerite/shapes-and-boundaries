@@ -1,0 +1,23 @@
+What tells them apart.
+
+In a world, nothing does.
+
+Reversing a cell is a renaming, and renamings change nothing in a world.
+So a vertex and an antivertex are the same kind of thing, and the census of Chapter 7 counts them as one.
+Reversing the empty cell turns every vertex into an antivertex at once; a world and its antiworld are the same world.
+
+In physics, particles and antiparticles are told apart: an electron is not a positron.
+Part of what tells them apart is a convention: which charge is called positive.
+Part of it is not.
+Nature does not treat matter and antimatter alike.
+Exchanging particles with antiparticles, the operation called charge conjugation, C, is not a symmetry: Tsung-Dao Lee and Chen Ning Yang proposed in 1956 that the weak force might distinguish left from right; Chien-Shiung Wu and her collaborators showed in 1957 that it does, and Richard Garwin, Leon Lederman, and Marcel Weinrich confirmed it the same year. With it, the weak force distinguishes particles from antiparticles.
+Combining C with a mirror reflection, P, was then hoped to be exact, as Lev Landau proposed in 1957, until James Christenson, James Cronin, Val Fitch, and Rene Turlay found in 1964 that neutral kaons violate CP as well.
+CP violation distinguishes matter from antimatter in a way no convention removes: a physicist on another planet could tell, by experiment, whether its atoms are made of what we call matter.
+What does hold exactly, in every local quantum field theory with the symmetry of special relativity, is the combination CPT, which adds a reversal of time; that is the theorem of Gerhart Lüders and Wolfgang Pauli (1954 to 1957), with earlier and parallel work by Julian Schwinger and John Bell, and a general proof by Res Jost (1957).
+
+So the duality of Chapter 7 has no physical content by itself, and physics supplies more than one thing to break it.
+A time orientation is needed for Stueckelberg's and Feynman's reading of an antiparticle as a particle going backward.
+The weak force, with its C and CP violation, distinguishes the two in a way that needs no reading at all.
+This book supplies neither.
+
+In standard terms: the Feynman Stueckelberg interpretation needs a time orientation; C and CP are violated (Wu et al. 1957; Christenson, Cronin, Fitch, Turlay 1964), and CPT is exact (Lüders Pauli).

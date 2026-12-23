@@ -1,0 +1,19 @@
+What survives without a grading.
+
+A world with no grading, or one whose grading is not trusted, still has most of what the next chapters use.
+This is the list, for a reader who will drop the grading, as the companion book on tangles does.
+It looks ahead: apart from what Chapter 4 gave, the results in it are still to come.
+
+A table on the page.
+result, holes, their count {N} minus 2 times the rank of {D}, and torsion; needs, besides D squared equals zero, whole numbers, for torsion; where, Chapter 4.
+result, pairs and singles, and Smith normal form of all of {D}; needs, besides D squared equals zero, whole numbers; where, Chapter 4.
+result, values, the pairing, Stokes on a world, cohomology as a total count; needs, besides D squared equals zero, nothing; where, Chapters 4 and 9.
+result, maps, chain homotopy, homotopy invariance; needs, besides D squared equals zero, nothing; where, Chapters 4 and 6.
+result, the cone, and Poincare's lemma; needs, besides D squared equals zero, the empty cell; where, Chapter 6.
+result, the cylinder of a map; needs, besides D squared equals zero, the empty cell; where, Chapter 6.
+result, the harmonic split, and Hodge's theorem as a total count; needs, besides D squared equals zero, sizes; where, Chapter 4.
+result, the Euler count, and the index of {D} plus {D} transpose; needs, besides D squared equals zero, a parity; where, Chapters 4 and 12.
+result, canceling pairs, as in discrete Morse theory; needs, besides D squared equals zero, an entry plus or minus 1 for each pair; where, Chapter 10.
+
+What does not survive: holes depth by depth and the Betti numbers, exact sequences, products with the usual signs, duality, the blocks themselves, and everything that reads cells as vertices, edges, and faces, which includes connections (Chapter 14).
+One warning in the other direction: the converse of Kirchhoff's voltage law, that a value with zero sum around every cycle is a gradient, needs more than a grading over the whole numbers (Chapter 9).

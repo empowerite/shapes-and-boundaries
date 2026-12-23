@@ -1,0 +1,12 @@
+Stueckelberg and Feynman.
+
+Chapter 7 showed that a vertex and an antivertex at the two ends of one cell are one cell read two ways.
+Physics met the same duality in the 1940s.
+In 1941 Ernst Stueckelberg described antiparticles as particles whose paths run backward in time.
+In 1949 Richard Feynman built his theory of positrons on the same picture: pair creation is a single line that turns around, and the part running backward is the antiparticle.
+John Wheeler had suggested the idea to Feynman in 1940, in a telephone call, as the one-electron universe.
+
+A world has the formal half of this identification, exactly, as a renaming: reversing the orientation of a vertex makes it an antivertex, and a vertex and an antivertex at the two ends of one cell are that cell's two ends, read with one orientation or the other.
+A world has no time, so the reading of the reversed end as a particle running backward in time needs a direction of time, which a world does not supply; the next section says what physics adds.
+
+In standard terms: the Feynman Stueckelberg interpretation of antiparticles.

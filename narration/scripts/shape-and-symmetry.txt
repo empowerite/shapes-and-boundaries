@@ -1,0 +1,30 @@
+Shape and symmetry.
+
+Deriving conservation from shape matters for two reasons.
+
+The first is reach.
+A single identity gives many conservation laws at once: of current at a junction, of magnetic field lines through a surface, of charge, and more, as Chapter 2 shows.
+
+The second concerns where symmetry comes from.
+In the usual account, conservation laws are traced to symmetry; Appendix A sets the two accounts side by side, law by law.
+Emmy Noether's first theorem (1918) says that each continuous symmetry of an action gives a conserved quantity, and for systems with an action the converse holds too.
+Her second theorem covers local symmetries, such as those of the Standard Model, and shows that they force identities on the field equations.
+Conservation of charge is one of those identities, and it is the same identity the boundary of a boundary gives.
+
+Here shape and symmetry are not rivals.
+In electromagnetism the field comes from a potential: a quantity whose differences around small loops give the field.
+Add to the potential the differences of any quantity whatever, a value on each vertex, say, and the field does not change, because differences of differences around a loop add to zero.
+That freedom to change the potential without changing the field is the gauge symmetry of electromagnetism, and it is the identity again.
+Chapters 9 and 14 write it with matrices.
+So the identity and the gauge symmetry are one fact.
+
+Noether's theorems need a continuous group of symmetries, not a continuous space.
+Discrete versions hold for any discrete action that has a continuous symmetry, on regular lattices and on irregular meshes alike (Marsden and West, 2001).
+What a discrete space does not do by itself is supply the symmetry.
+A regular lattice keeps only a discrete group of its own translations and rotations, not the continuous ones of special relativity.
+A discrete group gives no Noether charge.
+What it gives is a conserved label: lattice momentum, for example, is defined only up to a whole step of the reciprocal lattice, and it is not the momentum of relativity.
+The conservation laws of this book need no symmetry at all; they come from the identity.
+If symmetries appear in a discrete world, they appear later, as properties of large worlds.
+
+For more, see Noether's theorem; in this book, Discrete Noether and Yang Mills theory.

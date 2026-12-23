@@ -1,0 +1,31 @@
+The coboundary.
+
+Given a value on the cells of one depth, there is a natural value on the cells of the next depth: sum the value around each cell's boundary.
+That is the coboundary:
+
+{D} transpose phi sigma equals the pairing of phi with the boundary of sigma.
+
+As the symbol says, the coboundary is the transpose of {D}.
+
+The column of {D} for a cell lists its boundary; the row of {D} transpose for that cell lists the same numbers, and multiplying it by phi sums phi over the boundary.
+
+A small world that shows it.
+With the potential phi equals 0, 3, 5 on the triangle's vertices, {D} one transpose phi gives each edge the difference of the potentials at its ends:
+
+{D} one transpose phi {e} zero-one equals 3 minus 0 equals 3, of {D} one transpose phi {e} one-two equals 5 minus 3 equals 2, of {D} one transpose phi {e} zero-two equals 5 minus 0 equals 5.
+
+That is the value omega of the last section: the voltage differences of the potential, arriving minus leaving.
+This book's {D} one transpose phi is a rise, arriving minus leaving; the drop of circuit language is its negative, and Ohm's law in Chapter 12 carries that sign, {J} equals minus {G} {D} one transpose phi.
+How to compute it.
+One line for each cell: go around its boundary, and add up the values with their signs.
+On edges, that is the value where the edge arrives minus the value where it leaves.
+The matrix never has to be written down, and no cell has to wait for another, so a machine with ten thousand arithmetic units can use all of them at once.
+
+The coboundary of a value on vertices is its discrete gradient.
+On the next depth, the coboundary of a value on edges gives each face the circulation around it: a discrete curl.
+One step further, a value on faces gives each solid its net outward flux: a discrete divergence.
+
+Nothing here needed lengths, angles, or areas.
+The coboundary is read off {D} alone.
+
+In standard terms: the coboundary operator, the discrete exterior derivative. It is often written delta or {d}; this book writes {D} transpose, and from Chapter 12 on keeps delta for the adjoint of {d}.

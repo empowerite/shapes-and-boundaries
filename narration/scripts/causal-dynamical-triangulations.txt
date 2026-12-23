@@ -1,0 +1,14 @@
+Causal dynamical triangulations.
+
+Jan Ambjørn and Renate Loll began in 1998, in two dimensions, to compute quantum gravity as a sum over triangulations with a causal structure; Jerzy Jurkiewicz joined them in 2000 and 2001 for higher dimensions.
+
+What it does.
+Every simplex is built from edges of only two lengths, one for spacelike and one for timelike edges, so the geometry is fixed by counting: a triangulation is a list of which simplices meet.
+The sum over triangulations is computed by computer, by Monte Carlo, after a rotation of the timelike edge lengths to Euclidean values, which the global slicing makes well defined.
+In four dimensions, with the right couplings, the typical triangulation looks four-dimensional at large scales (Ambjørn, Jurkiewicz, and Loll, 2004), and its large-scale shape matches a de Sitter universe (2008).
+
+What it assumes.
+A Lorentzian signature, built in from the start through the two edge lengths, and a global time: the triangulations are stacked in slices of equal time, and topology change between slices is forbidden.
+So the causal structure is assumed, as in causal sets, and in a stronger form.
+
+In standard terms: causal dynamical triangulations (Ambjørn, Jurkiewicz, Loll); compare Euclidean dynamical triangulations (Ambjørn and Jurkiewicz, and Agishtein and Migdal, 1992), whose typical geometries do not look four-dimensional.

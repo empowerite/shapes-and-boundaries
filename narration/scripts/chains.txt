@@ -1,0 +1,25 @@
+Chains.
+
+Chains are the sums of cells that Chapter 3 introduced, such as 2 {e} zero-one minus {e} one-two or {v} zero minus {v} one.
+A chain is the thing a boundary is made of, and the thing a boundary acts on.
+
+Chains can be added and subtracted, and multiplied by whole numbers.
+The zero chain is the sum with no cells in it.
+Nothing stops a chain from mixing kinds of cell: {e} zero-one plus {v} two is as good a chain as any other, since this chapter does not know which cells are edges.
+
+In matrix terms, a chain is a column of whole numbers, one entry per cell.
+Its boundary is {D} times that column.
+
+A small world that shows it.
+The hollow triangle has seven cells: the empty cell, three vertices, and three edges, with no face.
+The chain {a} {e} zero-one plus {b} {e} one-two plus {c} {e} zero-two has boundary
+
+minus {a} minus {c} {v} zero plus {a} minus {b} {v} one plus {b} plus {c} {v} two.
+
+and the chain {p} {v} zero plus {q} {v} one plus {r} {v} two has boundary {p} plus {q} plus {r} the empty cell.
+The boundary of a mixed chain is the sum of the two.
+
+Chains can be read as flows, as in Chapter 2, where the coefficient of an edge is how much flows along it.
+They can also be read as shapes counted with multiplicity: 2 {e} zero-one is the edge traversed twice.
+
+In standard terms: the chains form the free abelian group {C} on the cells; in a graded world it splits into the chain groups {C} sub {k} of Chapter 8.

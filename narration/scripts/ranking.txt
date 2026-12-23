@@ -1,0 +1,20 @@
+Ranking.
+
+Pairwise comparisons, such as which of two teams won or which of two products a reviewer preferred, are values on the edges of a graph whose vertices are the things compared.
+
+Xiaoye Jiang, Lek-Heng Lim, Yuan Yao, and Yinyu Ye split such data in 2011 with the Hodge decomposition of Chapter 12.
+The gradient part is the best consistent ranking: a score on each vertex whose differences fit the comparisons.
+The circulating part is the inconsistency: loops of comparisons that no ranking can fit.
+
+How to compute it.
+Solve the graph Laplacian {L} {s} equals {D} one {G} {y} for the scores {s}, where {y} holds the comparisons on edges and {G} their weights.
+What is left over, {y} minus {D} one transpose {s}, is the inconsistent part.
+
+A small world that shows it.
+Three teams, with margins {y} equals 2, 1, 4 on {e} zero-one, {e} one-two, {e} zero-two: team 1 beat team 0 by 2, team 2 beat team 1 by 1, and team 2 beat team 0 by 4.
+Around the loop the margins add to 2 plus 1 minus 4 equals minus 1, so no ranking fits them exactly.
+With all weights 1, solving {L} {s} equals {D} one {y} gives scores {s} equals minus 2, one third, 5 over 3, up to a constant.
+Their differences are 7 over 3, 4 over 3, 11 over 3, the closest consistent margins.
+What is left, minus one third, minus one third, one third, is minus one third times the loop: the whole inconsistency is one circulation around the triangle.
+
+In standard terms: HodgeRank, the combinatorial Hodge decomposition of edge flows.

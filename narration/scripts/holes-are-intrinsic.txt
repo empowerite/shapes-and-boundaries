@@ -1,0 +1,19 @@
+Holes are intrinsic.
+
+It is natural to picture the hole of a sphere as the space inside it.
+That picture is a useful first image, but wrong as a definition.
+
+The world of a hollow tetrahedron has no "inside".
+It has four vertices, six edges, and four faces, and nothing else.
+Its hole of depth 2 is the sum of the four faces, turned outward: a cycle of depth 2 that is not the boundary of anything in the world.
+The hole is the surface itself.
+
+The difference matters once surfaces stop sitting inside space.
+A Klein bottle, met in Chapter 10, encloses nothing, and cannot be drawn in ordinary space without crossing itself.
+Its holes are computed exactly as the sphere's are, from its own cells, with no reference to any space around it.
+
+In short.
+A world's holes are computed from the world alone.
+Nothing outside it is consulted, because nothing outside it exists.
+
+Gauss's Theorema Egregium makes the same point for curvature: it can be measured from within the surface.

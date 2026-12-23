@@ -1,0 +1,4 @@
+Chapter seven. Renaming and counting worlds.
+
+Two worlds are the same when a change of names turns one matrix into the other.
+Counting worlds up to renaming shows how few of them look like shapes.

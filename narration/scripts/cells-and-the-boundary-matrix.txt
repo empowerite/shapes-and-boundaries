@@ -1,0 +1,4 @@
+Chapter three. Cells and the boundary matrix.
+
+A world is a set of cells and the boundary of each. Number the cells, and the boundaries become one table of whole numbers.
+The single rule is that the table, multiplied by itself, gives zero.

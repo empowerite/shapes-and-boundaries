@@ -1,0 +1,30 @@
+Causal order and conformal geometry.
+
+In relativity, the causal order carries a great deal of geometry, under stated conditions.
+
+E. C. Zeeman showed in 1964 that in Minkowski space, of dimension at least 3, every bijection {f} with {x} is at most {y} Leftrightarrow {f} of {x} is at most {f} of {y} is an orthochronous Lorentz transformation followed by a translation and a dilation.
+
+For curved spacetimes, two topologies matter.
+The Alexandrov topology, whose open sets are built from the chronological diamonds between pairs of events, equals the manifold's own topology exactly when the spacetime is strongly causal, with no closed or almost closed causal curves (Erwin Kronheimer and Roger Penrose, 1967; Penrose, 1972).
+Stephen Hawking, A. R. King, and P. J. McCarthy introduced in 1976 a finer one, the path topology, and proved two things: in a strongly causal spacetime, a homeomorphism that preserves the causal structure is a smooth conformal diffeomorphism; and the homeomorphisms of the path topology are exactly the conformal diffeomorphisms.
+
+David Malament showed in 1977 that for spacetimes of dimension at least 3 that are past and future distinguishing, two events with the same past or the same future being equal, a bijection that preserves the causal order in both directions is a homeomorphism.
+With the theorem of Hawking, King, and McCarthy, it is then smooth and preserves the metric up to a factor at each point.
+
+What it means.
+If two such spacetimes have the same events and the same causal order, they have the same metric up to a factor at each point: the same angles and light cones, possibly different sizes.
+Causal order fixes everything except volume.
+
+What it assumes.
+A smooth Lorentzian manifold, with its light cones, to begin with, of dimension at least 3, and causally well behaved.
+The theorems recover the conformal geometry from the order; they do not produce the order.
+
+A small world that shows it.
+In two dimensions the hypothesis matters.
+With light rays along the lines {t} equals {x} and {t} equals minus {x}, write {u} equals {t} plus {x} and {v} equals {t} minus {x}, so that the metric is {d} {u} {d} {v}.
+Any map {u}, {v} goes to of {f} of {u}, {g} of {v} with {f} and {g} increasing preserves the causal order.
+Where such a map is smooth it is conformal, since it multiplies the metric by {f} prime of {u} {g} prime of {v} is greater than 0.
+But {f} and {g} need only be increasing, not smooth, so the order does not fix the smooth structure; and even the smooth ones form an infinite family, not the Lorentz group with dilations.
+So in two dimensions the order fixes much less, which is why the theorems ask for at least three.
+
+In standard terms: the Zeeman, Kronheimer Penrose, Hawking King McCarthy, and Malament theorems.

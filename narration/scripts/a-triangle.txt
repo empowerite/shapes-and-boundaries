@@ -1,0 +1,42 @@
+A triangle.
+
+Three edges join three vertices into a loop:
+{e} zero-one from {v} zero to {v} one, {e} one-two from {v} one to {v} two, and {e} zero-two from {v} zero to {v} two.
+
+Walk the loop {v} zero to {v} one to {v} two to {v} zero.
+The last step runs along {e} zero-two backward, so it enters the walk with a minus sign.
+The loop is the sum
+
+ell equals {e} zero-one plus {e} one-two minus {e} zero-two.
+
+Its boundary is the sum of the boundaries:
+
+the boundary of ell equals {v} one minus {v} zero, plus {v} two minus {v} one, minus {v} two minus {v} zero equals 0.
+
+Every vertex appears twice, once arriving and once leaving.
+The loop has no ends.
+
+Now fill the triangle.
+The filled triangle is a face, written {f} zero-one-two because it touches {v} zero, {v} one, and {v} two.
+Its boundary is the loop around it, turning the way the walk turned:
+
+the boundary of {f} zero-one-two equals {e} zero-one plus {e} one-two minus {e} zero-two.
+
+So the boundary of the boundary of the face is the boundary of ell equals 0.
+The face has a boundary; its boundary has none.
+
+The pattern is the same as for the edge, one dimension higher.
+The edge's boundary was two vertices that cancel.
+The face's boundary is three edges whose ends cancel in pairs.
+
+The same cancellation works for a region made of many faces.
+Cover a square with a grid of four smaller squares, each turned the same way, and add their boundaries.
+The grid has 12 edges.
+The 4 edges inside the square each lie between two small squares, which run along them in opposite directions, so they cancel.
+The 8 edges on the outside survive, and their sum is the loop around the big square.
+So the sum of the boundaries of the pieces is the boundary of the whole.
+
+That is where Green's theorem comes from.
+Add up the circulation of a field around each small square of a fine grid.
+Circulation along the inside edges cancels, and what is left is the circulation around the edge of the region.
+In the limit of small squares, the circulation around each square becomes the curl times its area, and the sum becomes the integral of the curl over the region.

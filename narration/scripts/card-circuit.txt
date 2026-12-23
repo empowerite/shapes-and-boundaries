@@ -1,0 +1,5 @@
+Live figure: a circuit of three resistors.
+
+One unit of current enters at v two and leaves at v zero. Change the three conductances and watch the potentials, the currents with their signs, and the effective resistance.
+A negative current runs against its edge's direction. The status line checks Kirchhoff's current law, junction by junction, with both minus signs in place.
+Press Try it to start.

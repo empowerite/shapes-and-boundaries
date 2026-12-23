@@ -1,0 +1,23 @@
+Its square is curvature.
+
+The ordinary coboundary squares to zero.
+The twisted one does not.
+
+A small world that shows it.
+Take omega equals nabla psi and compute nabla omega on the face:
+
+omega of {e} zero-one plus {U} zero-one omega of {e} one-two minus omega of {e} zero-two equals {U} zero-one {U} one-two minus {U} zero-two psi of {v} two, equals the holonomy minus 1 {U} zero-two psi of {v} two.
+
+Every term in psi of {v} zero and psi of {v} one cancels.
+What remains depends on psi at one vertex only, carried to the corner, and multiplied by the holonomy minus one.
+A computer checks this identity with random rotations.
+
+What it means.
+The square of the covariant difference is not an operator that compares neighbors.
+It multiplies, point by point, by holonomy minus one.
+In the continuum, nabla squared psi equals {F} psi, where {F} equals {d} {A} plus {A} wedge {A} is the field strength, and {F} acts on psi at each point without differentiating it.
+
+So the identity D squared equals zero is the special case of a connection with no curvature.
+The boundary of a boundary is zero because the plain coboundary carries values without turning them.
+
+In standard terms: nabla squared equals {F}, the curvature of the connection; on the lattice, the plaquette holonomy.

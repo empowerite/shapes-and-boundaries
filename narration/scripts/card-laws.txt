@@ -1,0 +1,4 @@
+Live figure: what can happen decides what is conserved.
+
+Choose which reactions can happen. The figure finds every number that none of them changes.
+Press Try it to start.

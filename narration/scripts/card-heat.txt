@@ -1,0 +1,5 @@
+Live figure: heat and waves on a graph.
+
+Click a vertex to warm it, press Play, and watch the heat spread along the edges until every vertex of a piece has the same temperature. Switch to Waves, and the same start swings back and forth instead.
+The bars show how much of each mode is left. In heat, a mode with a larger eigenvalue fades faster; the zero mode, in gold, does not fade at all.
+Press Try it to start.

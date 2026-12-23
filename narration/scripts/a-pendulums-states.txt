@@ -1,0 +1,26 @@
+A pendulum's states.
+
+A pendulum swinging through large angles has a period that depends on its amplitude.
+Start a disc of nearby states and let them move.
+
+Figure 24. An ordinary pendulum swinging through large angles, with energy {H} equals {p} squared over 2 minus cosine {q} in units where its mass, length, and gravity are 1.
+
+The disc is sheared into a thin spiral as the faster and slower swings drift apart.
+The area stays fixed.
+
+This is shear, not chaos.
+Each state keeps its energy, so the spiral stays within the band of energies it started in.
+What is lost is only where along its swing the pendulum is.
+
+How to compute it.
+Two lines, repeated:
+{p} becomes {p} minus {h} sine {q}, {q} becomes {q} plus {h} {p}.
+Each line slides every state in one direction, by an amount that depends only on the other coordinate.
+That is a shear, and a shear keeps areas exactly, for any step {h}.
+The second line must use the new {p}.
+Use the old one, and each step multiplies the area by 1 plus {h} squared cosine {q} instead of 1.
+Start at rest with {q} equals 1.5 and take 10,000 steps of {h} equals 0.1.
+The energy starts at minus 0.071.
+With the new {p} it stays between minus 0.111 and minus 0.028; with the old one it climbs to 48.
+
+Steps that preserve area exactly are called symplectic integrators.

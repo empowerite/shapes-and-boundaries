@@ -1,0 +1,4 @@
+Chapter five. Order, depth, and grading.
+
+Two assumptions that Chapter 4 did without: that the cells can be built up in order, and that each cell sits one depth above the cells in its boundary.
+With both, the matrix falls into blocks, one for each depth, and the world can be drawn.

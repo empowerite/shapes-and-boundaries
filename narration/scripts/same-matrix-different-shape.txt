@@ -1,0 +1,46 @@
+Same matrix, different shape.
+
+The product sees things that {D} cannot.
+
+A small world that shows it.
+Take two shapes.
+The first is the torus.
+The second is two circles and a sphere joined at one point, written {S} to the 1 wedge {S} to the 1 wedge {S} squared.
+
+Each can be built from four cells besides the empty cell: one vertex, two edges {e} zero-zero and {e} prime zero-zero from the vertex to itself, and one face.
+In each, the vertex's boundary is the empty cell and every other boundary is zero: the torus's face is glued along {e} zero-zero {e} prime zero-zero {e} zero-zero inverse {e} prime zero-zero inverse, whose chain is zero, and the sphere's face is glued to the vertex alone.
+So their worlds have the same cells and the same matrix, zero except for the vertex's entry, and the same holes: two in depth 1 and one in depth 2.
+
+They are not the same shape, and the cup product tells them apart.
+
+How to compute it.
+To use the cup product, cut each face into triangles with ordered corners.
+The square torus becomes two triangles: a lower one {f}, with front edge {e} zero-zero, back edge {e} prime zero-zero, and long edge {e} double prime zero-zero, the diagonal; and an upper one {f} prime, with front edge {e} prime zero-zero, back edge {e} zero-zero, and the same long edge {e} double prime zero-zero.
+Both have boundary {e} zero-zero plus {e} prime zero-zero minus {e} double prime zero-zero, so the torus's surface is the cycle {f} minus {f} prime.
+
+Take the values alpha, equal to 1 on {e} zero-zero and on {e} double prime zero-zero and 0 on {e} prime zero-zero, and beta, equal to 1 on {e} prime zero-zero and on {e} double prime zero-zero and 0 on {e} zero-zero.
+Both are closed: each gives 1 plus 0 minus 1 equals 0 on the boundary {e} zero-zero plus {e} prime zero-zero minus {e} double prime zero-zero.
+They measure the two loops: alpha pairs to 1 with {e} zero-zero and 0 with {e} prime zero-zero, and beta the other way round.
+
+Their cup product on each triangle is front edge times back edge:
+
+alpha cup beta {f} equals alpha of {e} zero-zero beta of {e} prime zero-zero equals 1, of alpha cup beta {f} prime equals alpha of {e} prime zero-zero beta of {e} zero-zero equals 0.
+
+On the surface {f} minus {f} prime it gives 1 minus 0 equals 1.
+The product of the two loop measurements is the surface measurement: in the torus, the loops multiply.
+Reversing the order gives beta cup alpha {f} minus {f} prime equals 0 minus 1 equals minus 1, the sign that graded commutativity requires.
+At the level of values, though, the two orders do not cancel: alpha cup beta plus beta cup alpha is 1 on {f} and 1 on {f} prime, not zero.
+They cancel only on the surface {f} minus {f} prime, where the difference sums to 1 minus 1 equals 0.
+That is the failure of the cup product to commute, which the next section describes: the two orders agree on holes, not on cells.
+
+In {S} to the 1 wedge {S} to the 1 wedge {S} squared the product is zero.
+The measurements of the two loops can be chosen to vanish on the sphere's cells, and no triangle of the sphere has a front edge on one circle and a back edge on the other.
+So every product of the two depth 1 classes is zero.
+
+The difference lies in how the face is glued to the edges, which a boundary matrix records only as a count, and here the count is zero both times.
+
+A larger example of the same kind: the complex projective plane {C} {P} two and {S} squared wedge {S} to the 4 each have one cell in dimensions 0, 2, and 4, all boundaries zero, and the same holes; in {C} {P} two the square of the depth 2 class is the depth 4 class, and in {S} squared wedge {S} to the 4 it is zero.
+
+Figure 19. The square torus cut along its diagonal {e} double prime zero-zero into triangles {f} and {f} prime, and the two closed values alpha and beta that measure its loops.
+
+In standard terms: {H} star of {T} squared equals Lambda alpha, beta with alpha beta generating {H} upper 2, while in {H} star of {S} to the 1 wedge {S} to the 1 wedge {S} squared all products of degree 1 classes vanish; the cellular chain complexes agree.

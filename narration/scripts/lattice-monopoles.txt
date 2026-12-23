@@ -1,0 +1,33 @@
+Lattice monopoles.
+
+In a lattice version of electromagnetism, the holonomy around each plaquette is a phase {e} to the {i} theta.
+Read each phase as an angle between minus pi and pi.
+Around the six faces of a cube, the angles add to a whole multiple of 2 pi.
+
+Thomas DeGrand and Doug Toussaint counted, in 1980, the cubes where that multiple is not zero, and called them magnetic monopoles.
+
+What they are and are not.
+On the lattice, D squared equals zero throughout; nothing about the cells is defective, and a monopole is not a place where the rule breaks.
+The cube bounds: it is filled.
+So these are not holes in the sense of Chapter 8.
+They come from a value that is not closed.
+Each plaquette angle, before it is read between minus pi and pi, splits into that reading plus 2 pi times a whole number {n}.
+The whole numbers {n} form an integer value on faces, the record of Dirac strings, and it is not closed: its coboundary {m} equals {D} three transpose {n} on the cubes is the monopole number.
+
+Why they are conserved.
+{m} is a coboundary, so its own coboundary is zero: {D} four transpose {m} equals {D} four transpose {D} three transpose {n} equals 0.
+On a four-dimensional lattice, a value on cubes is, by the duality of Chapter 11, a chain of edges on the dual lattice.
+So the monopoles trace lines on the dual lattice, and those lines close: monopole number is conserved because {D} transpose {D} transpose equals 0.
+
+A small world that shows it.
+On a single cube, put the whole number 1 on one face, the top, and 0 on the other five.
+The value is not closed: summed over the cube's boundary, with outward signs, it gives 1.
+That cube holds one monopole.
+Move the 1 to a different face of the same cube and the cube still holds one monopole; the string has moved, and the monopole has not.
+
+How to compute it.
+For each face, add the four edge angles with their signs, divide by 2 pi, and round to the nearest whole number: that is {n}.
+For each cube, add the six values of {n} with outward signs: that is {m}.
+On a grid of 16 by 16 by 16 cubes, joined to itself on opposite sides, with every edge angle chosen at random, 1,791 of the 4,096 cubes held a monopole, and the monopole numbers added to exactly zero, as they must when the space has no boundary.
+
+In standard terms: the monopole current is the integer 3-cochain {m} equals {D} three transpose {n} on the lattice, a 1-chain on the dual lattice, conserved because {D} transpose squared equals 0.

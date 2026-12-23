@@ -1,0 +1,38 @@
+What makes a surface.
+
+Not every world is a surface.
+A closed surface is a world in which every small piece looks like a piece of the plane.
+
+For surfaces the condition is local and can be checked cell by cell.
+
+1. Each edge lies on exactly two faces, counted with multiplicity. Two faces meeting along an edge make a strip of plane; three would make a fin, and one would make an edge of the surface. In a square form one face can meet an edge twice, and that counts as two.
+2. The faces around each vertex form one disc. Going around a vertex, from face to face across shared edges, you must pass every face at that vertex and come back to where you started.
+
+A surface with boundary, such as the cylinder or the Mobius strip, allows edges on one face only; those edges make up its boundary.
+
+A small world that shows it.
+In the 7-vertex torus, each of the 21 edges lies on exactly two of the 14 triangles.
+Around each vertex there are 6 triangles, and they close up into one disc.
+
+How to compute it.
+For a world built from triangles, count the nonzero entries in each row of {D} two: each must be 2, or 1 for a boundary edge.
+For a square form, add the absolute values of the entries in each row instead, since one face can meet an edge twice: the row of {e} prime zero-zero in the Klein bottle holds a single entry, 2.
+For each vertex, list the faces that contain it and the edges between them, and check that they form one cycle.
+
+The cell with four ends from Chapter 3 fails at once: it has no faces at all, and no point near its ends looks like a line.
+
+The same conditions, one dimension up, define a solid with no edge: every face lies on exactly two solids, and the cells around each vertex form one ball.
+In general a world in which every small piece looks like a piece of ordinary space of dimension {n} is an {n}-manifold; it is closed when it is finite and has no edge.
+A closed surface is a closed 2-manifold.
+
+Higher up, the check is harder, and duality needs less.
+In a triangulated world of dimension {n}, the test is on links: the link of a cell is what sits opposite it in the simplices that contain it, and the world is a combinatorial manifold when every link of a vertex is a sphere of dimension {n} minus 1.
+So the check needs a way to recognize spheres.
+For links of dimension 2 the classification of surfaces gives one, and for links of dimension 3 Hyam Rubinstein and Abigail Thompson gave one in 1994 to 95; for dimension 4 it is open, and from dimension 5 up no algorithm can exist, by a theorem of Sergei Novikov (in Ivan Volodin, Vladimir Kuznetsov, and Anatoly Fomenko, 1974).
+So "checked cell by cell" holds for surfaces, solids, and worlds of dimension 4, is open in dimension 5, and fails from dimension 6 up.
+
+A weaker condition is checkable from {D} alone: that every link have the holes of a sphere.
+A world that meets it is a homology manifold, and Poincare duality of Chapter 11 holds for it.
+Not every homology manifold is a manifold: the suspension of Poincare's sphere of From loops to holes, below, two cones on it glued along their bases, is a homology manifold of dimension 4 whose two cone points have links that are not spheres.
+
+In standard terms: a simplicial complex is a closed surface exactly when the link of every vertex is a circle: the edges and vertices opposite the vertex in its triangles. Homology manifolds and Novikov's unrecognizability of {S} to the {n} for {n} is at least 5.

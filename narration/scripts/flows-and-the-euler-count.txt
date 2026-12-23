@@ -1,0 +1,16 @@
+Flows and the Euler count.
+
+Draw a flow on a surface: an arrow at each point, varying smoothly.
+Where the arrow vanishes, the flow has a zero.
+Each zero has an index: how many times the arrow turns as you walk once around the zero.
+A source or a sink has index plus 1; a saddle has index minus 1.
+
+What it means.
+The indices of the zeros always add up to the Euler count.
+On a sphere, any flow has zeros with indices adding to 2: you cannot comb a hairy ball flat.
+On a torus they add to 0, and a flow with no zeros at all exists.
+This is the Poincare Hopf theorem.
+
+The next section gives its discrete form, which needs much less.
+
+In standard terms: the Poincare Hopf theorem (Henri Poincare, 1885, for surfaces; Heinz Hopf, 1926, in every dimension).

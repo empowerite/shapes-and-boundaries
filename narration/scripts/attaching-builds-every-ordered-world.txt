@@ -1,0 +1,34 @@
+Attaching builds every ordered world.
+
+Every ordered world can be built from the zero matrix by attaching cells one at a time.
+No step needs an entry larger than the largest entry of the finished matrix.
+
+Why.
+Take the world apart from the top.
+In an ordered listing, the last cell is in no boundary, so its row is zero.
+Its column has zero boundary, since D squared equals zero, and does not contain the cell itself, since {D} is strictly upper triangular.
+So it can be detached.
+What remains is an ordered world whose entries are some of the original ones.
+Repeat until the matrix is zero, then read the steps backward.
+
+So attaching is not one way among many to build worlds.
+For ordered worlds it is the only way needed.
+Every theorem that holds for the empty world and survives one attachment holds for every ordered world.
+That is the pattern of proof used again and again in what follows.
+
+A machine check agrees.
+It counts the matrices with {N} cells and entries from minus {m} to {m} that are strictly upper triangular in their given order and square to zero, twice: once by testing every such matrix, and once by attaching one cell at a time and keeping only the columns that pass.
+The two counts agree in every case run, so the table shows each number once; a disagreement would have been marked with a cross.
+
+A table on the page.
+cells {N}, 1; entries minus 1 to 1, 1; minus 2 to 2, 1; minus 3 to 3, 1.
+cells {N}, 2; entries minus 1 to 1, 3; minus 2 to 2, 5; minus 3 to 3, 7.
+cells {N}, 3; entries minus 1 to 1, 15; minus 2 to 2, 45; minus 3 to 3, 91.
+cells {N}, 4; entries minus 1 to 1, 153; minus 2 to 2, 1,145; minus 3 to 3, 4,081.
+cells {N}, 5; entries minus 1 to 1, 2,625; minus 2 to 2, 55,465.
+cells {N}, 6; entries minus 1 to 1, 81,099.
+
+A dash marks a case too large for the direct test, which tries every matrix.
+The proof is complete without the table.
+
+In standard terms: every finite CW complex is built by attaching cells in order of dimension; here the order need not even follow dimension.

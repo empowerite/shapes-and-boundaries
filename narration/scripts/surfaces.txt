@@ -1,0 +1,4 @@
+Chapter ten. Surfaces.
+
+Glue the sides of a square in pairs and you get a closed surface.
+Every closed surface comes this way, and counting tells them all apart.

@@ -1,0 +1,33 @@
+Homologous chains.
+
+Two cycles are homologous when their difference is a boundary.
+
+The picture: two loops on a surface are homologous when together they bound a piece of the surface, so one can be swept across that piece to the other.
+
+A small world that shows it.
+Fill the triangle with its face {f} zero-one-two.
+Then the loop ell equals {e} zero-one plus {e} one-two minus {e} zero-two and the zero chain are homologous: their difference, ell, is the boundary of the face.
+The loop can be shrunk across the face to nothing.
+
+In the hollow triangle they are not homologous, since there is no face.
+The loop cannot be shrunk.
+
+Two different paths from {v} zero to {v} two give another example.
+The direct path {e} zero-two and the long way around, {e} zero-one plus {e} one-two, have the same boundary, {v} two minus {v} zero.
+Chapter 3 called such chains parallel.
+Their difference, {e} zero-one plus {e} one-two minus {e} zero-two, is the loop, a cycle.
+They are homologous exactly when the loop is a boundary: in the filled triangle yes, in the hollow one no.
+
+So homologous is stronger than parallel.
+Parallel chains differ by a cycle; homologous chains differ by a boundary.
+The gap between the two is the holes.
+
+How to compute it.
+To ask whether {z} and {z} prime are homologous, try to solve {D} {y} equals {z} minus {z} prime.
+The unknown {y} is the piece that is swept across.
+In the filled triangle, with {z} equals ell and {z} prime equals 0, the solution is {y} equals {f} zero-one-two.
+With fractions allowed, a failure always has a witness: a value that is zero on every boundary and not zero on {z} minus {z} prime.
+In the hollow triangle, the value 1 on {e} zero-one and 0 on every other cell is one.
+Over the whole numbers, Smith normal form decides, as the pairs and singles below show.
+
+In standard terms: homology is the equivalence relation {z} is homologous to {z} prime when {z} minus {z} prime in {B}.

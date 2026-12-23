@@ -1,0 +1,18 @@
+Worked: the cube and the octahedron.
+
+Take the cube with its eight corners, twelve edges, and six faces, each face turned outward.
+Its block {D} two is 12 by 6: one row per edge, one column per face.
+Its transpose is 6 by 12, and it is the octahedron's {D} one: one row per octahedron vertex, one column per octahedron edge.
+
+The matrix is shown on the page.
+
+Read down any column: one plus 1 and one minus 1.
+Each cube edge, transposed, is an octahedron edge with two ends.
+Read across any row: four nonzero entries, the four edges of one square face of the cube, which are the four edges at one corner of the octahedron.
+
+How to compute it.
+Build the cube's blocks with coherent outward faces.
+Transpose and reverse: {D} zero octahedron equals {D} three cube transpose, {D} one octahedron equals {D} two cube transpose, {D} two octahedron equals {D} one cube transpose, {D} three octahedron equals {D} zero cube transpose.
+A computer checks that every product of consecutive blocks is zero, that every column of {D} one octahedron has two ends, that every face of the octahedron has three edges, and that the octahedron's holes are those of a sphere.
+
+In the continuum, the Hodge star turns {k}-forms into {n} minus {k}-forms; on a world it moves values from cells to their dual cells, as Chapter 12 shows.

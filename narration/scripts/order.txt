@@ -1,0 +1,23 @@
+Order.
+
+Draw an arrow from each cell to each cell in its boundary.
+In the filled triangle, {f} zero-one-two points to its three edges, each edge points to its two ends, and each point points to the empty cell.
+Following arrows always leads down, and it always stops.
+
+A world is ordered when its arrows contain no closed path: no cell leads, by a path of arrows, back to itself.
+Then the cells can be listed so that every cell in a boundary comes before the cell it bounds.
+In that listing, {D} is strictly upper triangular: every nonzero entry lies above the diagonal.
+
+A small world that shows it.
+The listing the empty cell, {v} zero, {v} one, {v} two, {e} zero-one, {e} one-two, {e} zero-two, {f} zero-one-two is already ordered, and the matrix of Chapter 3 has all its entries above the diagonal.
+
+How to compute it.
+Repeatedly remove a cell that is in no remaining cell's boundary, that is, a cell whose row has no nonzero entry among the remaining columns.
+If every cell can be removed this way, the world is ordered, and the order of removal, read backward, is a valid listing.
+If the process gets stuck, the remaining cells contain a closed path of arrows.
+This is a topological sort.
+
+The order here is the order of face inclusion: which cell lies in the boundary of which.
+It is not an order in time, and nothing in this book reads it as one.
+
+In standard terms: an ordered world has an acyclic face relation, and its listing is a linear extension of that partial order.

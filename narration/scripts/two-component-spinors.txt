@@ -1,0 +1,25 @@
+Two-component spinors.
+
+The route from light cones to spinors is short, and it shows where the conformal class and the spinors meet.
+Elie Cartan found spinors in 1913; Bartel van der Waerden wrote two-component spinors in 1929, and with Leopold Infeld carried them into curved space in 1933; Roger Penrose read them on the celestial sphere in 1959 and built general relativity on them in 1960.
+
+What it means.
+At an event, given a direction of time (the list's "direction of time" row), the future null directions, the directions of light rays into the future, form a sphere: the celestial sphere, the sky an observer sees.
+Write a point of that sphere as a ratio zeta equals xi over eta of two complex numbers, with zeta equals infinity allowed; that sphere is the complex projective line {C} {P} to the 1.
+A pair xi, eta is a two-component spinor, and the group that acts on such pairs by 2 by 2 complex matrices of determinant 1, {S} {L} two {C}, covers the restricted Lorentz group, its proper and orthochronous part, twice.
+It acts on the sky by Mobius transformations, zeta goes to of {a} zeta plus {b} over {c} zeta plus {d}, which preserve angles on the sphere.
+
+So the spinor and the conformal geometry of the sky are one structure: up to sign, a spinor is a future null direction with a scale and a phase, a null flag.
+The sign is the double cover: xi, eta and minus xi, minus eta give the same flag.
+
+A small world that shows it.
+A rotation by an angle theta about the {z}-axis acts on spinors as xi, eta goes to of {e} to the {i} theta over 2 xi, {e} to the minus {i} theta over 2 eta, so it acts on the sky as zeta goes to {e} to the {i} theta zeta, a turn of the celestial sphere.
+At theta equals 2 pi every point of the sky is back where it started, but the pair is negated: xi, eta goes to of minus xi, minus eta.
+That is the sign change of Chapter 15, seen on the sky.
+A boost along {z} with rapidity chi acts as zeta goes to {e} to the chi zeta, pushing the sky toward one pole: the aberration of starlight.
+
+What it assumes.
+Complex numbers, a four-dimensional Lorentzian signature, and a light cone at each event.
+None of these is a count.
+
+In standard terms: the two-spinor formalism of Penrose and Rindler (Spinors and Space-Time, 1984); {S} {L} two {C} as the double cover of the restricted Lorentz group, acting on {C} {P} to the 1.

@@ -1,0 +1,59 @@
+One edge.
+
+Start with the smallest shape that has a boundary: an edge.
+It runs from a vertex {v} zero to a vertex {v} one, and it is written {e} zero-one.
+
+Its boundary is its two ends, the places where you cannot go further along the edge without turning around.
+They are counted with signs: plus the end it arrives at, minus the end it leaves.
+
+the boundary of {e} zero-one equals {v} one minus {v} zero.
+
+A vertex has a boundary too: the empty cell, written as a zero with a slash through it.
+Every vertex has boundary the empty cell.
+
+the boundary of {v} zero equals the empty cell, the boundary of {v} one equals the empty cell.
+
+This is a choice, so it helps to say which parts are chosen and which are forced.
+A vertex cannot be its own boundary: then the boundary of its boundary would be the vertex again, not zero, and a boundary should be one dimension lower than what it bounds.
+That leaves two options.
+The common one in textbooks gives every vertex boundary 0.
+The other, used here, gives every vertex the boundary the empty cell, a single extra cell one dimension below the vertices.
+Topologists call this the augmented form.
+Both satisfy the rule; the augmented form also counts ends, as the next paragraphs show.
+The two give the same holes except in the lowest dimensions, which Chapter 8 compares.
+
+Now take the boundary of the boundary of the edge.
+The boundary is {v} one minus {v} zero, a sum of two vertices with signs.
+Its boundary needs one more rule: the boundary of a sum is the sum of the boundaries.
+This is a definition, and this is what makes boundaries count ends.
+Lay two paths end to end: the ends of the combined path are the ends of each path, added together, and the end where they meet appears once with each sign and cancels.
+So boundaries add, and a minus sign in front of a cell puts a minus sign in front of its boundary.
+In matrix language, Chapter 3 says this in one line: the boundary is a matrix, and matrices act linearly.
+With that rule:
+
+the boundary of the boundary of {e} zero-one equals the boundary of {v} one minus the boundary of {v} zero equals the empty cell minus the empty cell equals 0.
+
+The end that arrives and the end that leaves cancel.
+
+Two things made it work.
+The first is the signs: without them, the two ends would add to 2 the empty cell, not cancel.
+The second is the empty cell: without it, a vertex would have boundary 0, and nothing would record that the edge has exactly two ends.
+An edge with three ends, or one, would pass just as well.
+With the empty cell, the count is exact: an edge's ends must arrive and leave in equal number.
+
+Now string edges into a path that does not close: {v} zero to {v} one to and so on to {v} sub {n}, the chain {e} zero-one plus {e} one-two plus and so on plus {e} sub {n} minus one {n}.
+Its boundary is the sum of the boundaries of its edges:
+
+{v} one minus {v} zero, plus {v} two minus {v} one plus and so on plus {v} sub {n} minus {v} sub {n} minus one equals {v} sub {n} minus {v} zero.
+
+With three edges, regroup the same sum so that each middle vertex sits beside its partner:
+
+{v} one minus {v} zero, plus {v} two minus {v} one, plus {v} three minus {v} two, equals minus {v} zero, plus {v} one minus {v} one, plus {v} two minus {v} two plus {v} three, which equals {v} three minus {v} zero.
+
+Every vertex in the middle is the end of one edge and the start of the next, so it appears once with each sign and cancels.
+Only the two ends of the whole path survive.
+
+That cancellation is where the fundamental theorem of calculus comes from.
+Cut the interval from {a} to {b} into small steps, and add up the change of a function {f} over each step.
+The changes in the middle cancel in the same way, and the total is {f} of {b} minus {f} of {a}.
+In the limit of small steps, that is the integral from {a} to {b} of {f} prime of {x} {d} {x} equals {f} of {b} minus {f} of {a}.

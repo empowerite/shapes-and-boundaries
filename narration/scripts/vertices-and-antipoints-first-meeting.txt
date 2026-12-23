@@ -1,0 +1,23 @@
+Vertices and antivertices, first meeting.
+
+A vertex has boundary the empty cell.
+A cell with boundary minus the empty cell is also allowed.
+It is an antivertex: a vertex with the opposite orientation, written with a bar over the {v}, as in {v} bar one.
+
+An edge has two orientations; so does a vertex.
+A vertex counted with plus 1 is an end where something arrives.
+A vertex counted with minus 1 is an end where something leaves.
+Reversing the orientation of {v} one turns it into {v} bar one, and every cell that ended at {v} one now begins at {v} bar one.
+
+A small world that shows it.
+A single cell {e} zero bar one with boundary {v} zero plus {v} bar one makes a vertex and an antivertex together.
+Its boundary's boundary is the empty cell minus the empty cell equals 0, so the rule allows it.
+Read one way, it is an edge from {v} one to {v} zero with {v} one's orientation reversed.
+Read another way, it is a pair made from nothing.
+
+In the name of a cell between vertices, a bar on an index marks the antivertex end, as in {e} zero bar one.
+
+Vertices and antivertices return in Part V, where Stueckelberg and Feynman read the same two ways in a pair of particles.
+For now, one consequence is enough: vertices can be made from nothing only in pairs, one vertex and one antivertex, because the boundary of the boundary must be zero.
+
+In standard terms: an antivertex is the negative of a basis element, minus {v}, taken as a basis element in its own right.

@@ -1,0 +1,36 @@
+Exact sequences.
+
+A boundary matrix in blocks is a chain of maps, and so on to {C} two mapped by {D} two to {C} one mapped by {D} one to {C} zero mapped by {D} zero to {C} sub minus one, in which each composite of two is zero.
+So the image of each map lies inside the kernel of the next.
+The chain is exact at a place when the two are equal: everything the next map sends to zero came from the previous map.
+
+What it means.
+Exactness is the absence of holes.
+A world's holes in depth {k} are exactly the failure of its chain of blocks to be exact at {C} sub {k}, so a world with no holes at all is an exact sequence.
+The word is useful beyond worlds, because exact sequences of holes let one compute holes from pieces.
+
+The Mayer Vietoris sequence.
+Split a world {X} into two subworlds {A} and {B} that overlap in {A} cap {B}, with {X} equals {A} cup {B}.
+Then the holes of the four worlds fit into one long exact sequence, which runs down the depths:
+
+and so on to {H} sub {k} of {A} cap {B} to {H} sub {k} of {A} plus {H} sub {k} of {B} to {H} sub {k} of {X} to {H} sub {k} minus one of {A} cap {B} to and so on.
+
+The third map is the interesting one: a hole of {X} that is not a hole of {A} or of {B} comes from a piece of the overlap, one depth down.
+Walther Mayer and Leopold Vietoris found it in 1929 and 1930.
+
+A small world that shows it.
+Split the hollow triangle into {A}, the path {e} zero-one plus {e} one-two with its three vertices, and {B}, the edge {e} zero-two with its two vertices.
+The overlap is two vertices, {v} zero and {v} two, with no edge between them.
+{A} and {B} have no holes at all, in the reduced count of this book.
+The overlap has one, in depth 0: two pieces, minus one.
+The sequence, with zeros around it, becomes 0 to {H} one of {X} to {H} zero of {A} cap {B} to 0, so {H} one of {X} is the same as {H} zero of {A} cap {B}: one hole.
+The loop of the triangle is born from the two separate places where its two halves meet.
+
+How to compute it.
+List the cells of {A}, of {B}, and of the overlap; the maps between their chains are inclusions and a difference, and the long sequence comes from Smith normal forms of the blocks, as in the section on that form.
+
+Figure 13. The hollow triangle split into {A}, the path through {v} one (blue), and {B}, the edge {e} zero-two (red).
+
+The word "exact" is due to John Kelley and Everett Pitcher (1947).
+
+In standard terms: exact sequences (Witold Hurewicz, 1941; Samuel Eilenberg and Norman Steenrod, 1952) and the Mayer Vietoris sequence of reduced homology, valid when {A} cap {B} is not empty.

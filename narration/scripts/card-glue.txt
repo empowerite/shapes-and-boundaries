@@ -1,0 +1,5 @@
+Live figure: gluing the sides of a square.
+
+Choose which sides of the square are glued together, and click a side to reverse its arrow. Every choice closes up into a sphere, a torus, a Klein bottle, or a projective plane.
+Beside the square are the boundary matrix of the world it makes, its gluing word, its Euler count, whether it can be oriented, and its holes.
+Press Try it to start.

@@ -1,0 +1,4 @@
+Chapter 14. Connections.
+
+Put a group element on every edge, and the coboundary learns to turn.
+Its square is no longer zero: it is curvature, acting point by point.

@@ -1,0 +1,14 @@
+Two letters.
+
+Before connections arrive, a word about letters.
+This book uses two letters for two different things.
+
+- {D} is the boundary matrix: it looks down, from a cell to its boundary, and D squared equals zero always.
+- nabla is the covariant derivative: it looks up, from values on cells to values one depth up, twisted by a connection, and nabla squared is curvature.
+
+With no connection, nabla is the plain coboundary {D} transpose.
+
+Physics texts often write {D} sub mu for the covariant derivative.
+This book does not, to keep the boundary matrix's letter for the boundary.
+
+In standard terms: partial for the boundary, {d} or nabla for the derivative.

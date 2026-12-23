@@ -1,0 +1,17 @@
+Spin networks.
+
+Roger Penrose asked in 1971 whether space could be built from something as simple as the rules for combining angular momentum.
+
+What it does.
+A spin network is a graph whose edges carry whole numbers, read as twice a spin, and whose vertices join three edges.
+Penrose evaluated such networks by a purely combinatorial calculus of strands, his binors, in which a closed loop of one strand counts minus 2; no group, no continuum, and no angle appears in the rules.
+He then argued that, for large networks, the probabilities of recombining strands define angles between directions, and that those angles behave like the angles of three-dimensional space.
+The continuum of directions is the output.
+John Moussouris proved this spin-geometry theorem in 1983.
+
+What it assumes.
+The rules themselves are the recoupling rules of {S} {U} two, the group of quantum angular momentum, in combinatorial dress: the choice of those rules, and not some other set, is put in by hand, and so is the passage to large networks.
+The angles that emerge are angles of three-dimensional space because the rules were chosen to be the ones that know about three-dimensional rotations.
+Spin networks became the states of loop quantum gravity, which keeps that choice and adds more: a given smooth 3-manifold in which the networks are embedded, counted up to its diffeomorphisms; Abhay Ashtekar's variables (1986); and the Barbero Immirzi parameter.
+
+In standard terms: Penrose's spin networks and binor calculus; the spin-geometry theorem (Moussouris 1983); spin network states in loop quantum gravity (Rovelli and Smolin 1995).

@@ -1,0 +1,32 @@
+One world, or every world.
+
+A computer can support a statement in two different ways, and the difference is easy to miss.
+It can work out one case, or it can check an argument that covers them all.
+
+One case.
+For one world, Lean can multiply the table by itself and look.
+
+The first example says that the filled triangle obeys the rule.
+The second changes one sign, and says that the rule then fails.
+Claim instead that the broken table obeys the rule, and Lean answers:
+
+Nearly all of the computer checks in this book are of this kind: one matrix, one count of holes, one list of eigenvalues at a time.
+They say nothing about the next world.
+
+Every case.
+The theorems of the last section are of the other kind.
+No amount of trying worlds one after another could prove them, because there is no end to the worlds.
+
+Every chain on one world.
+Between the two is a statement that sounds like a computation and is not one: the hollow triangle has a hole.
+It says that no chain has the loop as its boundary, and there are infinitely many chains.
+
+The first half is computed.
+The second half is an argument, and a short one: no cell of the hollow triangle has {e} zero-one in its boundary, so the boundary of a chain never contains {e} zero-one, and the loop does.
+
+The torsion of a face wrapped twice is settled in the same way.
+If the circle were a boundary, then twice some whole number would be 1.
+
+That is what it means for a hole to be seen only by whole numbers: the last step is false for fractions.
+
+In standard terms: proof by decision procedure, for a finite check, against proof by induction and rewriting, for a universal statement.
