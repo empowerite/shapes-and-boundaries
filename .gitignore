@@ -5,7 +5,7 @@ playwright-report/
 __pycache__/
 .DS_Store
 worktrees/
-narration/.venv/
-narration/models/
+narration/.venv
+narration/models
 narration/wav/
 narration/recorded.json

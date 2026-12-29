@@ -27,5 +27,3 @@ Kahler's forms come closest, and Where it fails showed where they fall short.
 So a world can carry the choice that spinors need, but not the spinors; supplying them is the gap this chapter names and leaves open.
 
 In standard terms: combinatorial formulas for Stiefel Whitney homology classes of triangulated manifolds.
-
-Each section here reads a piece of physics as a statement about a matrix, using only what Parts II to IV built.

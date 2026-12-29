@@ -1,3 +1,4 @@
+Part V. The gallery.
+Each section here reads a piece of physics as a statement about a matrix, using only what Parts II to IV built.
+
 Chapter 16. Fields.
-
-
